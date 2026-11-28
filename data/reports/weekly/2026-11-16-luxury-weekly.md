@@ -53,7 +53,8 @@ LVMH 진영에서는 디렉터 교체의 '모범 사례'와 '위기 사례'가 �
 
 먼저 주얼리가 가장 뜨겁다. 하이엔드 주얼리 매출이 상반기 20% 급증했는데, 구매 건수는 줄고 평균 단가가 19% 올라 이른바 '프리미엄화'가 선명해졌다[33]. 또한 뷰티, 특히 향수가 방어 카테고리로 확인됐다 — LVMH가 로레알에 프랑스 증시 시총 1위를 내준 뒤 격차를 좁히지 못한 사실은 침체기에 '립스틱 효과'가 작동한다는 시장의 재확인이다[34]. 반면 레디투웨어·액세서리는 가장 차가운 자리에 섰다 — 에르메스조차 이 부문이 수년 만에 처음 역성장했다[4].
 
-![하이엔드 주얼리 20% 급증, 평균 단가 19% 상승(프리미엄화)](https://theprestigeedit.com/api/media/articles/the-prestige-edit/the-prestige-edit-jewelry-sales-lead-luxury-market-surge-1786078302423/hero-og.jpg "The Prestige Edit|https://theprestigeedit.com/watches-jewelry/jewelry-sales-lead-luxury-market-surge")
+![로레알이 LVMH 제치고 프랑스 증시 시총 1위, 격차 유지](https://data2.nssmag.com/images/galleries/49601/cover-l-ore-al-h.webp "nss magazine|https://www.nssmag.com/en/fashion/46887/loreal-dethrones-lvmh-stock-market-cap-cac40-luxury")
+
 
 핸드백은 카테고리 안에서 다시 갈라졌다. 에르메스 켈리백이 2026년 검색량 기준 버킨을 제치고 최다 검색 핸드백이 됐지만, 같은 에르메스 워치는 리세일에서 정가의 41% 수준으로 거래돼 카르티에·롤렉스보다 할인율이 컸다[35]. 다만 이 해석에도 균형추가 필요하다 — 버킨25 리세일 프리미엄이 2022년 2.6배에서 1.7배로 하락한 반면 버킨백 매입·재판매 전문 펀드는 24% 순수익률을 내며 성장 중이라, 희소성 기반 가격결정 모델 자체가 리세일 금융화로 균열을 보이고 있다[36]. 워치는 주얼리와 경계가 흐려지는 중이다 — 카르티에 베뉴아르·불가리 세르펜티 같은 '주얼리형 코카테일 워치' 수요가 올해 핵심 성장축으로 부상했으나, 이는 아직 편집 트렌드 수준이고 판매 데이터로 확증된 것은 아니다(미확인)[37].
 
@@ -224,7 +225,8 @@ Category temperatures sort into a clear pattern this week — jewelry and beauty
 
 Jewelry runs hottest. High-end jewelry sales surged 20% in H1, even as unit volume fell and average ticket price rose 19%, making the "premiumization" pattern unmistakable[33]. Beauty, and fragrance in particular, is confirmed as the defensive category — LVMH's continued inability to close the gap after L'Oreal overtook it as France's largest listed company by market cap reaffirms that the "lipstick effect" holds in a downturn[34]. RTW and accessories, by contrast, sit at the coldest point — even Hermes posted its first decline in this category in years[4].
 
-![High-end jewelry sales surge 20%, average ticket price up 19% (premiumization)](https://theprestigeedit.com/api/media/articles/the-prestige-edit/the-prestige-edit-jewelry-sales-lead-luxury-market-surge-1786078302423/hero-og.jpg "The Prestige Edit|https://theprestigeedit.com/watches-jewelry/jewelry-sales-lead-luxury-market-surge")
+![L'Oreal overtakes LVMH as France's largest listed company by market cap, maintains lead](https://data2.nssmag.com/images/galleries/49601/cover-l-ore-al-h.webp "nss magazine|https://www.nssmag.com/en/fashion/46887/loreal-dethrones-lvmh-stock-market-cap-cac40-luxury")
+
 
 Handbags are splitting within the category. Hermes's Kelly bag overtook the Birkin as the most-searched handbag by 2026 search volume, yet in the same house, Hermes watches trade on resale at just 41% of retail, a steeper discount than Cartier or Rolex[35]. That said, a counterweight applies here too — the Birkin 25's resale premium fell from 2.6x in 2022 to 1.7x, even as funds specializing in buying and reselling Birkins post 24% net returns and keep growing, suggesting the scarcity-based pricing model itself is cracking under resale financialization[36]. Watches are blurring into jewelry — demand for "jewelry-style cocktail watches" such as Cartier's Baignoire and Bulgari's Serpenti has emerged as a key growth axis this year, though this remains an editorial-trend-level observation not yet confirmed by sales data (unverified)[37].
 
