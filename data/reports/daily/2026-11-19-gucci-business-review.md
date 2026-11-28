@@ -22,6 +22,8 @@
 
 내일부터 볼 기준은, 가격 인하가 실제 매장 트래픽과 구매 전환으로 번역되는지다 — 지금은 '처방은 했는데 아직 안 듣는다'가 정확한 묘사다. 마케팅팀의 이번 주 권고는 원칙이 하나다. 가격이 아니라 가치의 언어로 인하를 재포장한다. 먼저, 동북아 앰배서더 모멘텀을 홀리데이 구매 전환 캠페인과 직접 연결해 화제를 트래픽으로 돌린다[7][8].
 
+![박보검, 구찌 글로벌 앰버서더 선정](https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202611/1017957_2037970_7474.jpg "SPOTV News|https://www.spotvnews.co.kr/news/articleView.html?idxno=1017957")
+
 ## 부록 — 오늘의 기타 신호
 
 1. 루이비통은 브랜드 가치 희석을 이유로 가격 인하를 보류하고 있어, 구찌는 13개 분기 연속 매출 감소라는 압력 앞에서 금기를 홀로 먼저 깼다[1][2].
@@ -83,6 +85,8 @@ Our read: NEA's bright mood is activation(activation), not demand recovery — d
 ## 3. What to Watch Tomorrow — Whether Cuts Translate Into Traffic
 
 The standard is whether cuts translate into traffic and conversion — "written but not yet working" is accurate now. This week's principle: repackage cuts as value, not discount, linking NEA's momentum to holiday campaigns[7][8].
+
+![Park Bo-gum named Gucci global ambassador](https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202611/1017957_2037970_7474.jpg "SPOTV News|https://www.spotvnews.co.kr/news/articleView.html?idxno=1017957")
 
 ## Appendix — Other Signals Today
 
