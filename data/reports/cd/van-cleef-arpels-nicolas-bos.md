@@ -65,7 +65,6 @@
 
 마지막으로 이 흐름에는 균형추가 필요하다 — 하우스의 상업은 2026/27 회계연도에 외형상 강했지만, 둔화 신호도 함께 나왔다. 리슈몽 주얼리 메종은 2026/27 회계연도 상반기(2026년 9월 30일 마감) 매출이 고정환율 +19%였으나, 2분기 주얼리 성장률은 전년비 +14%로 1분기 +24%에서 꺾였고, 이는 금값 상승과 맞물려 '주얼리 둔화 우려'로 보도됐다[8][9]. 다만 리슈몽은 개별 브랜드 매출을 분리 공개하지 않아, 반클리프 아펠 단독 숫자와 레니에 체제의 창작·상업 방향은 아직 미확인이다[8].
 
-![리슈몽 주얼리 2분기 +14%(1분기 +24%에서 둔화)·금값 상승 '주얼리 둔화 우려'](https://robbreport.com/wp-content/uploads/2026/01/cartier.jpg?w=1200 "Robb Report / mlq.ai|https://robbreport.com/lifestyle/news/richemonts-jewelry-sales-second-quarter-1238838346/")
 
 ## 6. 구찌 관점
 
@@ -186,7 +185,6 @@ On management, that gap was filled from within — Richemont announced Catherine
 
 Finally, this flow needs a counterweight — the house's commerce was strong on the surface in fiscal year 2026/27, but slowdown signals came too. Richemont's Jewellery Maisons were up +19% at constant currency in the first half of fiscal year 2026/27 (H1 FY27, ended 30 September 2026), but Q2 jewellery growth slowed to +14% year-on-year from +24% in Q1, reported as a "jewellery slowdown" concern alongside rising gold costs[8][9]. That said, Richemont does not break out individual-brand revenue, so Van Cleef & Arpels' standalone figures and the creative/commercial direction of the Rénier era remain unverified[8].
 
-![Richemont jewellery Q2 +14% (slowed from +24% in Q1); rising gold costs; jewellery slowdown concern](https://robbreport.com/wp-content/uploads/2026/01/cartier.jpg?w=1200 "Robb Report / mlq.ai|https://robbreport.com/lifestyle/news/richemonts-jewelry-sales-second-quarter-1238838346/")
 
 ## 6. The Gucci view
 
