@@ -1,0 +1,110 @@
+[
+  {
+    "id": "SEA-2026-12-01-001",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Purely descriptive write-up of Gucci-hosted Manila holiday dinner with celebrity guests; no independent evaluative verdict, so activation discount applies.",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.85
+  },
+  {
+    "id": "SEA-2026-12-01-002",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Warm/promotional feature on Gucci's own Cruise 2026 holiday gathering; press-kit derived descriptive activation coverage, not public opinion.",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.85
+  },
+  {
+    "id": "SEA-2026-12-01-003",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Descriptive Thai writeup of Gucci's own global Gift campaign (Mariah Carey/Harmony Korine); purely activation coverage, no outlet verdict.",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.85
+  },
+  {
+    "id": "SEA-2026-12-01-004",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Forbes frames Gucci's price cuts as breaking a luxury taboo out of weakness after 13 quarters of declines / counter: positions it as strategic repricing, but dominant thesis is critical of underlying momentum; independent trade-press judgment, not activation.",
+    "signal_tags": ["price_cut", "negative_earnings"],
+    "confidence": 0.8
+  },
+  {
+    "id": "SEA-2026-12-01-005",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "Sustained negative framing (store closures, 'grandmother's house' criticism, sales decline) but item is stale_context_only (outside freshness window) so weight/magnitude damped near-zero per collector tagging.",
+    "signal_tags": ["store_closures", "negative_earnings", "stale_context_only"],
+    "confidence": 0.55
+  },
+  {
+    "id": "SEA-2026-12-01-006",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "SEA-origin forum consensus that reputation has fallen due to discounting and counterfeit saturation, unfavorable vs LV/Hermes; genuine organic criticism but stale_context_only caps magnitude and confidence.",
+    "signal_tags": ["counterfeit", "quality_complaint", "stale_context_only"],
+    "confidence": 0.5
+  },
+  {
+    "id": "SEA-2026-12-01-007",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Transactional buy/sell and boutique-experience chatter; mostly neutral consumer activity, not evaluative of the brand.",
+    "signal_tags": [],
+    "confidence": 0.7
+  },
+  {
+    "id": "SEA-2026-12-01-008",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Thai community aggregator mixing authenticity Q&A, pricing questions, and ambassador fandom posts; informational/neutral tone with no clear verdict, fandom volume damped.",
+    "signal_tags": ["fandom"],
+    "confidence": 0.65
+  },
+  {
+    "id": "SEA-2026-12-01-009",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Indonesian forum shows neutral informational brand-history threads and secondhand classifieds; no evaluative stance toward the brand.",
+    "signal_tags": [],
+    "confidence": 0.7
+  },
+  {
+    "id": "SEA-2026-12-01-010",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Fan-account enthusiasm for ambassador Billkin at a Gucci-staged event; fandom trap plus activation discount plus stale_context_only combine to neutralize as non-fresh promotional buzz.",
+    "signal_tags": ["fandom", "activation_coverage", "stale_context_only"],
+    "confidence": 0.5
+  },
+  {
+    "id": "SEA-2026-12-01-011",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Descriptive coverage of Gucci's own Central Embassy flagship reopening; press-kit derived activation coverage, additionally stale_context_only.",
+    "signal_tags": ["activation_coverage", "stale_context_only"],
+    "confidence": 0.75
+  },
+  {
+    "id": "SEA-2026-12-01-012",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Lifestyle roundup of celebrities styled in Gucci holiday pieces; purely promotional/descriptive with no independent critical verdict.",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.8
+  }
+]

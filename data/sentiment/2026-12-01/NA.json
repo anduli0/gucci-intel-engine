@@ -1,0 +1,182 @@
+[
+  {
+    "id": "NA-2026-12-01-001",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Factual trade-press report on new business-unit org structure; descriptive, no evaluative verdict on brand desirability.",
+    "signal_tags": ["org_change", "factual"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-01-002",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Gucci broke luxury's pricing taboo by cutting prices up to 30% after 13 straight quarters of falling sales / counter: frames it as a deliberate strategic move, but admission that pricing 'went too high' and sustained sales decline is negative momentum framing.",
+    "signal_tags": ["price_cut", "negative_earnings", "brand_value_risk"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NA-2026-12-01-003",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Organic unprompted fan backlash calling campaign 'depressing,' 'boring,' and comparing styling to cheap department-store luxury; no activation discount applies since this is third-party organic reaction, not brand copy.",
+    "signal_tags": ["campaign_backlash", "organic_reaction", "creative_criticism"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-01-004",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Purely descriptive activation write-up of campaign contents (director, products, styling) with no outlet evaluative verdict; activation-coverage discount applies.",
+    "signal_tags": ["activation_coverage", "descriptive"],
+    "confidence": 0.9
+  },
+  {
+    "id": "NA-2026-12-01-005",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Owned-channel view-count metric with no independent engagement breakdown (likes/comments null); raw figure reported neutrally, not proof of positive reception.",
+    "signal_tags": ["activation_coverage", "owned_channel_metric"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NA-2026-12-01-006",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Brand-owned promotional post announcing campaign; self-promo copy is not public opinion per rubric.",
+    "signal_tags": ["activation_coverage", "brand_owned"],
+    "confidence": 0.9
+  },
+  {
+    "id": "NA-2026-12-01-007",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Direct unfiltered owner complaints documenting hardware plating wearing through and stitching defects; organic quality/QC criticism, independent judgment.",
+    "signal_tags": ["quality_complaint", "organic_reaction"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-01-008",
+    "region": "NA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "Genuine third-party owner praise for hardware durability and construction on specific lines; counterweight community voice, magnitude capped as mild/conditional (specific lines, not universal).",
+    "signal_tags": ["quality_praise", "organic_reaction"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NA-2026-12-01-009",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Direct consumer complaints on product defects, slow repair turnaround (5+ weeks), and disputed return rejections; organic unfiltered service/quality criticism.",
+    "signal_tags": ["quality_complaint", "customer_service", "organic_reaction"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-01-010",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Quantified third-party resale-value data showing Gucci trades 30-50% below retail and underperforms Hermes/Chanel retention; independent judgment, not activation-capped.",
+    "signal_tags": ["resale_value_drop", "quantified_data"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NA-2026-12-01-011",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Gucci revenue down 6% comparable, retail down 9%, shares sunk / counter: NA remains group's most resilient region at +1% growth — but headline framing is 'recovery lags' and negative momentum dominates.",
+    "signal_tags": ["negative_earnings", "financial_press"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NA-2026-12-01-012",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Goldman Sachs downgrade forecasting further Q4 sales decline and shares near 52-week low on execution-risk concerns; sustained negative investor framing despite distant 2027 recovery note.",
+    "signal_tags": ["negative_earnings", "analyst_downgrade"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-01-013",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Trade-press critical analysis arguing leadership has repeatedly misdiagnosed a deeper desirability crisis beyond pricing/creative fixes; clear one-sided critical verdict, favorable-trade-press rule inverted to negative since judgment itself is negative.",
+    "signal_tags": ["design_criticism", "lost_its_way", "trade_press_critical"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NA-2026-12-01-014",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: price cuts expose deeper industry-wide pricing-power erosion and aspirational buyer pullback / counter: framed partly as industry-wide problem not Gucci-specific, but Gucci is the lead example contrasted unfavorably against Hermes and Coach, so diluted negative on Gucci.",
+    "signal_tags": ["price_cut", "mixed", "peer_comparison"],
+    "confidence": 0.65
+  },
+  {
+    "id": "NA-2026-12-01-015",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "Organic commentary video arguing Demna-era design choices have 'gone too far' for longtime fans; view/like counts unavailable so magnitude capped at mild per low corroboration.",
+    "signal_tags": ["design_criticism", "organic_reaction", "fandom_trap"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NA-2026-12-01-016",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: Demna's design is genuinely polarizing, provoking love-it-or-hate-it split rather than universal acclaim / counter: not a one-sided verdict either way — classic two-sided weigh-up with no net verdict, tagged mixed per dominant-thesis rule.",
+    "signal_tags": ["mixed", "design_polarizing", "verification_required"],
+    "confidence": 0.5
+  },
+  {
+    "id": "NA-2026-12-01-017",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Purely descriptive activation/product write-up of Butterfly collection pieces tied to campaign; no outlet evaluative verdict present, activation-coverage discount applies.",
+    "signal_tags": ["activation_coverage", "descriptive"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-01-018",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Aggregator hub page confirming ongoing coverage volume, not a single evaluative item; treated as neutral source-engagement confirmation rather than a sentiment data point.",
+    "signal_tags": ["source_confirmation", "factual"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NA-2026-12-01-019",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Direct unfiltered Canadian consumer complaints on slow service, high prices relative to perceived quality, and early wear/defects; organic quality/value-for-money criticism.",
+    "signal_tags": ["quality_complaint", "value_for_money", "customer_service"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NA-2026-12-01-020",
+    "region": "NA",
+    "sentiment": 1,
+    "magnitude": 1.0,
+    "rationale": "Independent fashion-press trend piece crediting a specific Demna-era design (Borsetto bag) with reviving a silhouette trend, backed by celebrity adoption across multiple A-listers; independent critical judgment, not brand-staged copy, so full magnitude applies.",
+    "signal_tags": ["design_praise", "celebrity_adoption", "independent_judgment"],
+    "confidence": 0.75
+  }
+]
