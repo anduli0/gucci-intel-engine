@@ -24,7 +24,8 @@
 
 첫째, 카테고리 양극화가 투자 언어로 굳어졌다 — 베인 연례 보고서는 보석을 8~10% 성장 최강세로 집계했고, J.P.모건도 은값 45% 급락을 근거로 판도라를 비중확대로 올렸다[4][1]. 가죽에서 보석·시계로 자본이 옮기면 리치몬드가 수혜를 보고 가죽 하우스는 역풍을 맞는다. 둘째, 뷰티·향수 통합이 가속됐다 — 퓨이그가 니치 향수 파르팡 드 마를리 인수 최종 협상 중이고, 로레알·에실로룩소티카는 아르마니 지분 15%를 협상 중이며 LVMH는 철수했다[5][6]. 둔화기 메이저의 전형적 방어인 고마진 니치 자산 매집이다. 셋째, 앰배서더 경쟁이 뜨거워졌다 — 디올은 현진을, 샤넬은 에이요 에데비리를, 미우미우는 베키 암스트롱을 세웠고, 암스트롱은 Lefty 집계 SS27 파리 시즌 EMV 1,350만 달러·참여율 9.1%로 최고 성과를 냈다[7][8][9].
 
-![퓨이그, 니치 향수 하우스 파르팡 드 마를리 인수 최종 협상](https://wwd.com/wp-content/uploads/2023/08/12.-Parfums-de-Marly.jpg?w=1200 "WWD|https://wwd.com/beauty-industry-news/fragrance/puig-poised-acquire-parfums-de-marly-sources-niche-perfume-1239420484/")
+![샤넬, 마티유 블라지 체제 첫 앰배서더로 에이요 에데비리 선임](https://ellesg-prod.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/03/Rectangle-Featured-Image-17_11zon.jpg "ELLE Singapore|https://elle.com.sg/fashion/celebrity-style/matthieu-blazy-chanel-ambassador-bhavitha-mandava-2026/")
+
 
 ## 3. 떠오르는 플레이어와 워치리스트
 
@@ -93,7 +94,8 @@ Shares bounced, but the 2027 demand floor got clearer. J.P. Morgan sees zero Eur
 
 First, polarization is now investment language — Bain pegged jewelry growth at 8–10%; Pandora was upgraded on a 45% silver-price drop[4][1]. Second, beauty consolidation accelerated — Puig is in final talks for Parfums de Marly as L'Oréal/EssilorLuxottica pursue a 15% Armani stake and LVMH exits[5][6]. Third, ambassadors heated up — Dior's Hyunjin, Chanel's Ayo Edebiri, and Miu Miu's Armstrong, who led with $13.5M EMV at 9.1% engagement[7][8][9].
 
-![Puig in final talks to acquire niche fragrance house Parfums de Marly](https://wwd.com/wp-content/uploads/2023/08/12.-Parfums-de-Marly.jpg?w=1200 "WWD|https://wwd.com/beauty-industry-news/fragrance/puig-poised-acquire-parfums-de-marly-sources-niche-perfume-1239420484/")
+![Chanel names Ayo Edebiri as first ambassador of the Matthieu Blazy era](https://ellesg-prod.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/03/Rectangle-Featured-Image-17_11zon.jpg "ELLE Singapore|https://elle.com.sg/fashion/celebrity-style/matthieu-blazy-chanel-ambassador-bhavitha-mandava-2026/")
+
 
 ## 3. Rising Players and the Watchlist
 

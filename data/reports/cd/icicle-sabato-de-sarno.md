@@ -38,7 +38,6 @@
 ## 4. 지향점과 철학
 그의 발언에서 일관된 축은 '브랜드를 다시 사랑하게 만든다'는 복원의 언어다 — 구찌 데뷔 당시 그는 보그에 "사람들이 다시 구찌와 사랑에 빠지길 바란다"고 말했고, 이 문장이 안코라 전체의 선언이 됐다[8]. 즉, 그의 철학은 새 세계를 창조하기보다 하우스의 본질로 되돌아가는 쪽에 가깝다는 뜻이다. 아이시클행에 대해서는 현재까지 문헌상 15단어 미만으로 귀속 가능한 그의 직접 인용이 확인되지 않아, 이 절의 아이시클 관련 지향은 미확인으로 둔다 — 보도는 그의 이동을 '구찌 이후 비교적 조용했던 그가 자연·소재 중심 하우스에서 재단·장인 정체성과 맞아떨어지는 복귀를 택했다'는 프레임으로 다뤘다[4][5].
 
-![아이시클 창업·매출·매장 수·파리 플래그십·케링 소수지분](https://insideretail.asia/wp-content/uploads/2026/09/Sabato-De-Sarno.png "Inside Retail Asia|https://insideretail.asia/2026/09/09/why-icicle-may-be-the-right-home-for-sabato-de-sarno-after-gucci/")
 
 이 지점에서 그의 철학적 정체성과 아이시클의 정체성 사이 접점을 번호로 짚을 수 있다. 첫째, 그는 재단·패턴·스케치의 완성을 훈련의 뿌리로 삼는 '메이커' 지향이고, 아이시클은 로고 없는 천연 소재(울·실크·캐시미어·리넨) 서사의 하우스다 — 이 둘은 '조용한 장인 럭셔리'라는 공통 문법에서 만난다[4][6]. 둘째, 그의 로소 안코라가 '하나의 코드로 하우스를 정의한다'는 방법론이었다는 점에서, 아직 글로벌 미학 코드가 약한 아이시클에 그는 '상징 하나를 세우는' 역할을 기대받는 것으로 보인다(가설). 다만 이 해석은 그의 아이시클 관련 공개 발언이 확보되기 전까지 가설에 머문다.
 
@@ -123,7 +122,6 @@ In one line, this dossier characterises the aesthetic as "quiet luxury with a sp
 ## 4. Vision and Philosophy
 The constant axis in his statements is the language of restoration — making people love the brand again. At his Gucci debut he told Vogue he wanted people to "fall in love with Gucci again," and that sentence became the manifesto of all of Ancora [8]. In other words, his philosophy leans toward returning a house to its essence rather than inventing a new world. On the Icicle move, no attributable quote under 15 words from him is yet on record, so this section leaves his Icicle-specific vision unverified — coverage framed the move as a relatively quiet post-Gucci designer choosing a return at a nature-and-material house that fits his cutting-and-craft identity [4][5].
 
-![Icicle founding, revenue, store count, Paris flagship, Kering minority stake](https://insideretail.asia/wp-content/uploads/2026/09/Sabato-De-Sarno.png "Inside Retail Asia|https://insideretail.asia/2026/09/09/why-icicle-may-be-the-right-home-for-sabato-de-sarno-after-gucci/")
 
 Here the overlap between his identity and Icicle's can be numbered. First, he is a "maker" who roots his training in cutting, pattern-making and the realisation of sketches, while Icicle is a logo-free house built on natural materials — wool, silk, cashmere, linen — so the two meet on the shared grammar of quiet artisanal luxury [4][6]. Second, given that rosso Ancora was a method of "defining a house through one code," he appears to be expected to "plant a single symbol" at an Icicle whose global aesthetic code is still thin (hypothesis). That reading, though, stays a hypothesis until his Icicle statements are on record.
 
