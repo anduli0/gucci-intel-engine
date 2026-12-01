@@ -73,7 +73,8 @@
 
 첫째, 전환을 측정하라(머천다이징·데이터팀 / 즉시~2027년 1분기 / 내부 대시보드). 구찌코어 라인에 한정한 판매율·재구매·반품률·진입 가격대 전환율을 매주 추적하는 별도 대시보드를 세우고, 2027년 2월 연간 실적 전까지 "활성화 노출 ≠ 수요"를 내부적으로 못 박아라. 이 측정 없이는 더블다운도 리인도 근거 없는 베팅이다. 둘째, 가격이 아니라 품질·장인정신으로 정박하라(크리에이티브·커뮤니케이션 / 다음 캠페인 사이클 / 북미·유럽 코어 고객). 구찌코어가 "싸진 구찌"가 아니라 "입을 수 있는 구찌"로 읽히도록, 데일리웨어 피스에 이탈리아 아틀리에·프로토타입 제작 같은 크래프트 프루프 서사를 명시적으로 결합하고, 가격 인하 메시지와 데일리웨어 메시지를 커뮤니케이션상 분리하라. 셋째, 뉴욕 서사를 조기에 현지화 테스트하라(지역 마케팅 / 상하이 크루즈 2028 전까지 / 중국·동북아). 북미발 '복수성' 서사가 중국·동북아에서 통하는지를 상하이 쇼(2027년 5월) 전에 소규모 캡슐·현지 캐스팅으로 선행 검증해, 뉴욕 코드를 그대로 이식하는 리스크를 줄여라. 넷째, 포지셔닝을 하나로 선택하라(경영·크리에이티브 합의 / 2027년 상반기 / 브랜드 전략 차원). "귀족적 뿌리"와 "일상의 복수성" 중 구찌의 중심 서사를 명시적으로 정하거나, 둘을 명확히 분리된 라인(코어 vs 패션 컬렉션, 이미 비즈니스 유닛으로 분리됨)으로 운영 규율을 세워 "모두에게 모든 것" 비판을 차단하라[32]. 다섯째, VIC 신뢰를 복원하라(CRM·VIC 트랙 / 즉시 / 기존 고가 고객). 가격 인하로 "사자마자 떨어졌다"는 반발이 관찰된 만큼, 구찌코어의 접근성 확장이 기존 풀프라이스 고객의 소외로 번지지 않도록 VIC 전용 예약·한정 상품 트랙을 데일리웨어 플랫폼과 분리해 운영하라[23].
 
-![구찌·부쉐론 등 가격 인하, '사자마자 가격 떨어졌다' 기존 고가 구매자 반발](https://img.etoday.co.kr/pto_db/2026/11/20261116142600_2418370_1200_857.jpg "이투데이 / 네이트뉴스|https://www.etoday.co.kr/news/view/2648708")
+![구찌, 가죽제품·여성·남성·슈즈 4대 비즈니스 유닛 신설(코어 vs 패션 컬렉션 병행 개발)](https://wwd.com/wp-content/uploads/2026/09/Gucci-ss27-rtw-mfw-r-gg-0046.jpg?w=1200 "WWD|https://wwd.com/business-news/human-resources/gucci-new-business-units-structure-1239399916/")
+
 
 ## 주석
 
@@ -191,7 +192,8 @@ The opportunities are equally clear. First, GucciCore is the most wearable and c
 
 First, measure conversion (merchandising/data team / immediate–Q1 2027 / internal dashboard). Build a dedicated dashboard tracking GucciCore-specific sell-through, repurchase, return rate and entry-price conversion weekly, and nail down internally that "activation exposure ≠ demand" before the February 2027 annual results. Without this measurement, both doubling down and reining in are groundless bets. Second, anchor on quality and craftsmanship, not price (creative/communications / next campaign cycle / NA-EU core customers). So that GucciCore reads as "wearable Gucci," not "cheaper Gucci," explicitly pair daily-wear pieces with craft-proof narrative — Italian ateliers, prototype production — and separate the price-cut message from the daily-wear message in communications. Third, localize-test the New York narrative early (regional marketing / before Shanghai Cruise 2028 / China, Northeast Asia). Pre-validate whether the North America-born "plurality" narrative works in China and Northeast Asia via small capsules and local casting before the Shanghai show (May 2027), reducing the risk of transplanting New York codes wholesale. Fourth, choose one positioning (management–creative alignment / H1 2027 / brand-strategy level). Explicitly decide whether "aristocratic roots" or "the plurality of the everyday" is Gucci's central narrative, or set operating discipline to run them as clearly separated lines (core vs. fashion collection, already split into business units), to block the "everything to everyone" critique[32]. Fifth, restore VIC trust (CRM/VIC track / immediate / existing high-price customers). Since the price cuts have already produced "it dropped right after I bought" backlash, run a VIC-only reservation and limited-product track separate from the daily-wear platform so GucciCore's accessibility expansion does not spill into alienating existing full-price customers[23].
 
-![backlash from existing high-price buyers over Gucci and Boucheron price cuts, prices dropped right after I bought](https://img.etoday.co.kr/pto_db/2026/11/20261116142600_2418370_1200_857.jpg "Etoday / Nate News|https://www.etoday.co.kr/news/view/2648708")
+![Gucci sets up four new business units (leather goods, women's, men's, shoes), core vs fashion collections developed in parallel](https://wwd.com/wp-content/uploads/2026/09/Gucci-ss27-rtw-mfw-r-gg-0046.jpg?w=1200 "WWD|https://wwd.com/business-news/human-resources/gucci-new-business-units-structure-1239399916/")
+
 
 ## Notes
 
