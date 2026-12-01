@@ -30,10 +30,30 @@ fi
 CORE_FAILED=0
 run_core() {
   echo "===== $1 ($(date +'%F %T')) ====="
-  if ! timeout 150m claude -p "$1" --dangerously-skip-permissions; then
-    echo "::error::CORE step failed: $1"
-    CORE_FAILED=1
-  fi
+  timeout 150m claude -p "$1" --dangerously-skip-permissions || echo "::warning::CORE step exited non-zero: $1"
+}
+
+# A core desk only counts as done when its OUTPUT FILES exist. On 2026-12-02
+# /daily-gucci ended its turn "waiting on a background re-collection", exited 0,
+# and wrote nothing; the cycle published a brief with no index report. Now the
+# desk is re-run once when its files are missing, and still-missing = core failure.
+#   desk "<command>" <file>...
+desk() {
+  local cmd=$1; shift
+  local try f missing
+  for try in 1 2 3; do
+    missing=""
+    for f in "$@"; do [ -s "$f" ] || missing="$missing $f"; done
+    if [ -z "$missing" ]; then
+      [ "$try" = 1 ] && echo "skip $cmd (outputs exist)"
+      return 0
+    fi
+    [ "$try" = 3 ] && break
+    [ "$try" = 2 ] && echo "::warning::$cmd finished without:$missing — re-running once"
+    run_core "$cmd"
+  done
+  echo "::error::CORE desk produced no output: $cmd (missing:$missing)"
+  CORE_FAILED=1
 }
 
 export_site() {
@@ -101,9 +121,7 @@ fi
 # Resume: a retry after a partial failure skips desks whose output already exists
 # (the workflow saves partial data even when core fails).
 D=data/reports/daily/$START_DAY
-if [ -s "data/news/$START_DAY.json" ]; then echo "skip /news-scrap (exists)"; else
-run_core "/news-scrap"
-fi
+desk "/news-scrap" "data/news/$START_DAY.json"
 # Engagement metrics: plain script, never left to an LLM step (which may skip it).
 python scripts/collect_engagement.py "$START_DAY" || echo "WARN: engagement collection failed"
 python scripts/collect_buzz.py "$START_DAY" || echo "WARN: buzz scan failed"
@@ -111,9 +129,7 @@ python scripts/collect_sov.py "$START_DAY" || echo "WARN: sov scan failed"
 # Methodology monitoring (writes data/analysis, never touches the index)
 pip install --quiet scipy >/dev/null 2>&1 || true
 python scripts/analyze_interaction_weights.py "$START_DAY" >/dev/null || echo "WARN: interaction-weight analysis failed"
-if [ -s "$D-index-interpretation.md" ] && [ -s "$D-gucci-business-review.md" ]; then echo "skip /daily-gucci (exists)"; else
-run_core "/daily-gucci"
-fi
+desk "/daily-gucci" "$D-index-interpretation.md" "$D-gucci-business-review.md" "data/index/$START_DAY.json"
 # Integrity gate: when engagement data exists, the index MUST carry the v2.3
 # estimator. If the LLM step skipped/used a stale computation, recompute
 # deterministically (same inputs -> idempotent) and flag it in the log.
@@ -123,9 +139,7 @@ if [ -d "data/engagement/$START_DAY" ] && [ -f "data/index/$START_DAY.json" ]; t
     python scripts/compute_gmai.py "$START_DAY" || echo "WARN: recompute failed"
   fi
 fi
-if [ -s "$D-luxury-brief.md" ]; then echo "skip /daily-brief (exists)"; else
-run_core "/daily-brief"
-fi
+desk "/daily-brief" "$D-luxury-brief.md"
 # Magazine layout: one photo per section in every report (deterministic, hotlinked og:image).
 pip install --quiet pillow numpy >/dev/null 2>&1 || true
 python scripts/add_figures.py || echo "WARN: figures failed"
