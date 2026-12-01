@@ -10,8 +10,15 @@ git config user.email "minkyu494@gmail.com"
 if [ "${1:-}" = "commit" ]; then
   git add data
   git commit -m "data: $(date +'%F %H:%M') daily cycle" || echo "no changes"
-  git pull --rebase origin main || true
-  git push || echo "push skipped"
+  # GitHub sometimes rejects a push transiently ("fatal error in commit_refs_rules",
+  # 2026-12-02): retry with backoff instead of silently dropping the day's data.
+  ok=0
+  for i in 1 2 3 4 5; do
+    git pull --rebase origin main || { git rebase --abort 2>/dev/null; true; }
+    if git push; then ok=1; break; fi
+    sleep $((2**i * 3))
+  done
+  [ "$ok" = 1 ] || { echo "::error::engine data push failed after retries" >&2; exit 1; }
 fi
 
 # Safety: a broken/empty export must never reach --delete (would 404 the live site).
