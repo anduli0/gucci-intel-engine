@@ -1,0 +1,92 @@
+[
+  {
+    "id": "EU-2026-12-02-01",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Kering stock drops, explicitly penalized by Gucci's continued revenue decline / counter: none, headline and body both negative",
+    "signal_tags": ["negative_earnings", "stock_reaction"],
+    "confidence": 0.9
+  },
+  {
+    "id": "EU-2026-12-02-02",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: analyst cuts price target, says Gucci turnaround 'far from assured' / counter: encouraging creative transitions at other Kering brands (not Gucci)",
+    "signal_tags": ["negative_earnings", "analyst_downgrade"],
+    "confidence": 0.85
+  },
+  {
+    "id": "EU-2026-12-02-03",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Gucci sales collapse 43% since 2022, dividends and family stake value slashed, investor doubt on Demna revival / counter: none",
+    "signal_tags": ["negative_earnings", "momentum_crisis"],
+    "confidence": 0.9
+  },
+  {
+    "id": "EU-2026-12-02-04",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: descriptive roundup of Gucci holiday campaign alongside peer brands, no critical or evaluative framing / counter: none",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.8
+  },
+  {
+    "id": "EU-2026-12-02-05",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: flagship store opening described with CEO's own optimistic quote (brand-sourced) / counter: none, discounted as activation coverage not independent verdict",
+    "signal_tags": ["activation_coverage", "store_opening"],
+    "confidence": 0.75
+  },
+  {
+    "id": "EU-2026-12-02-06",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: community members compare notes on hardware tarnishing and stitching issues / counter: parallel thread praising packaging and after-sales handling, but overall 'leaning toward concerned' on construction quality",
+    "signal_tags": ["mixed", "quality_complaint"],
+    "confidence": 0.6
+  },
+  {
+    "id": "EU-2026-12-02-07",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: two-sided debate on Gucci bag value vs Mulberry with no resolved verdict / counter: some defend Soho Disco as practical and durable",
+    "signal_tags": ["mixed", "value_for_money", "legacy_signal"],
+    "confidence": 0.5
+  },
+  {
+    "id": "EU-2026-12-02-08",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: fan/press-aggregated reaction to holiday campaign is sharply negative, calling it cold, boring, depressing, outdated / counter: none; organic backlash not subject to activation discount",
+    "signal_tags": ["campaign_backlash", "activation_coverage", "fan_reaction"],
+    "confidence": 0.75
+  },
+  {
+    "id": "EU-2026-12-02-09",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Italian forum users debate diminished leather goods quality and overlap with counterfeit supply chains / counter: none, but thread is dated/legacy and thin signal, lowering confidence",
+    "signal_tags": ["quality_complaint", "counterfeit", "legacy_signal"],
+    "confidence": 0.55
+  },
+  {
+    "id": "EU-2026-12-02-10",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Kering spotlights stronger jewelry/eyewear divisions while analysts frame Gucci as continuing to underperform and drag margins / counter: event itself is neutral factual IR disclosure",
+    "signal_tags": ["negative_earnings", "mixed"],
+    "confidence": 0.6
+  }
+]
