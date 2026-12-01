@@ -38,7 +38,8 @@
 
 메종 마르지엘라에서 그는 창업자의 유산과 자신의 맥시멀리즘 사이를 의도적으로 봉합한다 — 그의 아티장(Artisanal) 데뷔는 마르탱 마르지엘라(Martin Margiela)의 1989년 첫 쇼, 즉 옷을 강조하기 위해 모델에게 가면을 씌운 그 장면을 참조해 침식되고 사변적이며 격렬하게 독창적인 쿠튀르로 평가받았다[5][6]. 다만 이 해석에도 균형추가 필요하다 — 조용한 하우스의 백색 미학과 마르텐스의 떠들썩한 해체는 긴장 관계이고, 데뷔 리뷰는 '러브'가 '실망'을 근소하게 앞서는 분열 양상을 보였다[6][7]. 즉 그의 마르지엘라는 '창업자의 침묵'과 '자신의 소음'을 한 컬렉션 안에 포개는 작업이라는 뜻이다.
 
-![메종 마르지엘라 아티장 2025 가을 쿠튀르 — 글렌 마르텐스 데뷔](https://images-prod.dazeddigital.com/1280/azure/dazed-prod/1410/7/1417635.jpg "Dazed|https://www.dazeddigital.com/fashion/article/68217/1/maison-margiela-artisanal-2025-glenn-martens-couture-debut-paris-fashion-week")
+![마르지엘라 아티장 2025 가을 쿠튀르 데뷔](https://images-prod.dazeddigital.com/1200/0-85-1998-1332/azure/dazed-prod/1410/7/1417635.jpg "Dazed|https://www.dazeddigital.com/fashion/article/68217/1/maison-margiela-artisanal-2025-glenn-martens-couture-debut-paris-fashion-week")
+
 
 ## 4. 지향점과 철학
 
@@ -140,7 +141,8 @@ Martens' signature is architectural deconstruction — Antwerp conceptualism and
 
 At Maison Margiela he deliberately stitches the founder's legacy to his own maximalism — his Artisanal debut referenced Martin Margiela's 1989 first show, where masks foregrounded the clothes, and read as eroded, cerebral, fiercely original couture[5][6]. That reading needs a counterweight — the quiet house's white aesthetic and Martens' loud deconstruction sit in tension, and debut reviews split, with admirers narrowly outnumbering the disappointed[6][7]. Put differently, his Margiela folds the founder's silence and his own noise into a single collection.
 
-![Maison Margiela Artisanal Fall 2025 Couture — Glenn Martens' debut](https://images-prod.dazeddigital.com/1280/azure/dazed-prod/1410/7/1417635.jpg "Dazed|https://www.dazeddigital.com/fashion/article/68217/1/maison-margiela-artisanal-2025-glenn-martens-couture-debut-paris-fashion-week")
+![Maison Margiela Artisanal Fall 2025 couture debut](https://images-prod.dazeddigital.com/1200/0-85-1998-1332/azure/dazed-prod/1410/7/1417635.jpg "Dazed|https://www.dazeddigital.com/fashion/article/68217/1/maison-margiela-artisanal-2025-glenn-martens-couture-debut-paris-fashion-week")
+
 
 ## 4. Vision and Philosophy
 
