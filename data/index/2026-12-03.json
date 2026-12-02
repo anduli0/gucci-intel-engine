@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-03",
+  "regions": {
+    "NEA": {
+      "GMAI": 19.24,
+      "band": "경고",
+      "NSS": -0.8477,
+      "components": {
+        "sentiment": 0.0761,
+        "buzz": 0.4178,
+        "engagement": 0.4475,
+        "sov": 0.0374
+      },
+      "contrib": {
+        "sentiment": 3.43,
+        "buzz": 8.36,
+        "engagement": 6.71,
+        "sov": 0.75
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "bluesky": 25,
+        "youtube": 51
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 59.3,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 6.0,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "china_demand",
+            -16.15
+          ],
+          [
+            "negative_earnings",
+            -13.16
+          ],
+          [
+            "discount_damage",
+            -5.99
+          ],
+          [
+            "executive_commentary",
+            -5.39
+          ]
+        ],
+        "pos": [
+          [
+            "organic_review",
+            0.07
+          ],
+          [
+            "quality_praise",
+            0.07
+          ],
+          [
+            "trade_press",
+            0.01
+          ],
+          [
+            "campaign_praise",
+            0.01
+          ]
+        ]
+      },
+      "channel_mix": {
+        "news": 11,
+        "sns": 4,
+        "community": 3
+      },
+      "buzz_registry_share": 0.778,
+      "counts": {
+        "pos": 2,
+        "neu": 10,
+        "neg": 6
+      },
+      "n_items": 18,
+      "v_today_w": 89.8761,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 438,
+      "sov_source": "objective",
+      "owned_engagement": 0.5571,
+      "delta_attrib": {
+        "sentiment": 0.98,
+        "buzz": 3.92,
+        "engagement": -0.9,
+        "sov": -0.01
+      },
+      "delta": 3.98
+    },
+    "SEA": {
+      "GMAI": 33.56,
+      "band": "주의",
+      "NSS": -0.3104,
+      "components": {
+        "sentiment": 0.3448,
+        "buzz": 0.5364,
+        "engagement": 0.4491,
+        "sov": 0.0291
+      },
+      "contrib": {
+        "sentiment": 15.52,
+        "buzz": 10.73,
+        "engagement": 6.74,
+        "sov": 0.58
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "youtube": 39,
+        "bluesky": 1
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 29.8,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 10.6,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "negative_earnings",
+            -4.44
+          ],
+          [
+            "macro_headwind",
+            -3.17
+          ],
+          [
+            "store_closures",
+            -3.17
+          ],
+          [
+            "controversy",
+            -1.9
+          ]
+        ],
+        "pos": []
+      },
+      "channel_mix": {
+        "news": 12,
+        "sns": 1,
+        "community": 1
+      },
+      "buzz_registry_share": 0.357,
+      "counts": {
+        "pos": 0,
+        "neu": 9,
+        "neg": 5
+      },
+      "n_items": 14,
+      "v_today_w": 55.5639,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 299,
+      "sov_source": "objective",
+      "owned_engagement": 0.5571,
+      "delta_attrib": {
+        "sentiment": -6.8,
+        "buzz": 6.05,
+        "engagement": -0.99,
+        "sov": -0.37
+      },
+      "delta": -2.11
+    },
+    "NA": {
+      "GMAI": 27.45,
+      "band": "경고",
+      "NSS": -0.3445,
+      "components": {
+        "sentiment": 0.3277,
+        "buzz": 0.1929,
+        "engagement": 0.5521,
+        "sov": 0.0279
+      },
+      "contrib": {
+        "sentiment": 14.75,
+        "buzz": 3.86,
+        "engagement": 8.28,
+        "sov": 0.56
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "bluesky": 9,
+        "mastodon": 1,
+        "youtube": 45,
+        "reddit": 30
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 66.3,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 4.1,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "negative_earnings",
+            -8.32
+          ],
+          [
+            "momentum_press",
+            -8.24
+          ],
+          [
+            "macro_headwind",
+            -7.32
+          ],
+          [
+            "analyst_downgrade",
+            -0.92
+          ]
+        ],
+        "pos": [
+          [
+            "activation_coverage",
+            1.16
+          ],
+          [
+            "purchase_intent",
+            1.16
+          ],
+          [
+            "ugc",
+            1.16
+          ]
+        ]
+      },
+      "channel_mix": {
+        "news": 8,
+        "sns": 2,
+        "community": 2
+      },
+      "buzz_registry_share": 0.583,
+      "counts": {
+        "pos": 1,
+        "neu": 5,
+        "neg": 6
+      },
+      "n_items": 12,
+      "v_today_w": 95.4643,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 536,
+      "sov_source": "objective",
+      "owned_engagement": 0.5571,
+      "delta_attrib": {
+        "sentiment": -3.24,
+        "buzz": -0.49,
+        "engagement": -0.03,
+        "sov": -0.34
+      },
+      "delta": -4.08
+    },
+    "EU": {
+      "GMAI": 26.1,
+      "band": "경고",
+      "NSS": -0.6386,
+      "components": {
+        "sentiment": 0.1807,
+        "buzz": 0.441,
+        "engagement": 0.5505,
+        "sov": 0.0446
+      },
+      "contrib": {
+        "sentiment": 8.13,
+        "buzz": 8.82,
+        "engagement": 8.26,
+        "sov": 0.89
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "bluesky": 41,
+        "mastodon": 2,
+        "youtube": 45,
+        "reddit": 30
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 81.5,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 5.8,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "negative_earnings",
+            -13.56
+          ],
+          [
+            "macro_headwind",
+            -7.21
+          ],
+          [
+            "resale_price_drop",
+            -1.72
+          ],
+          [
+            "incidental_mention",
+            -1.44
+          ]
+        ],
+        "pos": [
+          [
+            "heritage",
+            1.15
+          ]
+        ]
+      },
+      "channel_mix": {
+        "news": 9,
+        "sns": 1,
+        "community": 2
+      },
+      "buzz_registry_share": 0.583,
+      "counts": {
+        "pos": 1,
+        "neu": 3,
+        "neg": 8
+      },
+      "n_items": 12,
+      "v_today_w": 109.149,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 663,
+      "sov_source": "objective",
+      "owned_engagement": 0.5571,
+      "delta_attrib": {
+        "sentiment": -0.21,
+        "buzz": 2.63,
+        "engagement": -0.22,
+        "sov": -0.18
+      },
+      "delta": 2.02
+    }
+  },
+  "global": {
+    "GMAI": 24.93,
+    "band": "경고",
+    "delta": 0.68,
+    "delta_attrib": {
+      "sentiment": -1.34,
+      "buzz": 2.71,
+      "engagement": -0.5,
+      "sov": -0.18
+    },
+    "sentiment_weighted": 0.2005
+  },
+  "missing_blocks": [],
+  "triggers": [
+    "NEA in 경고 band (GMAI=19.24)",
+    "NA in 경고 band (GMAI=27.45)",
+    "EU in 경고 band (GMAI=26.1)"
+  ],
+  "triggers_v2": [
+    {
+      "code": "band_alert",
+      "region": "NEA",
+      "gmai": 19.24
+    },
+    {
+      "code": "band_alert",
+      "region": "NA",
+      "gmai": 27.45
+    },
+    {
+      "code": "band_alert",
+      "region": "EU",
+      "gmai": 26.1
+    }
+  ],
+  "region_weights_used": {
+    "NEA": 0.35,
+    "SEA": 0.12,
+    "NA": 0.25,
+    "EU": 0.28
+  }
+}
