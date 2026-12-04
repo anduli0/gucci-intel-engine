@@ -35,9 +35,10 @@
 
 케링 진영에서는 승계의 비대칭과 그룹 서사 재편이 동시에 드러났다 — 발렌시아가 신임 CD 마르틴 로즈가 11월 16일 취임해 109년 역사상 첫 여성 CD가 됐지만 2주째 신작 없이 데미안 허스트 협업·르 시티 백 25주년 아카이브·향수 10종 확장으로 과도기를 메웠고(첫 컬렉션은 2027년 3월)[11], 그룹 최대 매출 하우스인 생로랑은 바카렐로 퇴진 후 7주가 넘도록 후임을 발표하지 못했다[12]. CD가 공석인 알렉산더 맥퀸은 매각 대신 전 세계 직영 135개 매장의 절반을 연내 닫고 이탈리아 공장 181명 중 54명을 감원하는 '축소 재생' 노선을 재확인했다[13]. 한편 그룹은 12월 2일 부셰론·포멜라토·도도·킬린을 다루는 '주얼리 데이'를 투자자 대상 별도 행사로 예고했는데, 주얼리는 3분기 11~12% 성장한 그룹 내 유일한 두 자릿수 성장축이다[6][7].
 
-![마르틴 로즈 발렌시아가 첫 여성 CD 취임, 과도기 아카이브·향수로 노출](https://assets-keringcom.keringapps.com/Martine_Rose_300x300_8ecdf3c0bc.jpg "Kering / Marie Claire / Dazed|https://www.kering.com/en/news/martine-rose-appointed-creative-director-of-balenciaga/")
 
 LVMH 진영에서는 '평단 인정'과 '신뢰 논란'이 같은 주에 나왔다 — 조너선 앤더슨이 11월 30일 패션 어워즈에서 3년 연속 '올해의 디자이너'를 수상하며 디올의 창의적 리더십을 공식 인정받은 반면(다만 이는 평단 심사 결과이지 매출·중국 수요 회복과는 별개 지표다)[14], 디올 홀리데이 애니메이션의 생성형 AI 사용 의혹은 11월 28일 기준 3주 넘게 이어지며 증거 없는 부인만 반복됐다[15]. 사라 버튼의 지방시 SS27 컬렉션이 뤽상부르 공원에서 공개돼 '파리의 일상' 테마의 저비용·고접근성 쇼잉을 실험했고[16], 루이비통은 홀리데이 캠페인을 윈도·시부야 팝업·뷰티 라인으로 한 달 가까이 끊김 없이 가동했다[17].
+
+![루이비통 홀리데이 2026 캠페인 한 달 전개](https://hauteliving.com/wp-content/uploads/2026/11/louis-vuitton-holiday-2026-campaign-lead.webp "Haute Living / Resident / Pause Magazine|https://hauteliving.com/2026/11/louis-vuitton-holiday-2026/801781/")
 
 에르메스-샤넬 진영에서는 궤적이 엇갈렸다 — 에르메스는 버킨 리세일 프리미엄 붕괴와 UBS 매도 유지로 희소성 모델의 균열을 드러낸 반면[1][9], 샤넬은 블라지 신규 디자인의 중고 프리미엄을 유지하며 12월 2일 로마 파르네세궁 메티에다르 2027 쇼를 예고해 헤리티지 화제성을 이어갔다[2][18]. 두 하우스 모두 블랙프라이데이·사이버먼데이에 무할인 정책을 고수해 가격 통제를 가치 방어 수단으로 재확인했다[19].
 
@@ -200,9 +201,10 @@ This week's group-level moves converge on one sentence — even within the same 
 
 Within Kering, the asymmetry of succession and a reshaping of the group narrative surfaced simultaneously — Balenciaga's new creative director Martine Rose took office on November 16 as the house's first female CD in its 109-year history, but two weeks on she has yet to show new work, filling the transition with a Damien Hirst collaboration, a 25th-anniversary Le City bag archive presentation, and a 10-fragrance expansion (her first collection is set for March 2027)[11], while Saint Laurent, the group's highest-revenue house, went more than seven weeks without naming a successor to Vaccarello[12]. Alexander McQueen, still without a creative director, reconfirmed a "shrink-to-survive" path over a sale — closing half of its 135 directly operated stores worldwide within the year and cutting 54 of 181 staff at its Italian factory[13]. Meanwhile the group previewed a dedicated investor-facing "Jewelry Day" on December 2 covering Boucheron, Pomellato, DoDo, and Qeelin — jewelry being the group's only double-digit growth engine, up 11-12% in Q3[6][7].
 
-![Martine Rose takes office as Balenciaga's first female creative director, bridging the gap with archive and fragrance exposure](https://assets-keringcom.keringapps.com/Martine_Rose_300x300_8ecdf3c0bc.jpg "Kering / Marie Claire / Dazed|https://www.kering.com/en/news/martine-rose-appointed-creative-director-of-balenciaga/")
 
 At LVMH, "critical recognition" and a "trust controversy" emerged in the same week — Jonathan Anderson won Designer of the Year for a third consecutive year at the Fashion Awards on November 30, formal critical recognition of his creative leadership at Dior (though this is a critics'-jury outcome distinct from sales or China-demand recovery metrics)[14], even as suspicion that Dior's holiday animation used generative AI continued for more than three weeks as of November 28, met only with evidence-free denials[15]. Sarah Burton's Givenchy SS27 collection was unveiled at the Jardin du Luxembourg, experimenting with a low-cost, high-accessibility show format under a "everyday Paris" theme[16], and Louis Vuitton ran its holiday campaign continuously for nearly a month across windows, a Shibuya pop-up, and its beauty line[17].
+
+![Louis Vuitton Holiday 2026 campaign runs for a month](https://hauteliving.com/wp-content/uploads/2026/11/louis-vuitton-holiday-2026-campaign-lead.webp "Haute Living / Resident / Pause Magazine|https://hauteliving.com/2026/11/louis-vuitton-holiday-2026/801781/")
 
 At Hermes-Chanel, the two houses' trajectories diverged — Hermes exposed cracks in its scarcity model via the Birkin resale-premium collapse and UBS's maintained Sell rating[1][9], while Chanel sustained its secondhand premium on Blazy's new designs and previewed its Metiers d'Art 2027 show at the Palazzo Farnese in Rome on December 2, extending its heritage buzz[2][18]. Both houses held firm on a no-discount policy through Black Friday and Cyber Monday, reconfirming price control as a value-defense tool[19].
 

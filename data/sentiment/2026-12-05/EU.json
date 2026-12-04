@@ -1,0 +1,83 @@
+[
+  {
+    "id": "EU-2026-12-05-01",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Kering flags softening luxury demand with China weak and French/German unrest hurting tourist-dependent EU retail / counter: group reaffirms jewelry 2030 growth plan (unrelated to core thesis)",
+    "signal_tags": ["negative_earnings", "macro_pressure", "tier1"],
+    "confidence": 0.85
+  },
+  {
+    "id": "EU-2026-12-05-02",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: unrest in Paris/Milan/Germany hurt tourism-driven luxury retail bookings / counter: diluted by unrelated neutral Pomellato CEO growth-target factoid",
+    "signal_tags": ["negative_earnings", "macro_pressure", "syndicated"],
+    "confidence": 0.6
+  },
+  {
+    "id": "EU-2026-12-05-03",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: headline/lede read Gucci as 'on cusp of turnaround' with accelerating momentum / counter: conclusion hedges that desirability rebuild and store overhaul will take years not quarters, no clear verdict",
+    "signal_tags": ["mixed", "turnaround_narrative"],
+    "confidence": 0.55
+  },
+  {
+    "id": "EU-2026-12-05-04",
+    "region": "EU",
+    "sentiment": 1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Bernstein's AI-aggregated analysis of social/critical reaction scores Demna's runway debut 7.6/10, net-positive / counter: 'mixed' noted but overall verdict unambiguous and data-driven",
+    "signal_tags": ["independent_judgment", "quantified_demand_data", "creative_direction"],
+    "confidence": 0.8
+  },
+  {
+    "id": "EU-2026-12-05-05",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "purely descriptive holiday gift guide listing Gucci products, press-kit/editorial-promo style with no independent critical verdict",
+    "signal_tags": ["activation_coverage", "promo_discount"],
+    "confidence": 0.8
+  },
+  {
+    "id": "EU-2026-12-05-06",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: organic fan/commenter backlash calling Mariah Carey holiday campaign 'cold,' 'emotionless,' and like 'JCPenney trying to be luxury' / counter: none, clear negative verdict on a major activation (backlash is organic opinion, not subject to promo cap)",
+    "signal_tags": ["controversy", "campaign_backlash", "sns"],
+    "confidence": 0.75
+  },
+  {
+    "id": "EU-2026-12-05-07",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "genuine consumer forum thread weighing which Gucci bag to buy against resale/durability/price, no decisive verdict either way",
+    "signal_tags": ["mixed", "community", "purchase_consideration"],
+    "confidence": 0.5
+  },
+  {
+    "id": "EU-2026-12-05-08",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "competitor (Louis Vuitton/LVMH leadership change) news with no direct comparative claim against Gucci; SOV/context only, not Gucci sentiment",
+    "signal_tags": ["competitor_context", "sov_only"],
+    "confidence": 0.6
+  },
+  {
+    "id": "EU-2026-12-05-09",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "fan/street-style engagement post on Demna-era Gucci Milan show drew favorable commentary, but engagement/date unverifiable and confidence falls below 0.5 threshold, so polarity demoted to neutral per rubric",
+    "signal_tags": ["fandom", "sns", "unverified_metrics", "low_confidence_demoted"],
+    "confidence": 0.45
+  }
+]
