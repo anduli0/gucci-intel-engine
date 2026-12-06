@@ -16,6 +16,8 @@
 
 결론부터 말하면 인하는 비용이었다 — 구찌는 패드록 크리스털 백을 3,500에서 2,450유로로 약 30% 내리고 중국 일부 품목은 최대 40%까지 내렸으나, 루이비통은 "브랜드 가치 훼손"이라며 따르지 않았다[1][2][3]. 같은 환경에서 먼저 백기를 든 쪽이 구찌라는 해석이 네 권역 보도의 공통 뼈대가 됐고, 북미는 골드만삭스가 4분기 전망을 하향하고 회복을 2027년으로 미뤘으며 유럽은 코르타이요 시계 공장이 95개 중 30개 일자리를 줄여 노조 반발을 샀다[4][6]. 균형추도 있다 — 박보검 전개와 성도 이벤트, 마닐라 디너가 온기를 더했으나 수요 회복이 아닌 활성화로 본다[7][9].
 
+![구찌 스위스 시계부문 코르타이요 30개 일자리 감축, 노조 반발](https://r.fashionunited.com/fbYNv1f3FRE1ZGEFbd0w8cfMg3_r-C2SC5PmeB2SCg8/resize:fit:1200:630:0/gravity:ce/quality:70/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTEvMTgvZ3VjY2ktY2xwLXMyNy0wNTkteW1pb2NodDYtMjAyNi0xMC0wOS0ycHhyYW85ai0yMDI2LTExLTE4Lmp4bA.jpeg "FashionUnited UK|https://fashionunited.uk/news/business/gucci-watchmaking-division-cuts-30-jobs-in-switzerland/2026111891460")
+
 ## 2. 근거와 반론 — 진짜 위험은 북미 품질·CS 불만이다
 
 가장 주의할 대목은 북미의 오가닉 소비자 반응이다 — 트러스트파일럿의 고객서비스·반품·하드웨어 불만과 퍼스포럼의 리세일 하락·"안전한 구매인가" 회의는 브랜드가 통제하는 캠페인과 달리 자발적 신호라 더 무겁다[13][14][15]. 머라이어 캐리 영상은 조롱받았고 동북아는 짝퉁 수선집·시계 마감 비판, 동남아는 위조품 단속이 이어졌다[16][19][20][17]. 복수 구매 같은 반론도 있으나, 판매 접점의 품질·CS 불만은 인하로 유입된 신규 구매자를 이탈시켜 인하 효과 자체를 갉아먹는다[18].
