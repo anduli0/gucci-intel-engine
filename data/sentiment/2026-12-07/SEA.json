@@ -1,0 +1,74 @@
+[
+  {
+    "id": "SEA-2026-12-07-001",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Kering CEO frames demand as softening with China as main headwind and industry now fighting over market share; sustained negative-momentum framing overhangs Gucci's regional recovery story.",
+    "signal_tags": ["negative_earnings", "macro_demand", "china_exposure"],
+    "confidence": 0.75
+  },
+  {
+    "id": "SEA-2026-12-07-002",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Purely descriptive write-up of a Gucci-staged holiday dinner (celebrity guest list, venue) with celebratory tone but no independent evaluative verdict; activation-coverage discount applies.",
+    "signal_tags": ["activation_coverage", "celebrity"],
+    "confidence": 0.8
+  },
+  {
+    "id": "SEA-2026-12-07-003",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Descriptive style-roundup of the same Gucci holiday dinner framed as a gift-guide tie-in; no independent critical judgment, so activation discount floors it at neutral.",
+    "signal_tags": ["activation_coverage", "celebrity"],
+    "confidence": 0.8
+  },
+  {
+    "id": "SEA-2026-12-07-004",
+    "region": "SEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Regional campaign roundup describing Gucci Gift 2026 / Mariah Carey campaign and Butterfly collection in brand-marketing-derived language with no independent critique.",
+    "signal_tags": ["activation_coverage", "campaign"],
+    "confidence": 0.8
+  },
+  {
+    "id": "SEA-2026-12-07-005",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Organic third-party/fan backlash calling the Gucci x Mariah Carey holiday campaign 'sterile, cold,' 'depressing' and 'boring,' including a comparison to a mass-market retailer; not subject to activation discount since it is audience reaction, not brand-staged content.",
+    "signal_tags": ["campaign_backlash", "sns", "mixed_thesis_na_clear_negative"],
+    "confidence": 0.7
+  },
+  {
+    "id": "SEA-2026-12-07-006",
+    "region": "SEA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "Thai fan community thread celebrating BTS Jin's viral moment with Gucci at Milan Fashion Week; genuine fandom enthusiasm but damped per fandom-spike trap and stale-dating flag.",
+    "signal_tags": ["fandom", "ambassador", "stale_flagged"],
+    "confidence": 0.45
+  },
+  {
+    "id": "SEA-2026-12-07-007",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: explainer questions whether Gucci is 'still worth buying' citing 13 straight quarters of revenue decline and ~40% price cuts / counter: notes Demna's debut as a forward-looking factor; dominant frame is skeptical-critical, magnitude capped as FAQ-style explainer rather than emotionally charged viral post.",
+    "signal_tags": ["negative_earnings", "value_for_money", "mixed"],
+    "confidence": 0.6
+  },
+  {
+    "id": "SEA-2026-12-07-008",
+    "region": "SEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "Counterfeit-warehouse bust in Vietnam signals brand-protection/value-perception risk per counterfeit trap; retained only as stale background context, so weighted mild and low-confidence.",
+    "signal_tags": ["counterfeit", "stale_flagged", "background"],
+    "confidence": 0.45
+  }
+]

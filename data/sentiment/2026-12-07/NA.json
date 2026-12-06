@@ -1,0 +1,137 @@
+[
+  {
+    "id": "NA-2026-12-07-001",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Kering CEO directly flags softening demand and China/France headwinds as the dominant near-term framing for Gucci; sustained negative macro narrative from primary trade/business press.",
+    "signal_tags": ["negative_earnings", "macro_headwind"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-07-002",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: corroborates Kering's soft-luxury warning for Gucci / counter: highlights jewelry-expansion ambition as offsetting strategy; dominant thesis remains negative near-term framing, magnitude capped as mixed-but-decided.",
+    "signal_tags": ["negative_earnings", "mixed"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NA-2026-12-07-003",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Purely descriptive WWD write-up of Gucci's own holiday campaign (what it is, who stars) with no independent critical verdict; activation-coverage discount applies.",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NA-2026-12-07-004",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: analyst calls Demna debut 'more good than bad' / counter: 'not a home run', scored below Dior/Chanel peer debuts, with shoes/handbags called uninteresting and some looks vulgar; dominant takeaway is a lukewarm-to-critical independent analyst verdict, capped as mixed-but-decided.",
+    "signal_tags": ["mixed", "creative_direction", "peer_comparison"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NA-2026-12-07-005",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Independent trade analysis framing price cuts after 13 consecutive quarters of falling sales as breaking luxury pricing taboo, with LV explicitly not following -- raises doubts about Gucci's pricing power versus peers; quantified third-party/analyst judgment, not brand-owned coverage.",
+    "signal_tags": ["negative_earnings", "pricing_power", "peer_comparison"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-07-006",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Independent trade report on mass store closures (217 stores, Gucci largest share) and 22% full-year sales plunge, including NA-specific closures; sustained negative framing of structural decline.",
+    "signal_tags": ["negative_earnings", "retail_contraction"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NA-2026-12-07-007",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Coverage of a non-Kering-affiliated 'Gucci' heiress side venture (AGCF/Unity line) riding the Gucci name via political/lifestyle press; not brand-controlled activation nor genuine public opinion about the Kering Gucci brand, so treated as neutral incidental mention despite sellout framing.",
+    "signal_tags": ["brand_adjacent", "not_brand_affiliated"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NA-2026-12-07-008",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: independent consumer value-guide flags hardware plating wear, loose screws, stitching/zipper issues on newer Marmont bags / counter: praises older-era leather quality; dominant thesis questions current quality consistency under Demna, mixed-but-decided cap applies.",
+    "signal_tags": ["quality_complaint", "mixed"],
+    "confidence": 0.65
+  },
+  {
+    "id": "NA-2026-12-07-009",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Independent resale-market guide quantifying Gucci bags depreciating 30-45% immediately post-purchase, explicitly worse than Hermes/Chanel/LV peers, attributed to oversaturated logoed styles; quantified third-party demand/resale data per rubric, unambiguous negative thesis.",
+    "signal_tags": ["resale_value", "peer_comparison"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NA-2026-12-07-010",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "Independent fashion-criticism piece arguing Gucci's Times Square spectacle was viral but culturally derivative of Demna's Balenciaga language and lacking a distinct Gucci POV, risking alienating traditionalist customers; aging/background item so magnitude capped despite charged framing.",
+    "signal_tags": ["creative_direction", "aging_background"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NA-2026-12-07-011",
+    "region": "NA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Recurring internet meme format (Gucci Morty) is buzz/volume signal, not evaluative sentiment toward the brand; no discernible pro- or anti-Gucci stance, damped per fandom/meme-volume handling.",
+    "signal_tags": ["meme", "buzz_volume", "aging_background"],
+    "confidence": 0.5
+  },
+  {
+    "id": "NA-2026-12-07-012",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Direct organic social commentary on Gucci's own holiday campaign is backlash against an activation, which the rubric exempts from the activation-coverage magnitude cap; quotes ('JCPenney trying to be luxury', 'outdated') are clear, emotional negative consumer sentiment.",
+    "signal_tags": ["backlash", "campaign_criticism"],
+    "confidence": 0.75
+  },
+  {
+    "id": "NA-2026-12-07-013",
+    "region": "NA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "Community thread reporting hardware fading/durability complaints on Marmont bags, corroborating independent quality concerns elsewhere; confidence tempered by blocked direct fetch (title/snippet only), magnitude held at 0.5.",
+    "signal_tags": ["quality_complaint", "community_signal"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NA-2026-12-07-014",
+    "region": "NA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "thesis: mixed but net-positive community reports on Gucci.com ordering/customer service (prompt responses, careful packaging) / counter: fetch blocked, snippet-only; genuine third-party consumer-experience praise, capped for mixedness and source-access limits.",
+    "signal_tags": ["customer_service", "mixed"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NA-2026-12-07-015",
+    "region": "NA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "Independent T2 culture-outlet year-end editorial recognition naming Gucci among brands defining 2026 amid Demna's visibility -- third-party editorial validation rather than brand-owned promo, but award/list-style mention capped at 0.5 given no deep critical justification.",
+    "signal_tags": ["editorial_validation", "awards"],
+    "confidence": 0.6
+  }
+]
