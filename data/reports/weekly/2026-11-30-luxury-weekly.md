@@ -19,7 +19,6 @@
 
 이번 주 데이터에서 가장 뚜렷한 구조적 전진은, 지난주까지 '상대적으로 덜 식은 피난처'로 읽히던 희소성(scarcity) 기반 가격 방어 그 자체에 금이 갔다는 점이다 — 희소성의 상징인 버킨·켈리의 리세일 프리미엄이 2022년 정점 정가의 2.6배에서 2026년 3분기 1.7배로 무너졌고, 프리미엄율로는 약 160%에서 약 70%로 떨어졌다[1]. 다만 가격 동력이 사라진 것이 아니라 '공급 통제'에서 '크리에이티브 교체 초기의 투기 수요'로 옮겨갔다고 보는 것이 정확하며, 같은 주 블라지 체제 샤넬의 신규 디자인은 중고가가 정가보다 13~15% 높게 유지됐다[2]. 두 번째 변곡은 재평가의 방아쇠가 '나쁜 뉴스'에서 '뉴스의 부재'로 바뀌었다는 데 있다 — 새 악재 공시가 없는데도 한 주에 여섯 건 넘는 투자은행 목표가 하향이 케링·LVMH·몽클레르에 집중됐다[3][4][5]. 본 분석의 판단은, 거시 역풍이 '구찌만의 문제'라는 비판을 약화시키는 동안 케링이 12월 2일 주얼리 데이와 '세 명의 여성 디자이너' 구도로 턴어라운드 서사의 중심에서 구찌를 의도적으로 비켜 세우면서, 그룹 포트폴리오 안에서 구찌의 역성장이 오히려 더 도드라졌다는 데 있다[6][7][8].
 
-![버킨·켈리 리세일가 2.6배→1.7배, 프리미엄 약 160%→70%](https://img.biggo.com/0aFbD_4tIN2DH6gWpy8hw39iP-m0kVcV77jaJOgg5Kk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEwL2Y3MmU0MDQ0LWFmNzMtNGUwMy1iMWVhLTQ4OGUwZTkzNzA5OF8xNzkyNjIyMzk0X2RlZmF1bHQuanBn.jpg "Bernstein via BigGo Finance / BNN Bloomberg|https://finance.biggo.com/news/f72e4044-af73-4e03-b1ea-488e0e937098")
 
 ## 2. 주간 요약 — 희소성이 깨지고, 그 자리를 '교체 초기 투기'가 메운다
 
@@ -185,7 +184,6 @@ Meta | Period covered 2026-11-24 to 2026-11-30 (week ending 2026-11-30) · Data 
 
 The sharpest structural advance in this week's data is that scarcity-based price defense itself — the mechanism that had read as the "relatively less-cooled safe haven" through last week — has now cracked: the resale premium on the Birkin and Kelly, the very symbols of scarcity, collapsed from 2.6x retail at the 2022 peak to 1.7x in Q3 2026, with the premium rate falling from roughly 160% to roughly 70%[1]. That said, the pricing engine has not disappeared but shifted — from "supply control" to "early-creative-transition speculative demand" — and in the same week, Chanel's new designs under the Blazy regime held a 13-15% resale premium above retail[2]. A second inflection is that the re-rating trigger has shifted from "bad news" to the absence of news — more than six analyst target-price cuts hit Kering, LVMH, and Moncler in a single week with no accompanying new negative disclosure[3][4][5]. Our read is that while the macro headwind has weakened the "Gucci-only problem" critique, Kering has deliberately moved Gucci off-center in its turnaround narrative via the December 2 Jewelry Day and the "three female designers" framing, making Gucci's own contraction stand out more starkly within the group portfolio[6][7][8].
 
-![Birkin/Kelly resale price falls from 2.6x to 1.7x, premium from roughly 160% to roughly 70%](https://img.biggo.com/0aFbD_4tIN2DH6gWpy8hw39iP-m0kVcV77jaJOgg5Kk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEwL2Y3MmU0MDQ0LWFmNzMtNGUwMy1iMWVhLTQ4OGUwZTkzNzA5OF8xNzkyNjIyMzk0X2RlZmF1bHQuanBn.jpg "Bernstein via BigGo Finance / BNN Bloomberg|https://finance.biggo.com/news/f72e4044-af73-4e03-b1ea-488e0e937098")
 
 ## 2. Week in Review — Scarcity Cracks, and Early-Transition Speculation Fills the Gap
 

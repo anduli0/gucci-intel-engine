@@ -24,7 +24,6 @@
 
 이번 주의 지배 구조는 하나로 수렴한다 — 성장 서사의 무게중심이 가죽제품에서 뚜렷이 벗어났다. 지난주 보고서가 희소성 기반 가격 방어의 균열을 짚었다면, 이번 주는 그 균열의 반대편에서 자본이 어디로 흘러가는지가 숫자로 드러났다. 케링은 주얼리를 2030년까지 2배로, 전용 매장을 9월 말 210개에서 약 275개로 늘리고 중기 영업이익률을 2025년 3.4%에서 두 자릿수로 끌어올리겠다는 로드맵을 제시했고[1][2], 같은 주 리슈몽 주얼리 메종은 FY2026 매출 165억 유로·영업이익률 30.5%로 이 카테고리가 가방·시계보다 구조적으로 견조함을 재확인했다[8]. 2026년 하이주얼리 매출은 전년 대비 20% 늘고 '럭셔리 주얼리' 검색량이 50% 증가한 반면 '럭셔리 워치' 검색량은 45% 줄었다[9]. 수요·수익성·검색 관심이 한 방향으로 주얼리를 가리켰다.
 
-![케링 주얼리 데이: 주얼리 2030년까지 2배, 전용 매장 275개 확대](https://assets-keringcom.keringapps.com/KDJ_CP_f98964e793.png "Kering|https://www.kering.com/en/news/kering-jewelry-day-accelerating-the-jewelry-journey/")
 
 이에 더해 창작의 무게중심도 같은 주 흔들렸다 — 케링은 맥퀸에 마르지엘라 출신 버지니아 부를리나를 선임하고, 바카렐로의 생로랑 10년 체제 종료를 공식화했으며(후임 미정, 카말리 유력), 11월 가동한 발렌시아가 마틴 로즈 체제까지 더해 핵심 하우스 셋을 같은 창(window) 안에서 교체했다[3][4][5]. 다만 이 전환에도 균형추가 분명하다 — 자본과 창작을 동시에 재배치한다는 것은 역량의 집중이 아니라 분산일 수도 있고, 금값 원가 압박과 시장 불신이라는 역풍이 함께 작동한다[6][7][10]. 정리하자면 '성장축은 주얼리로 넘어갔고 창작은 동시 리셋에 들어갔으나, 둘 다 아직 확정된 종착점은 아니다'가 이번 주 구조의 정확한 묘사다.
 
@@ -170,7 +169,6 @@ The sharpest structural advance in this week's data is that the capital shift aw
 
 This week's dominant structure converges on one point — the center of gravity of the growth narrative has clearly moved off leather goods. Where last week's report flagged a crack in scarcity-based price defense, this week the opposite side of that crack came into view as numbers: where the capital is flowing. Kering laid out a roadmap to double jewelry by 2030, grow dedicated stores from 210 at end-September to roughly 275, and lift the mid-term operating margin from 3.4% (2025) into double digits[1][2], while Richemont's jewelry maisons reconfirmed the category's structural resilience over bags and watches with FY2026 revenue of €16.5bn at a 30.5% operating margin[8]. High-jewelry sales rose 20% year on year in 2026 and "luxury jewelry" searches climbed 50% even as "luxury watch" searches fell 45%[9] — demand, profitability and search interest all pointing one way, toward jewelry.
 
-![Kering Jewelry Day: doubling jewelry by 2030, 275 dedicated stores](https://assets-keringcom.keringapps.com/KDJ_CP_f98964e793.png "Kering|https://www.kering.com/en/news/kering-jewelry-day-accelerating-the-jewelry-journey/")
 
 The creative center of gravity shifted in the same week — Kering named Margiela's Virginia Burlina to McQueen, formally ended Vaccarello's decade at Saint Laurent (successor pending, Kamali the frontrunner), and, adding the Martine Rose era launched at Balenciaga in November, replaced three core houses within one window[3][4][5]. The counterweight is clear, however — relocating capital and creative at the same time can mean dispersal rather than concentration of capability, and it runs alongside gold-cost pressure and market distrust[6][7][10]. In sum, the accurate description of this week's structure is: the growth axis has moved to jewelry and creative has entered a simultaneous reset, but neither has reached a confirmed endpoint.
 
