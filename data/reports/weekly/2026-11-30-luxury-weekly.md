@@ -19,6 +19,8 @@
 
 이번 주 데이터에서 가장 뚜렷한 구조적 전진은, 지난주까지 '상대적으로 덜 식은 피난처'로 읽히던 희소성(scarcity) 기반 가격 방어 그 자체에 금이 갔다는 점이다 — 희소성의 상징인 버킨·켈리의 리세일 프리미엄이 2022년 정점 정가의 2.6배에서 2026년 3분기 1.7배로 무너졌고, 프리미엄율로는 약 160%에서 약 70%로 떨어졌다[1]. 다만 가격 동력이 사라진 것이 아니라 '공급 통제'에서 '크리에이티브 교체 초기의 투기 수요'로 옮겨갔다고 보는 것이 정확하며, 같은 주 블라지 체제 샤넬의 신규 디자인은 중고가가 정가보다 13~15% 높게 유지됐다[2]. 두 번째 변곡은 재평가의 방아쇠가 '나쁜 뉴스'에서 '뉴스의 부재'로 바뀌었다는 데 있다 — 새 악재 공시가 없는데도 한 주에 여섯 건 넘는 투자은행 목표가 하향이 케링·LVMH·몽클레르에 집중됐다[3][4][5]. 본 분석의 판단은, 거시 역풍이 '구찌만의 문제'라는 비판을 약화시키는 동안 케링이 12월 2일 주얼리 데이와 '세 명의 여성 디자이너' 구도로 턴어라운드 서사의 중심에서 구찌를 의도적으로 비켜 세우면서, 그룹 포트폴리오 안에서 구찌의 역성장이 오히려 더 도드라졌다는 데 있다[6][7][8].
 
+![블라지 샤넬 신규 디자인 중고 프리미엄 13~15% 유지](https://s.yimg.com/lo/mysterio/api/d53655a17902586d8db51dfcccdcebfefceb41e38495474663707a6028dceb06/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F93c1121bfbaa8858303d9dade18e27da.jpg "FASHIONPHILE / Yahoo Finance|https://finance.yahoo.com/media-advertising/articles/matthieu-blazy-arrival-chanel-sent-040100184.html")
+
 
 ## 2. 주간 요약 — 희소성이 깨지고, 그 자리를 '교체 초기 투기'가 메운다
 
@@ -27,6 +29,8 @@
 지난주 보고서가 "성장축이 가죽에서 하드럭셔리로 넘어갔다"로 요약됐다면, 이번 주의 결론은 그 하드럭셔리의 가격 논리마저 재검증대에 올랐다는 데 있다. 그리고 가격 동력의 무게중심이 어디로 옮겨갔는지가 드러난다 — 블라지 체제 샤넬의 신규 디자인은 중고 시장에서 수플리시모·아키타입 토트가 13%, 어반 에센셜 백이 15% 프리미엄을 유지했다[2]. 희소성이 깎여나간 자리에서 교체 초기의 투기 수요가 더 강한 가격 동력으로 작동하고 있다는 것이다. 수집가들은 '구하기 어려워서'가 아니라 '새 크리에이티브가 무엇을 만들지 모르기 때문에' 베팅하고 있다.
 
 다만 균형추도 분명하다 — 이 전환이 모든 하우스에 열린 기회는 아니다. 첫째, 버킨 사례는 공급 규율이 한번 이완되면 '역프리미엄' 효과가 영구적이지 않다는 반증이다[1]. 둘째, 에르메스 1~9월 매출은 여전히 환율조정 6.0% 성장했고 레더굿즈가 그 성장을 견인했다는 점에서[10], 희소성 모델이 당장 붕괴한 것은 아니다. 셋째, 샤넬의 프리미엄도 패션파일은 완전 안정화에 12~18개월이 걸린다고 봤다[2]. 정리하자면 '희소성은 약해지고, 교체 투기가 그 틈을 메우지만, 아직 둘 다 확정된 종착점은 아니다'가 이번 주 가격 지형의 정확한 묘사다.
+
+![에르메스 9개월 매출 +6.0%, 레더굿즈 견인](https://myquotabag.com/assets/brief-images/2026-11-november.jpg "Hermès financial disclosure via MyQuotaBag|https://myquotabag.com/brief/2026-11-november/")
 
 ## 3. 브랜드 그룹별 핵심 움직임
 
@@ -184,6 +188,8 @@ Meta | Period covered 2026-11-24 to 2026-11-30 (week ending 2026-11-30) · Data 
 
 The sharpest structural advance in this week's data is that scarcity-based price defense itself — the mechanism that had read as the "relatively less-cooled safe haven" through last week — has now cracked: the resale premium on the Birkin and Kelly, the very symbols of scarcity, collapsed from 2.6x retail at the 2022 peak to 1.7x in Q3 2026, with the premium rate falling from roughly 160% to roughly 70%[1]. That said, the pricing engine has not disappeared but shifted — from "supply control" to "early-creative-transition speculative demand" — and in the same week, Chanel's new designs under the Blazy regime held a 13-15% resale premium above retail[2]. A second inflection is that the re-rating trigger has shifted from "bad news" to the absence of news — more than six analyst target-price cuts hit Kering, LVMH, and Moncler in a single week with no accompanying new negative disclosure[3][4][5]. Our read is that while the macro headwind has weakened the "Gucci-only problem" critique, Kering has deliberately moved Gucci off-center in its turnaround narrative via the December 2 Jewelry Day and the "three female designers" framing, making Gucci's own contraction stand out more starkly within the group portfolio[6][7][8].
 
+![Blazy-era Chanel new designs hold 13-15% resale premium](https://s.yimg.com/lo/mysterio/api/d53655a17902586d8db51dfcccdcebfefceb41e38495474663707a6028dceb06/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F93c1121bfbaa8858303d9dade18e27da.jpg "FASHIONPHILE / Yahoo Finance|https://finance.yahoo.com/media-advertising/articles/matthieu-blazy-arrival-chanel-sent-040100184.html")
+
 
 ## 2. Week in Review — Scarcity Cracks, and Early-Transition Speculation Fills the Gap
 
@@ -192,6 +198,8 @@ This week's dominant structure converges on one point — even Hermes, long cons
 If last week's report could be summarized as "the growth axis shifted from leather to hard luxury," this week's conclusion is that even hard luxury's pricing logic has now gone under re-examination. And where the center of gravity in pricing power has moved becomes clear — Chanel's new designs under the Blazy regime held resale premiums of 13% for the Souplissimo and Archetype totes and 15% for the Urban Essential bag[2]. Where scarcity has eroded, early-transition speculative demand is working as the stronger price engine. Collectors are betting not because an item is "hard to get" but because they don't yet know what the new creative direction will produce.
 
 That said, the counterweight is clear — this shift is not an open opportunity for every house. First, the Birkin case is itself a counter-example showing that once supply discipline loosens, the "reverse premium" effect is not permanent[1]. Second, Hermes's January-September revenue still grew 6.0% on a currency-adjusted basis, driven by leather goods, meaning the scarcity model has not collapsed outright[10]. Third, even Chanel's premium is seen by Fashionphile as needing 12-18 months to fully stabilize[2]. In sum, the accurate description of this week's pricing landscape is: "scarcity is weakening, transition-era speculation is filling the gap, but neither has yet reached a confirmed endpoint."
+
+![Hermes nine-month revenue +6.0%, leather-goods driven](https://myquotabag.com/assets/brief-images/2026-11-november.jpg "Hermes financial disclosure via MyQuotaBag|https://myquotabag.com/brief/2026-11-november/")
 
 ## 3. Key Moves by Brand Group
 
