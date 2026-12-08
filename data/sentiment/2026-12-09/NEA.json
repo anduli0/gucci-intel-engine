@@ -1,0 +1,191 @@
+[
+  {
+    "id": "NEA-001",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Kering CEO says luxury demand slowing again, China biggest headwind, Gucci weakness persists / counter: none, straight negative-momentum framing",
+    "signal_tags": ["negative_earnings", "demand_slowdown", "china_headwind", "trade_press"],
+    "confidence": 0.9
+  },
+  {
+    "id": "NEA-002",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Korean wire of same Kering demand-slowdown warning citing China headwind and Gucci weakness; sustained negative framing",
+    "signal_tags": ["negative_earnings", "demand_slowdown", "china_headwind"],
+    "confidence": 0.9
+  },
+  {
+    "id": "NEA-003",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Plain factual reporting of L'Oreal accelerating Gucci Beauty launch timeline; no evaluative verdict on the brand",
+    "signal_tags": ["licensing", "beauty_category", "schedule_news"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NEA-004",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Descriptive write-up of brand-staged Osaka store anniversary event; purely activation coverage with no independent verdict",
+    "signal_tags": ["activation_coverage", "store_event"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NEA-005",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Snap/attendee listing of brand-staged anniversary reception; descriptive activation coverage, no evaluative stance",
+    "signal_tags": ["activation_coverage", "celebrity_attendance"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NEA-006",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Brand-sourced ambassador appointment announcement with press-kit praise language; descriptive activation, not independent opinion",
+    "signal_tags": ["activation_coverage", "ambassador_appointment", "fandom"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NEA-007",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Gucci breaking luxury's price-only-rises taboo after 13 straight quarters of declining sales / counter: LVMH resisting cuts frames Gucci as the weaker, concession-making player",
+    "signal_tags": ["price_cut", "negative_earnings", "mixed", "peer_comparison"],
+    "confidence": 0.75
+  },
+  {
+    "id": "NEA-008",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: unprecedented price cuts framed as rule-breaking amid falling Q3 sales (-6% YoY) and declining China/Japan footfall / counter: none, independent trade analysis with quantified decline data",
+    "signal_tags": ["price_cut", "negative_earnings", "china_headwind", "trade_press"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NEA-009",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Store closures in Shanghai and CEO's own 'grandma's house' characterization plus plan to close ~125 stores by 2030; emotionally charged, unambiguous negative",
+    "signal_tags": ["store_closure", "negative_earnings", "china_headwind", "design_criticism"],
+    "confidence": 0.9
+  },
+  {
+    "id": "NEA-010",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Templated SEO/aggregator-style brand-history recap with low organic signal; factual recap, flagged as likely bot/content-farm adjacent",
+    "signal_tags": ["low_quality_source", "f1_sponsorship", "mixed"],
+    "confidence": 0.4
+  },
+  {
+    "id": "NEA-011",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Community post documents resale values collapsing to 30-60% (under 20% for less popular styles) after official price cuts; quantified independent devaluation data, organic consumer warning",
+    "signal_tags": ["resale_devaluation", "price_cut", "value_for_money"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NEA-012",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Community post flags ~100 store closures plus 30-40% price cuts as breaking the 'luxury holds value' assumption; organic consumer-facing negative verdict with quantified detail",
+    "signal_tags": ["resale_devaluation", "store_closure", "price_cut", "value_for_money"],
+    "confidence": 0.85
+  },
+  {
+    "id": "NEA-013",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Old (2023) resurfaced thread on Gyeongbokgung cultural-appropriation debate, outside freshness window; two-sided debate with no clear verdict, weighted near zero per collector note",
+    "signal_tags": ["mixed", "stale", "cultural_controversy"],
+    "confidence": 0.4
+  },
+  {
+    "id": "NEA-014",
+    "region": "NEA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "Organic fan-community reaction to Park Bo-gum at Gucci LA event; genuine fandom enthusiasm but damped per fandom-spike trap",
+    "signal_tags": ["fandom", "ambassador_appointment"],
+    "confidence": 0.65
+  },
+  {
+    "id": "NEA-015",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: organic community discussion of Gucci's sales decline, Demna changes and price cuts in skeptical/critical tone / counter: humorous framing dilutes intensity",
+    "signal_tags": ["mixed", "design_criticism", "negative_earnings"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NEA-016",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Long-term owned-product review; engagement/verdict tone not visible in summary, treated as neutral factual review pending clearer evaluative signal",
+    "signal_tags": ["consumer_review", "value_for_money"],
+    "confidence": 0.45
+  },
+  {
+    "id": "NEA-017",
+    "region": "NEA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "thesis: reviewer explicitly endorses Demna's polarizing Gucci aesthetic ('I love it') / counter: video frames the direction as broadly love-it-or-hate-it among audiences",
+    "signal_tags": ["mixed", "design_criticism", "stale"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NEA-018",
+    "region": "NEA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "Independent trade-press critique praising Demna's debut Gucci collection as blending classic glamour with his signature sensibility; favorable but outside freshness window so capped",
+    "signal_tags": ["design_praise", "trade_press", "stale"],
+    "confidence": 0.65
+  },
+  {
+    "id": "NEA-019",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Official brand-owned announcement of F1/Alpine sponsorship; brand-owned promo copy = neutral per rubric, outside freshness window",
+    "signal_tags": ["activation_coverage", "f1_sponsorship", "stale"],
+    "confidence": 0.75
+  },
+  {
+    "id": "NEA-020",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: worst-ever quarterly results stated / counter: stock jumped 10% on less-severe-than-feared decline and stabilization hopes; genuine two-sided outcome with no single verdict, stale background context",
+    "signal_tags": ["mixed", "negative_earnings", "stale"],
+    "confidence": 0.5
+  },
+  {
+    "id": "NEA-021",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "T1 trade-press factual report of F1/Alpine sponsorship deal terms; descriptive, no evaluative verdict, outside freshness window",
+    "signal_tags": ["activation_coverage", "f1_sponsorship", "stale"],
+    "confidence": 0.75
+  }
+]

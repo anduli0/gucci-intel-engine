@@ -1,0 +1,137 @@
+[
+  {
+    "id": "EU-001",
+    "region": "EU",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "thesis: CEO pledges to increase, not cut, product spend to protect quality across Gucci/group / counter: strategic statement, not consumer-facing proof yet",
+    "signal_tags": ["corporate_strategy", "quality_investment"],
+    "confidence": 0.7
+  },
+  {
+    "id": "EU-002",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "T1 trade press reports softening luxury demand (China headwind) plus French riots hitting Paris tourist spend relevant to Gucci",
+    "signal_tags": ["negative_earnings", "macro_headwind"],
+    "confidence": 0.8
+  },
+  {
+    "id": "EU-003",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Qeelin gold-line launch for diversification / counter: explicitly frames Gucci as still ~half of profit despite three-plus years of sales declines",
+    "signal_tags": ["negative_earnings", "incidental_mention"],
+    "confidence": 0.6
+  },
+  {
+    "id": "EU-004",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Kering takes stake in Willy Chavarria label / counter: piece explicitly notes Gucci's turnaround continues to lag",
+    "signal_tags": ["negative_earnings", "incidental_mention"],
+    "confidence": 0.55
+  },
+  {
+    "id": "EU-005",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Direct negative earnings coverage: Gucci China revenue falls, comparable sales down 6%, DOS sales down 9%",
+    "signal_tags": ["negative_earnings"],
+    "confidence": 0.85
+  },
+  {
+    "id": "EU-006",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Continued organic backlash to AI-generated campaign imagery called cheap/lazy, undercutting craftsmanship positioning",
+    "signal_tags": ["controversy", "ai_backlash"],
+    "confidence": 0.75
+  },
+  {
+    "id": "EU-007",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: holiday campaign draws mixed reactions / counter: quoted commenter language skews negative (sterile, cold, doesn't feel luxe) with no strong positive counterweight shown; organic backlash against activation not subject to positive cap",
+    "signal_tags": ["mixed", "activation_coverage", "sns_reaction"],
+    "confidence": 0.55
+  },
+  {
+    "id": "EU-008",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: forum split on Demna's runway debut / counter: no dominant verdict, genuine two-sided reaction (approving vs. cliche)",
+    "signal_tags": ["mixed", "creative_direction"],
+    "confidence": 0.6
+  },
+  {
+    "id": "EU-009",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Specific, detailed community QC complaints (chipped paint, worn hardware, holes, falling rhinestones) echoing craftsmanship concerns",
+    "signal_tags": ["quality_complaint"],
+    "confidence": 0.65
+  },
+  {
+    "id": "EU-010",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: steady holiday forum traffic / counter: explicitly described as split between satisfied owners and complaints, no dominant mood",
+    "signal_tags": ["mixed", "community_activity"],
+    "confidence": 0.5
+  },
+  {
+    "id": "EU-011",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Logged as a checked-but-dry source check with no Gucci-specific content to label",
+    "signal_tags": ["no_signal"],
+    "confidence": 0.9
+  },
+  {
+    "id": "EU-012",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Meme-level TikTok trend volume using brand name, not an evaluative statement about the brand; damped per fandom/meme trap",
+    "signal_tags": ["fandom_trap", "meme_buzz"],
+    "confidence": 0.55
+  },
+  {
+    "id": "EU-013",
+    "region": "EU",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "Purely descriptive trade-press write-up of the Mariah Carey campaign (what/who/where) with no outlet verdict; activation-coverage discount applies",
+    "signal_tags": ["activation_coverage"],
+    "confidence": 0.7
+  },
+  {
+    "id": "EU-014",
+    "region": "EU",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "thesis: BoF's independent analysis frames new Paris flagship as a favorable retail-strategy blueprint expected to be a top-revenue store / counter: store opening is activation coverage, capped despite evaluative verdict",
+    "signal_tags": ["activation_coverage", "retail_strategy"],
+    "confidence": 0.65
+  },
+  {
+    "id": "EU-015",
+    "region": "EU",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "Data breach exposing 7.4M customer records across Gucci/Balenciaga/McQueen, GDPR regulatory notification required",
+    "signal_tags": ["controversy", "data_breach", "privacy"],
+    "confidence": 0.85
+  }
+]
