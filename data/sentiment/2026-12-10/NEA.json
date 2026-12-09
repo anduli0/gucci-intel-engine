@@ -1,0 +1,191 @@
+[
+  {
+    "id": "NEA-001",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Gucci cutting prices breaks years of hike pattern, signaling weak demand / counter: framed as rare market-wide reversal, not Gucci-specific failure",
+    "signal_tags": ["price_cut", "demand_weakness", "mixed"],
+    "confidence": 0.65
+  },
+  {
+    "id": "NEA-002",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: 30% price cut amid luxury downturn signals weakness / counter: contrasted neutrally with LV holding firm",
+    "signal_tags": ["price_cut", "demand_weakness", "peer_comparison"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NEA-003",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Gucci's 30% cut exposes a pricing dilemma tied to middle-class pullback, read as structural weakness vs LV's hesitation",
+    "signal_tags": ["price_cut", "demand_weakness", "negative_earnings"],
+    "confidence": 0.65
+  },
+  {
+    "id": "NEA-004",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: Gucci resale growth (+29%) trails every major peer (Hermes/Chanel/YSL/LV), price cuts framed as inventory clearance amid soft demand -- quantified third-party peer comparison",
+    "signal_tags": ["resale_underperformance", "peer_comparison", "price_cut"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NEA-005",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: turnaround narrative (Demna debut narrowing decline, Beauty license sale) / counter: framed as open buy/sell verdict question, no clear conclusion",
+    "signal_tags": ["mixed", "turnaround_narrative", "beauty_license_sale"],
+    "confidence": 0.5
+  },
+  {
+    "id": "NEA-006",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: three simultaneous shocks (Demna debut, 40% cuts, 100+ closures) explicitly posed as rescue-vs-reinvention with comments split between hope and brand-dilution worry -- genuine two-sided weigh-up, no verdict",
+    "signal_tags": ["mixed", "store_closures", "price_cut"],
+    "confidence": 0.5
+  },
+  {
+    "id": "NEA-007",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: shift from Made in Italy to Made in China tagging reads as luxury-aura dilution despite official capability framing / counter: some comments say quality is what matters",
+    "signal_tags": ["mixed", "made_in_china_controversy", "quality_perception"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NEA-017",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "thesis: 125 planned store closures (105 net already executed) plus 25% price cuts read as deep restructuring rather than confidence -- quantified negative momentum from independent explainer analysis",
+    "signal_tags": ["store_closures", "price_cut", "negative_earnings"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NEA-008",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: retrospective debate on Gyeongbokgung venue choice -- commenters split between genuine cultural appreciation and marketing opportunism, no settled verdict",
+    "signal_tags": ["mixed", "fandom_adjacent", "cultural_appropriation_debate"],
+    "confidence": 0.5
+  },
+  {
+    "id": "NEA-009",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "counterfeit bag test at repair shop surfaces broader authenticity distrust around the Gucci name, treated as entertainment but net negative framing",
+    "signal_tags": ["counterfeit", "authenticity_distrust"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NEA-010",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "purely descriptive write-up of Japan-exclusive leather goods drop timed to a gifting calendar date -- activation coverage, no independent verdict",
+    "signal_tags": ["activation_coverage", "product_launch"],
+    "confidence": 0.8
+  },
+  {
+    "id": "NEA-011",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "descriptive write-up of ambassador attendance at a Gucci exhibition in Taipei -- activation coverage with no independent evaluative verdict beyond naming the showcase",
+    "signal_tags": ["activation_coverage", "ambassador"],
+    "confidence": 0.75
+  },
+  {
+    "id": "NEA-012",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "descriptive magazine-cover activation write-up (Jin x Vogue Man Korea x Gucci) -- brand/press-kit derived, fandom amplification noted but no independent critical verdict in the item itself",
+    "signal_tags": ["activation_coverage", "fandom", "ambassador"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NEA-013",
+    "region": "NEA",
+    "sentiment": 1,
+    "magnitude": 0.5,
+    "rationale": "organic fan-account praise reacting to the Jin x Gucci pictorial -- genuine SNS enthusiasm but fandom-spike trap caps magnitude at 0.5",
+    "signal_tags": ["fandom", "ambassador", "purchase_intent_adjacent"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NEA-014",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "archival factual background on Demna's appointment, explicitly outside freshness window and retained only for context -- plain factual reporting",
+    "signal_tags": ["background", "out_of_window"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NEA-015",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: Gucci's price-cutting vs LV's refusal framed as a test case for middle-class demand pullback across Asia -- negative momentum signal / counter: presented as industry-wide dilemma, not Gucci failure alone",
+    "signal_tags": ["price_cut", "demand_weakness", "peer_comparison"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NEA-016",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 0.5,
+    "rationale": "thesis: price cuts described as luxury brands' \"pride broken\" (콧대 꺾인), breaking the hike-only pattern -- negative framing of demand softness",
+    "signal_tags": ["price_cut", "demand_weakness"],
+    "confidence": 0.6
+  },
+  {
+    "id": "NEA-018",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "thesis: analyst scorecards average 7.6/10 on Demna's debut / counter: coverage explicitly frames reception as polarized (賛否両論) rather than a settled verdict -- two-sided, no single conclusion",
+    "signal_tags": ["mixed", "critic_review", "demna_debut"],
+    "confidence": 0.55
+  },
+  {
+    "id": "NEA-019",
+    "region": "NEA",
+    "sentiment": -1,
+    "magnitude": 1.0,
+    "rationale": "independent analytical essay on 11 consecutive quarters of revenue decline and 100-store closure plan framed as a cautionary business case study -- sustained negative framing, not activation coverage",
+    "signal_tags": ["negative_earnings", "store_closures", "independent_analysis"],
+    "confidence": 0.75
+  },
+  {
+    "id": "NEA-020",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "weekly roundup mentions Gucci Shanghai runway announcement as one item among many -- purely descriptive, no independent verdict",
+    "signal_tags": ["activation_coverage", "incidental_mention"],
+    "confidence": 0.7
+  },
+  {
+    "id": "NEA-021",
+    "region": "NEA",
+    "sentiment": 0,
+    "magnitude": 0.5,
+    "rationale": "crime report mentioning Gucci shoes only incidentally as the stolen item's brand -- plain factual, no bearing on brand sentiment",
+    "signal_tags": ["incidental_mention"],
+    "confidence": 0.8
+  }
+]
