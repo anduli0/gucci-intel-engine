@@ -36,6 +36,8 @@
 
 재포지셔닝 축부터 보자. 케링의 리콘케링(ReconKering) 전략과 뎀나 체제의 리테일 블루프린트는 모두 '위로 올라서기'를 지향한다 — SKU를 약 20% 줄이고, 유통을 통제하고, 매장을 '쇼가 될 만한' 밀도로 다시 짓고, 11월 초에는 가죽제품·여성·남성·슈즈 4대 비즈니스 유닛을 신설해 최고제품책임자 마르첼로 코스타 아래로 모으며 제품 응집력을 높이려 했다(조직개편 세부는 출처 접근 제한으로 독립 재확인 불가, 미확인)[4]. 이 모든 조치의 밑에 깔린 가정은 '욕망은 희소성에서 나온다'는 것이다. 매장이 제품을 벽에 가득 깔지 않고 손님이 방을 돌며 발견하게 만드는 머천다이징도 바로 그 가정의 공간적 표현이다.
 
+![본 데스크 2026-11-26 특집 '스토어 쇼' 리테일 블루프린트 및 Jing Daily 집계](https://faishiondesk.com/_astro/gucci-fewer-bigger-stores-cover.XS8vAS1a.jpg "구찌/케링 '적을수록 크게' 폐점 프로그램(9개월 105개 순폐점, 2030년 매장 -30%·면적 -25%)|https://faishiondesk.com/en/features/gucci-fewer-bigger-stores/")
+
 그런데 할인은 정반대 가정 위에 선다 — '욕망이 식었으니 값을 내려 문턱을 낮춘다'는 것이다. 이 두 메시지가 같은 분기에 같은 고객에게 도달하면, 재포지셔닝이 애써 쌓으려는 '희소성 프리미엄'을 할인이 깎아낸다. SCMP가 지적했듯 구찌는 가격에 민감한 중산층 고객 비중이 높은데, 바로 그 고객층에게 "이 브랜드는 할인한다"는 학습을 시키면 다음 정가 구매 저항이 커지고, 중고 시장의 가치 보존 기대도 흔들린다[3]. 다시 말해 할인은 단기 트래픽을 사는 대신, 재포지셔닝이 팔려는 바로 그 '프리미엄 서사'를 담보로 잡는다.
 
 균형추를 달면, 이 모순을 '실수'로만 읽는 것도 정확하지 않다. 회사 관점에서는 두 축이 서로 다른 시간 지평을 겨냥한다고 변론할 수 있다 — 할인은 재고를 돌리고 당장의 트래픽을 지키는 전술적 지혈이고, 재포지셔닝은 2027년 이후를 겨냥한 구조적 투자라는 것이다. 그리고 할인이 전품목 상시 세일이 아니라 '선별적'이라는 점, 가격 조정이 환율·시장별 가격 정합성 재조정의 성격도 갖는다는 점은 변론의 여지를 남긴다[1][2]. 그러나 설령 의도가 분리돼 있어도 고객이 받는 신호는 하나로 섞인다는 것이 문제의 본질이다. 본 분석의 판단은, 이 역설이 치명적 실수는 아니되 반드시 '분리 관리'돼야 할 리스크이며, 지금처럼 두 메시지가 같은 채널에서 겹치도록 방치하면 재포지셔닝의 투자 효율 자체가 할인에 의해 희석된다는 것이다.
@@ -168,6 +170,8 @@ Third, and the center of this report, is the target-price downgrades that follow
 The core of this case is a single strategic paradox. Gucci says it is climbing toward being "an unmissable, scarce brand" while simultaneously discounting to "widen accessibility by cutting price." These two things send opposite signals to the same customer.
 
 Start with the repositioning axis. Kering's ReconKering strategy and the Demna-era retail blueprint both point "upmarket" — cutting SKUs by roughly 20%, controlling distribution, rebuilding stores to a "showworthy" density, and in early November creating four business units (leather goods, women's, men's, shoes) under chief product officer Marcello Costa to raise product coherence (reorganization details could not be independently re-confirmed due to source access restrictions, unverified)[4]. The assumption underlying all of this is that "desire comes from scarcity." The merchandising logic of letting customers discover product room by room, rather than displaying it wall-to-wall, is the spatial expression of exactly that assumption.
+
+![this desk's November 26, 2026 Store Show retail-blueprint special and Jing Daily compilation](https://faishiondesk.com/_astro/gucci-fewer-bigger-stores-cover.XS8vAS1a.jpg "Gucci/Kering's fewer, bigger closure program (105 net closures in nine months, -30% stores/-25% floor area by 2030)|https://faishiondesk.com/en/features/gucci-fewer-bigger-stores/")
 
 Discounting, however, stands on the opposite assumption — that "desire has cooled, so the threshold must be lowered by cutting price." When these two messages reach the same customer in the same quarter, the discount erodes exactly the "scarcity premium" the repositioning is working to build. As SCMP points out, Gucci skews heavily toward price-sensitive middle-class customers, and teaching that exact customer base that "this brand discounts" raises resistance to future full-price purchases and unsettles expectations of resale value retention[3]. In other words, the discount buys short-term traffic at the cost of collateralizing the very "premium narrative" the repositioning is trying to sell.
 
