@@ -18,7 +18,8 @@
 
 가장 무거운 신호는 가격이다 — HSBC는 경쟁사가 값을 올릴 때 구찌만 내린다고 짚었고, 프랑스에서 패드락 백 가격을 거듭 내렸다는 보도도 있다(저신뢰·미확인)[6][8]. 이에 가격 인하가 새 수요보다 브랜드 가치 희석으로 읽힐 위험이 크다(가설). 물론 로레알이 구찌 뷰티 첫 출시를 2027년 말로 앞당긴 것은 실질적 호재지만, 효과는 1년 뒤에야 나온다[9].
 
-![HSBC 2027 명품 전망, 구찌 가격 인하 언급(12-04)](https://wwd.com/wp-content/uploads/2026/09/Gucci-ss27-rtw-mfw-r-gg-0054.jpg?w=1200 "WWD|https://wwd.com/business-news/financial/luxury-outlook-2027-hsbc-pricing-vuitton-gucci-1239473114/")
+![로레알, 구찌 뷰티 첫 출시 2027년 말로 앞당김(12-07)](https://media.wwdjapan.com/wp-content/uploads/2026/12/07145702/og_sub1.jpg "WWD Japan|https://www.wwdjapan.com/articles/2570475")
+
 
 ## 3. 내일 볼 것
 
@@ -85,7 +86,8 @@ Negative coverage dominates, and the positives are mostly Gucci's own activation
 
 The heaviest signal is price — HSBC noted Gucci cuts while peers raise, and a French Padlock bag cut was reported (low reliability, unverified)[6][8]. We judge the risk to be brand dilution rather than new demand (hypothesis). L'Oreal pulling the first Gucci Beauty launch forward to end-2027 is a real positive, but a year away[9].
 
-![HSBC 2027 luxury outlook, noting Gucci price cuts (12-04)](https://wwd.com/wp-content/uploads/2026/09/Gucci-ss27-rtw-mfw-r-gg-0054.jpg?w=1200 "WWD|https://wwd.com/business-news/financial/luxury-outlook-2027-hsbc-pricing-vuitton-gucci-1239473114/")
+![L'Oreal pulls first Gucci Beauty launch forward to end-2027 (12-07)](https://media.wwdjapan.com/wp-content/uploads/2026/12/07145702/og_sub1.jpg "WWD Japan|https://www.wwdjapan.com/articles/2570475")
+
 
 ## 3. What to Watch Tomorrow
 
