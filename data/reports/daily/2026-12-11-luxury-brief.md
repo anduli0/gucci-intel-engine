@@ -10,6 +10,8 @@
 
 오늘의 결론은 수요 둔화가 더 이상 중위권만의 문제가 아니라는 것이다 — 에르메스에 골드만삭스·UBS가 1년여 만에 매도 의견을 냈고[1], LVMH 주가는 400유로 선에서 공방하며 목표가가 잇달아 깎였다[2]. 두 신호는 중국 수요 정체와 2차 시장 포화를 가리킨다.
 
+![LVMH 주가 400유로 선 공방과 목표가 하향](https://www.ideal-investisseur.fr/img/0-202611191354-6afef17688bb8.jpg "Ideal Investisseur|https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-fall-back-below-eur400-and-lose-ground-against-hermes/31459.html")
+
 ## 2. 핵심 3건
 
 **첫째, 케링은 네 하우스의 디자이너를 동시에 비우는 구간에 들어섰다.** 맥퀸이 비르지니아 부를리나를 선임했고[3], 발렌시아가는 마르틴 로즈, 입생로랑은 바카렐로 퇴임으로 공석이 생겼으며, 구찌는 전환 10개월 차다. 그룹 전체가 복수 하우스의 공백을 한꺼번에 관리해야 하는 실행 리스크 구간으로, 한 곳의 데뷔만 어긋나도 그룹 밸류에이션이 흔들린다.
@@ -131,6 +133,8 @@ Kering has entered a collective vacancy at Gucci, Balenciaga, McQueen and Saint 
 ## 1. Today in One Line
 
 The slowdown is no longer mid-tier only — Goldman and UBS issued rare Sell calls on Hermes[1], and LVMH kept battling the EUR 400 line[2]. Both trace to China demand, resale saturation.
+
+![LVMH shares battle the EUR 400 line as price targets are cut](https://www.ideal-investisseur.fr/img/0-202611191354-6afef17688bb8.jpg "Ideal Investisseur|https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-fall-back-below-eur400-and-lose-ground-against-hermes/31459.html")
 
 ## 2. Three Things That Matter
 
