@@ -1,0 +1,11 @@
+{
+  "note": "First compute_gmai.py run on 2026-12-14, BEFORE the cross-region/syndication dedupe (source-pool-policy). Recorded by the orchestrator from the index-analyst's output of that run; the authoritative snapshot is data/index/2026-12-14.json (post-dedupe). Removed items: NEA-20261214-01, NA-20261214-01, EU-20261214-02, EU-20261214-04.",
+  "regions": {
+    "NEA": {"gmai": 31.16, "nss": -0.5009, "delta": -9.54, "band": "주의"},
+    "SEA": {"gmai": 46.66, "nss": 0.0, "delta": 10.37, "band": "중립"},
+    "NA":  {"gmai": 29.60, "nss": -0.2544, "delta": 3.80, "band": "경고"},
+    "EU":  {"gmai": 33.14, "nss": -0.2888, "delta": -4.89, "band": "주의"}
+  },
+  "global": {"gmai": 33.18, "delta": -2.52, "band": "주의"},
+  "trigger": "band_alert NA (경고)"
+}
