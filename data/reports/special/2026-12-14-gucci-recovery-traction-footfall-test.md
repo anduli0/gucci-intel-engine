@@ -20,7 +20,6 @@
 
 이번 스페셜이 다루는 사건은 쇼나 출시가 아니라 외부에서 내려진 판정이다 — 로이터는 12월 11일 분석 기사에서 드 메오가 취임 1년이 넘도록 구찌 회복의 동력을 얻지 못하고 있다고 진단했다[1]. 사실 관계부터 정리한다. 구찌 3분기 매출은 환율 조정 기준 6% 줄었고 직영 매장 매출은 9% 줄었으며, 매출 감소는 3년째 이어지고 있다[1][3]. 즉, 고객이 직접 걸어 들어오는 채널의 부진이 전체 평균보다 깊다는 뜻이다. 같은 기사는 부동산 컨설팅사 Colliers가 위치 데이터 업체 Placer.ai 자료로 집계한 구찌 매장 약 20곳의 방문 감소를 처음 공개했고, 경쟁사 수치도 함께 실었다[1][2].
 
-![같은 분석 기사, 경쟁사 방문 수치와 발렌티노 지분 일정](https://www.globalbankingandfinance.com/i/cloud-59aa6d8e-a7af-4525-a442-db42eed3f95b/width=1200,height=630,quality=80,format=auto,fit=cover/ "Global Banking & Finance Review (Reuters 전재)|https://www.globalbankingandfinance.com/analysis-more-year-kerings-de-meo-struggles-gain-traction/")
 
 | 브랜드 | 매장 방문 증감 | 기간 |
 |---|---|---|
@@ -85,7 +84,6 @@
 
 다만 기회도 분명히 있다. 우선 디올의 방문 증가는 같은 시장에서도 고객을 끌어올 수 있다는 반증이다. 구찌의 문제가 수요 자체의 소멸이 아니라 점유율 이동이라면 되찾을 수 있는 수요다. 또한 시계·주얼리는 구찌 매출에서 차지하는 비중이 작아 성장 여지가 크다[12]. 마지막으로 낮아진 기대는 2월 실적에서 작은 개선이라도 확인될 때 큰 주가 반응으로 이어질 수 있다(Bloomberg 헤드라인 기준, 본문 미확인)[28]. 다만 이 기회들은 모두 매장 방문이 바닥을 찍었다는 증거가 나와야 유효하다. 기회의 크기보다 증거의 순서가 먼저라고 보는 것이 정확하다.
 
-![케링 주얼리 2030년 2배, 구찌 시계·주얼리 2억에서 7억 유로, 취급 매장 210곳에서 280곳, 라셀리 프랑코](https://www.glossy.co/wp-content/uploads/sites/4/2026/12/Screenshot-2026-12-10-at-2.47.34-PM.png?w=1832 "Glossy|https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/")
 
 ## 7. 제언
 
@@ -188,7 +186,6 @@ Our read is that the yardstick for Gucci's recovery has shifted from shows and s
 
 The event here is not a show or a launch but an external verdict — on December 11 Reuters concluded that, more than a year in, de Meo is struggling to gain traction with Gucci[1]. The facts first. Gucci's Q3 revenue fell 6% at constant currency and own-store sales fell 9%, in a third year of contraction[1][3]. Put differently, the channel where clients physically walk in is weaker than the average. The same piece published Colliers' compilation of Placer.ai visits to nearly 20 Gucci stores alongside competitor figures[1][2].
 
-![same analysis, competitor visit data](https://www.globalbankingandfinance.com/i/cloud-59aa6d8e-a7af-4525-a442-db42eed3f95b/width=1200,height=630,quality=80,format=auto,fit=cover/ "Global Banking & Finance Review (Reuters syndication)|https://www.globalbankingandfinance.com/analysis-more-year-kerings-de-meo-struggles-gain-traction/")
 
 | Brand | Store visits | Period |
 |---|---|---|
@@ -251,7 +248,6 @@ The problem with this week's buzz is quality, not volume — the confirmed posit
 
 Opportunities exist. Dior's gains show clients can be won in the same market; if Gucci's problem is share shift rather than vanished demand, that demand is recoverable. Watches and jewelry are small relative to Gucci's sales, leaving room to grow[12]. And low expectations mean even modest improvement in February could draw an outsized share reaction (Bloomberg headline basis; text unverified)[28]. All of these depend on evidence that store visits have bottomed. The accurate description is that the order of evidence matters more than the size of the opportunity.
 
-![Kering jewelry doubling, Gucci watches and jewelry EUR200m to EUR700m](https://www.glossy.co/wp-content/uploads/sites/4/2026/12/Screenshot-2026-12-10-at-2.47.34-PM.png?w=1832 "Glossy|https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/")
 
 ## 7. Recommendations
 

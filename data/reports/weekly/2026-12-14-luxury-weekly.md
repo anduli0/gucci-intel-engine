@@ -22,9 +22,10 @@
 
 이번 주 럭셔리 시장에서 가장 뚜렷한 흐름은 '증명된 가치'로 돈이 몰린다는 것이다 — 셀린 팬텀백은 리세일 플랫폼 리백(Rebag) 기준 관심도가 1,000% 늘었고, 보테가 베네타 안디아모 백은 정가의 약 90%에 되팔린다는 2차 보도가 나왔으며, 소더비 뉴욕의 카르피다스 세일에서는 68점 중 90%가 추정가를 넘었다[1][2][4]. 다만 이 해석에도 균형추가 필요하다. 셀린 수치는 12월 8일 기사에 실렸지만 측정 기간은 여름(패션파일 기준 7월 6일~8월 11일, 576.4%)이고, 안디아모 수치는 블로그가 패션파일 집계를 옮긴 것이며, 카르피다스는 컬렉터 한 명의 소장품이다[1][2][4]. 그럼에도 가방 리세일, 리스트(Lyst) 검색, 주얼리 경매라는 서로 다른 세 시장에서 같은 방향의 신호가 나왔다[3]. 따라서 우연의 일치보다는 구조적 이동의 초기 신호로 읽는 편이 정확하다.
 
-![소더비 뉴욕 파울린 카르피다스 주얼리 경매 2,500만 달러, 68점 중 90% 추정가 상회](https://uploads.nationaljeweler.com/uploads/023661ddeefb82da58e8ad36d3116b9e.jpg "National Jeweler|https://nationaljeweler.com/articles/15575-pauline-karpidas-jewelry-auction-soars-to-25m-at-sotheby-s")
 
 같은 흐름의 반대편에서는 '정가를 지킬 근거'가 없는 쪽부터 밀린다. 케링 드 메오 CEO는 12월 초 수요가 다시 둔화한다고 경고했고, 이보다 앞서 일부 상품이 과대 가격이었다고 인정하며 나이키 출신 가격 총괄을 영입했다[12][13]. 버버리는 정가 판매가 살아나면서 상반기 세전이익 1,900만 파운드 흑자로 돌아섰고[14], 에르메스 가죽제품은 3분기에도 10% 늘었다[16]. 즉, 가격 결정력이 업계 전체에서 꺼진 것이 아니라 근거가 있는 브랜드와 없는 브랜드 사이에서 갈라지고 있다는 뜻이다. 본 분석의 판단은 이번 주가 '인상의 시대'에서 '구조의 시대'로 넘어가는 구간에 있다는 것이다.
+
+![에르메스 3분기 매출 41억 유로 상수환율 +4%, 가죽 +10%, 미주 +13%, 중국 정체](https://wwd.com/wp-content/uploads/2026/06/Hermes-bond-street-lond-store-JS-33.jpg?w=1200 "WWD|https://wwd.com/business-news/financial/hermes-results-q3-2026-1239380176/")
 
 ## 2. 브랜드별 핵심 움직임
 
@@ -76,7 +77,8 @@ LVMH 진영에서는 셀린이 가장 강한 수요 신호를 냈고, 그룹 차
 
 이번 주 변곡 신호는 네 가지다 — 첫째, 리세일 가치가 신규 판매의 근거로 쓰이는 '증거 기반 수요'다[1][2]. 둘째, 가격 정책의 중심이 인상에서 구조 재설계로 옮겨간다[13][14]. 셋째, 미국 최상위층에서 '드러나지 않는 부'와 '머무는 매장'이 함께 커진다(가설)[27][29]. 넷째, 여러 하우스의 크리에이티브 디렉터가 동시에 바뀌면서 비교 대상이 '첫 시즌 반응'에서 '첫 해의 리세일과 정가 판매'로 옮겨간다[55][56][61]. 이 중 넷째는 본 분석의 추론이며, 블레지가 취임 1년 만에 업계 상을 받은 사례가 그 비교 기준을 만들고 있다[61].
 
-![씨티, 버버리 매수 유지, 상반기 세전이익 1,900만 파운드 흑자·중국 부진·골드만 중립 개시](https://s.yimg.com/lo/mysterio/api/ae8290ec2783261b9267b4ef8616618d72d5fb819fbb389888be7b377856ddff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_uk_164%2F9383b1aed470230d0a3798c2c66a6498.jpg "Yahoo Finance UK|https://uk.finance.yahoo.com/news/burberry-carries-citi-buy-rating-094500960.html")
+![스텔스 웰스, 재단사에 로고·금속 장식 제거 요청 증가](https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2116294105.jpg?resize=1200,600 "Fortune|https://fortune.com/2026/12/08/stealth-wealth-tailors-remove-designer-logos")
+
 
 떠오르는 플레이어에 대해서는 먼저 솔직하게 적어야 한다 — 이번 관측 창 안에서 새로 잡힌 상승 신호는 없었고, 아래 후보의 근거는 모두 창 이전의 데이터다. 이는 워치 데스크의 수집 공백으로 기록한다. 그 전제 위에서 첫째 후보는 트로터 체제의 보테가 베네타다. 리스트 3분기 수요가 66% 늘었고, 안디아모 백은 리세일 수요가 전년보다 304% 늘어 정가의 약 90%에 거래된다는 보도가 있다[3][2]. 다만 안디아모 수치는 2차 블로그 인용이고, 이번 주 캠페인은 활성화다[2][54]. 둘째 후보는 마이클 라이더의 셀린이다. 리백 1,000%, 패션파일 576.4%라는 두 플랫폼의 수치가 같은 방향이지만 측정 시점은 여름이고 표본 기준도 공개되지 않았다[1]. 셋째, 지난주까지 상승 플레이어로 꼽았던 프라다 뷰티는 이번 주 한 단계 낮춰 관찰 대상으로 둔다. 프라다 그룹의 로열티 수입은 9개월 기준 77% 늘어 1억 7,800만 유로였지만, 보도는 그 수치가 보고 기준인지 유기적 기준인지 밝히지 않았다[8]. 같은 기간 그룹 매출이 보고 기준 15%, 유기적 4%로 크게 벌어진 만큼, 베르사체 편입 효과가 로열티 성장에 섞였을 개연성이 높다(가설)[7][8]. 상반기 라이선스 매출 73% 증가(1억 1,600만 유로) 역시 같은 한계를 안고 있다[40]. 즉, 출시 속도는 확인되지만 뷰티 단독의 성장 숫자는 아직 확인되지 않았다는 뜻이다.
 
@@ -228,9 +230,10 @@ The conclusion this week is that the market is steering money toward houses that
 
 The clearest flow in luxury this week is money moving toward "proven value" — Celine's Phantom bag saw resale interest rise 1,000% on the platform Rebag, a secondary report said Bottega Veneta's Andiamo bag resells at about 90% of retail, and at Sotheby's New York Karpidas sale 90% of 68 lots beat their estimates[1][2][4]. This reading needs a counterweight, however. The Celine figure ran in a December 8 article but was measured over the summer (July 6–August 11 per Fashionphile, at 576.4%), the Andiamo number is a blog repeating Fashionphile data, and Karpidas was a single collector's holdings[1][2][4]. Still, three unrelated markets — bag resale, Lyst search and jewelry auctions — produced signals in the same direction[3]. This is best read as an early sign of a structural shift rather than coincidence.
 
-![Sotheby's New York Pauline Karpidas jewelry auction $25M, 90% of 68 lots above estimate](https://uploads.nationaljeweler.com/uploads/023661ddeefb82da58e8ad36d3116b9e.jpg "National Jeweler|https://nationaljeweler.com/articles/15575-pauline-karpidas-jewelry-auction-soars-to-25m-at-sotheby-s")
 
 On the other side of the same flow, houses with no ground to defend full prices are the first to be pushed back. Kering CEO De Meo warned in early December that demand is slowing again, and earlier admitted that some products were overpriced and hired a pricing chief from Nike[12][13]. Burberry returned to a pre-tax profit of GBP19M in the first half as full-price sales recovered[14], and Hermès leather goods grew 10% in Q3 as well[16]. In short, pricing power has not vanished across the industry; it is splitting between brands with a basis for it and brands without. Our judgment is that this week sits at the turn from an era of price increases to an era of structure.
+
+![Hermès Q3 sales EUR4.1B, +4% at constant exchange rates, leather +10%, Americas +13%, China flat](https://wwd.com/wp-content/uploads/2026/06/Hermes-bond-street-lond-store-JS-33.jpg?w=1200 "WWD|https://wwd.com/business-news/financial/hermes-results-q3-2026-1239380176/")
 
 ## 2. Key Moves by Brand
 
@@ -282,7 +285,8 @@ Investor sentiment is de-rating across the industry, and within Kering the cause
 
 There are four inflection signals this week — first, "evidence-based demand," in which resale value serves as grounds for new sales[1][2]. Second, the center of pricing policy is shifting from increases to structural redesign[13][14]. Third, among top US clients, "discreet wealth" and "stores worth lingering in" are growing together (hypothesis)[27][29]. Fourth, with several houses changing creative directors at once, the basis of comparison shifts from "first-season reaction" to "first-year resale and full-price sales"[55][56][61]. The fourth is our own inference, and Blazy winning an industry award within a year of taking over is setting that benchmark[61].
 
-![Citi keeps Burberry at buy, first-half pre-tax profit GBP19M, China weakness, Goldman initiates at neutral](https://s.yimg.com/lo/mysterio/api/ae8290ec2783261b9267b4ef8616618d72d5fb819fbb389888be7b377856ddff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fproactive_uk_164%2F9383b1aed470230d0a3798c2c66a6498.jpg "Yahoo Finance UK|https://uk.finance.yahoo.com/news/burberry-carries-citi-buy-rating-094500960.html")
+![stealth wealth, rising requests to tailors to remove logos and metal hardware](https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2116294105.jpg?resize=1200,600 "Fortune|https://fortune.com/2026/12/08/stealth-wealth-tailors-remove-designer-logos")
+
 
 On rising players, we should be candid first — no new rising signal was caught inside this observation window, and the evidence for every candidate below predates it. We record this as a collection gap at the watch desk. On that premise, the first candidate is Bottega Veneta under Trotter. Demand rose 66% in Lyst's Q3 index, and there is a report that the Andiamo bag's resale demand is up 304% year over year, trading at about 90% of retail[3][2]. That said, the Andiamo figure quotes a secondary blog, and this week's campaign is an activation[2][54]. The second candidate is Michael Rider's Celine. The two platform figures, Rebag 1,000% and Fashionphile 576.4%, point the same way, but they were measured in summer and the sample basis is not disclosed[1]. Third, Prada Beauty, which we named a rising player through last week, is lowered one notch to a watch item this week. Prada Group's royalty income rose 77% over nine months to EUR178M, but the report does not say whether that is on a reported or organic basis[8]. Given the wide gap between group sales growth of 15% reported and 4% organic, it is highly likely that Versace consolidation is mixed into royalty growth (hypothesis)[7][8]. The first-half licensing revenue increase of 73% (EUR116M) carries the same limitation[40]. In other words, the pace of launches is confirmed, but a standalone beauty growth figure has not been.
 
