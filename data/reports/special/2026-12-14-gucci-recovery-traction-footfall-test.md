@@ -56,6 +56,8 @@
 
 도이체방크, 베렌버그, 오도 BHF의 변경은 각각 해당 보도에서 확인했다[4][6][5]. HSBC 변경은 12월 1일 프랑스 증권 매체 기사 한 건에서만 확인돼 교차 검증이 남아 있다[5]. 12월 1일 주가는 약 170유로였다[5]. 베렌버그의 165유로는 이 주가보다 낮고, HSBC의 240유로는 약 40% 높다. 시장 안에서도 구찌 회복 시점에 대한 의견이 크게 갈린다는 뜻이다. 업황 가정도 흔들린다. 드 메오의 4월 계획은 연 4% 안팎의 업계 성장을 전제했지만, 베인은 내년 0~4%, JP모건은 2027년 무성장을 전망한다[1]. 도이체방크는 4분기 업계 성장률을 약 2%로 낮췄다[4].
 
+![케링 주가 약 170유로, 오도 BHF·HSBC 목표가 인하 (12월 1일)](https://www.ideal-investisseur.fr/img/0-202611191404-6afef3ca1bc33.jpg "Idéal Investisseur|https://www.ideal-investisseur.fr/en/stock-news/kering-shares-fall-back-below-their-eur172-32-support-two-price-targets-cut/30694.html")
+
 소셜과 지역 반응은 판단할 자료가 부족하다. 이번 주 4개 권역 수집에서 레딧·틱톡·인스타그램의 새 게시물은 확보되지 않았고, 정량 소셜 지표는 미확인으로 둔다. 확인된 노출은 마닐라 홀리데이 디너에서 현지 셀러브리티가 뎀나의 FW26·크루즈 2027 룩을 입었다는 보도[23], 그리고 토론토 매장 개장 기사[11]다. 둘 다 브랜드가 연출한 행사이므로 소비자 여론으로 읽으면 안 된다. 지역 차이도 제한적으로만 말할 수 있다. 드 메오는 12월 초 중국을 수요 둔화의 가장 큰 부담으로 꼽았다[8]. 반면 Placer.ai 표본이 어느 나라 매장인지는 공개되지 않았다(미확인). 요컨대 이번 주 외부 평가는 부정적이었고, 이를 상쇄할 만한 자발적 긍정 반응은 확인되지 않았다.
 
 ## 4. 커머셜 전망
@@ -219,6 +221,8 @@ This week's T1 business and financial coverage was largely critical, while the p
 | HSBC | EUR280 → EUR240 | Buy maintained | reported by Dec 1 (exact date unverified) |
 
 The Deutsche Bank, Berenberg and Oddo BHF changes are confirmed in their respective reports[4][6][5]; the HSBC change rests on a single French market report and needs corroboration[5]. The stock was around EUR170 on December 1[5]. Berenberg's EUR165 sits below that price while HSBC's EUR240 is about 40% above, which shows how far apart views on recovery timing are. Sector assumptions are shifting too: de Meo's April plan assumed around 4% annual industry growth, against Bain's 0–4% and JP Morgan's flat 2027[1], and Deutsche Bank sees Q4 sector growth at about 2%[4].
+
+![Kering near EUR170, Oddo BHF and HSBC target cuts](https://www.ideal-investisseur.fr/img/0-202611191404-6afef3ca1bc33.jpg "Idéal Investisseur|https://www.ideal-investisseur.fr/en/stock-news/kering-shares-fall-back-below-their-eur172-32-support-two-price-targets-cut/30694.html")
 
 Social and regional reaction is thin. This week's four-region collection retrieved no fresh Reddit, TikTok or Instagram posts, so quantitative social metrics stay unverified. Confirmed exposure is the Manila holiday dinner, where local celebrities wore Demna's FW26 and Cruise 2027 looks[23], and the Toronto opening[11]; both were staged by the brand and are not public opinion. De Meo named China the biggest drag on demand in early December[8], while the country mix of the Placer.ai sample is undisclosed (unverified). In short, outside assessment this week was negative, and no organic positive reaction was found to offset it.
 

@@ -16,6 +16,8 @@
 
 이번 사안의 결론은, 케링이 구찌의 가장 약한 시점에 구찌에게 가장 야심 찬 숫자를 붙였다는 데 있다 — 구찌 워치·주얼리 매출을 2025년 약 2억 유로에서 중기적으로 약 7억 유로, 즉 3.5배로 끌어올리겠다는 목표다[1][2]. 다만 바로 그 숫자를 발표한 같은 자리에서 루카 데 메오 CEO는 "럭셔리 수요가 다시 약해졌다"고 말했고, 구찌 본업은 13개 분기 연속 매출 하락 중이며 케링은 2026년 성장 복귀 가이던스를 철회한 상태다[3][4]. 본 분석의 판단은, 주얼리 전략 자체는 카테고리 논리상 타당하지만 7억 유로라는 수치는 '확정된 성장 경로'가 아니라 '증명해야 할 가설'이라는 데 있다 — 증권가가 발표 직전까지도 "구찌 회복세가 여전히 눈에 보이지 않는다"는 회의론을 거두지 않았기 때문이다[21]. 즉 주얼리는 구찌 회복의 엔진이라기보다, 구찌가 회복하지 못할 경우를 대비한 그룹 차원의 분산 장치에 가깝다고 보는 것이 정확하다.
 
+![구찌 매장 폐점 목표 125개로 상향, 중국 조정 12~24개월](https://s.yimg.com/lo/mysterio/api/3cc7e743311e08145a4eb501865b29dd46eac4583fdc2ec193ea4f37a006cdbf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoby_896%2F59716dfcceef195a50ae2e185189640c.jpg "Yahoo Finance/Reuters|https://finance.yahoo.com/markets/stocks/articles/gucci-china-problem-drags-kering-171429534.html")
+
 ## 1. 이벤트 개요 — 무슨 일이 있었나
 
 이번 사안은 하나의 투자자 행사로 요약된다 — 케링이 12월 2일 파리 라에넥(Laennec)에서 창사 이래 처음으로 패션·가죽제품이 아닌 주얼리 사업만을 위한 단독 투자자 행사 '케링 주얼리 데이'를 열었고, 2030년을 겨냥한 수치 목표를 투자자 앞에서 명문화했다[1][2]. 행사의 뼈대는 네 가지 숫자다. 먼저 그룹 주얼리 매출을 2025년 약 12억 유로에서 2030년 약 24억 유로로 두 배 늘린다. 또한 주얼리 부문의 상각전영업이익률을 2025년 3.4%에서 중기적으로 두 자릿수까지 끌어올린다. 더불어 주얼리가 그룹 전체 매출에서 차지하는 비중을 현재 약 8%에서 약 13%로, 약 5%포인트 높인다. 마지막으로 직영 주얼리 매장을 210곳에서 약 275곳으로 확대하고, 패션 하우스 내 주얼리 판매 거점도 약 210곳에서 약 280곳으로 늘린다[1][6].
@@ -202,6 +204,8 @@ First, start from the iconic axis (product / immediate). Rather than rolling out
 Second, pre-empt the positioning fracture through internal communication (messaging / before Q1 2027 results). In response to the charge that discounting handbags and entering high-end jewelry are contradictory, explicitly explain to investors and the retail organization a two-tier structure — "accessible-price leather goods / aspirational-price jewelry" — because otherwise the narrative of "Gucci has become a cheaper brand" will collide in the market with "Gucci high jewelry"[16].
 
 Third, disclose jewelry-corner performance separately from store-density KPIs (IR / H1 2027). So the market can confirm whether the €700M target has turned into a "trend," show the average spend and cross-sell rate of Gucci's jewelry corners separately from the density improvement that comes from store closures — only that proves jewelry growth is genuine new demand, not "an illusion created by shrinking the store count"[4][9].
+
+![Gucci store-closure target raised to 125, China adjustment seen taking 12-24 months](https://s.yimg.com/lo/mysterio/api/3cc7e743311e08145a4eb501865b29dd46eac4583fdc2ec193ea4f37a006cdbf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoby_896%2F59716dfcceef195a50ae2e185189640c.jpg "Yahoo Finance/Reuters|https://finance.yahoo.com/markets/stocks/articles/gucci-china-problem-drags-kering-171429534.html")
 
 Fourth, make origin and material transparency a precondition for jewelry launches (manufacturing / until Raselli integration completes). To keep the "Made in China" controversy from spreading into jewelry, bring the Valenza Raselli Franco manufacturing line to the forefront early and make material traceability a core selling point of the high-end line[6]. Do not wait for full acquisition in 2032 — begin this communication from the point of consolidated control in 2027.
 
