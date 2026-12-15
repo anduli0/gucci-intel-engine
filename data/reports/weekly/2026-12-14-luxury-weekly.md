@@ -25,7 +25,6 @@
 
 같은 흐름의 반대편에서는 '정가를 지킬 근거'가 없는 쪽부터 밀린다. 케링 드 메오 CEO는 12월 초 수요가 다시 둔화한다고 경고했고, 이보다 앞서 일부 상품이 과대 가격이었다고 인정하며 나이키 출신 가격 총괄을 영입했다[12][13]. 버버리는 정가 판매가 살아나면서 상반기 세전이익 1,900만 파운드 흑자로 돌아섰고[14], 에르메스 가죽제품은 3분기에도 10% 늘었다[16]. 즉, 가격 결정력이 업계 전체에서 꺼진 것이 아니라 근거가 있는 브랜드와 없는 브랜드 사이에서 갈라지고 있다는 뜻이다. 본 분석의 판단은 이번 주가 '인상의 시대'에서 '구조의 시대'로 넘어가는 구간에 있다는 것이다.
 
-![에르메스 3분기 매출 41억 유로 상수환율 +4%, 가죽 +10%, 미주 +13%, 중국 정체](https://wwd.com/wp-content/uploads/2026/06/Hermes-bond-street-lond-store-JS-33.jpg?w=1200 "WWD|https://wwd.com/business-news/financial/hermes-results-q3-2026-1239380176/")
 
 ## 2. 브랜드별 핵심 움직임
 
@@ -233,7 +232,6 @@ The clearest flow in luxury this week is money moving toward "proven value" — 
 
 On the other side of the same flow, houses with no ground to defend full prices are the first to be pushed back. Kering CEO De Meo warned in early December that demand is slowing again, and earlier admitted that some products were overpriced and hired a pricing chief from Nike[12][13]. Burberry returned to a pre-tax profit of GBP19M in the first half as full-price sales recovered[14], and Hermès leather goods grew 10% in Q3 as well[16]. In short, pricing power has not vanished across the industry; it is splitting between brands with a basis for it and brands without. Our judgment is that this week sits at the turn from an era of price increases to an era of structure.
 
-![Hermès Q3 sales EUR4.1B, +4% at constant exchange rates, leather +10%, Americas +13%, China flat](https://wwd.com/wp-content/uploads/2026/06/Hermes-bond-street-lond-store-JS-33.jpg?w=1200 "WWD|https://wwd.com/business-news/financial/hermes-results-q3-2026-1239380176/")
 
 ## 2. Key Moves by Brand
 
