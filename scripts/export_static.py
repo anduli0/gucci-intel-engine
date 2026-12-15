@@ -24,6 +24,35 @@ ENDPOINTS = ["summary", "timeseries", "reports", "sov", "luxury", "events",
              "pool", "news", "calendar", "ambassadors", "products"]
 
 
+
+def _trim_white(im):
+    """Crop plain white/near-white margins so the product sits centred in its
+    tile (e.g. a sneaker shot in the bottom half of a tall white canvas was
+    cropped out entirely on mobile). Photos without a white background are
+    returned unchanged."""
+    try:
+        from PIL import ImageChops, Image as _I
+        rgb = im.convert("RGB")
+        w, h = rgb.size
+        corners = [rgb.getpixel(xy) for xy in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
+        if not all(min(c) >= 235 for c in corners):
+            return im
+        diff = ImageChops.difference(rgb, _I.new("RGB", rgb.size, (255, 255, 255))).convert("L")
+        box = diff.point(lambda v: 255 if v > 18 else 0).getbbox()
+        if not box:
+            return im
+        bw, bh = box[2] - box[0], box[3] - box[1]
+        if bw * bh > 0.85 * w * h:
+            return im
+        pad = int(max(bw, bh) * 0.06)
+        side = max(bw, bh) + 2 * pad          # square canvas, product centred
+        out = _I.new("RGB", (side, side), (255, 255, 255))
+        crop = rgb.crop(box)
+        out.paste(crop, (side // 2 - bw // 2, side // 2 - bh // 2))
+        return out
+    except Exception:
+        return im
+
 def get(path):
     with urllib.request.urlopen(BASE + path, timeout=30) as r:
         return r.read()
@@ -84,6 +113,7 @@ def main():
                 continue
             try:
                 im = Image.open(p)
+                im = _trim_white(im)
                 im.thumbnail((640, 640))
                 if p.suffix.lower() == ".webp":
                     im.save(dest, "WEBP", quality=80, method=6)
