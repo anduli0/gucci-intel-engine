@@ -197,7 +197,7 @@ class Handler(BaseHTTPRequestHandler):
             elif route == "/api/ambassadors":
                 self._json(self.api_dated_file("ambassadors"))
             elif route == "/api/products":
-                self._json(self.api_dated_file("products"))
+                self._json(self.dedupe_product_images(self.api_dated_file("products")))
             elif route.startswith("/product-images/"):
                 self.serve_product_image(route[len("/product-images/"):])
             else:
@@ -471,6 +471,33 @@ class Handler(BaseHTTPRequestHandler):
             return {"error": "pool.json missing"}
         with open(p, "r", encoding="utf-8") as f:
             return json.load(f)
+
+    def dedupe_product_images(self, data):
+        """Two different products must never share one photo. On 2026-12-14 the
+        product desk filled an image it could not download with another item's
+        file (a gemstone set showed the earrings photo). Any image_local whose
+        bytes are used by more than one item is dropped, so the card falls back
+        to its observed image_url (or the GG placeholder) instead of a wrong photo."""
+        import hashlib
+        if not isinstance(data, dict):
+            return data
+        base = self.root / "data" / "products" / "images"
+        seen = {}
+        for cat in data.get("categories") or []:
+            for it in cat.get("items") or []:
+                f = it.get("image_local")
+                if not f:
+                    continue
+                try:
+                    h = hashlib.md5((base / f).read_bytes()).hexdigest()
+                except OSError:
+                    continue
+                seen.setdefault(h, []).append(it)
+        for items in seen.values():
+            if len(items) > 1:
+                for it in items:
+                    it["image_local"] = None
+        return data
 
     def api_dated_file(self, kind):
         base = self.root / "data" / kind
