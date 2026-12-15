@@ -136,6 +136,7 @@ jobs:
         run: |
           python app/server.py --port 8790 &
           sleep 3
+          pip install --quiet pillow numpy || true  # product images: trim + resize need Pillow
           EXPORT_OUT="$PWD/site_out" python scripts/export_static.py
           kill %1 2>/dev/null || true
 
