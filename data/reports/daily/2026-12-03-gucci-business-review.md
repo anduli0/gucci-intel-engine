@@ -28,6 +28,8 @@
 
 마케팅 결론은, 지금 필요한 건 신규 할인이 아니라 가격 인하를 '정상화'로 바꾸는 메시지 관리라는 것이다 — 리세일 하락과 "일찍 샀다" 불만이 구매 의향을 갉아먹는 만큼, 아스피레이션 회복은 공예 서사와 상하이 쇼에 걸어야 한다[4][5][12]. 기본값은 논쟁과 상하이 기대가 상쇄되는 횡보이나, 추가 할인설·폐점 뉴스나 캐리 2차 반발이 겹치면 하방이 더 크다(상세 시나리오·권고는 부록)[8][13].
 
+![마닐라 구찌 홀리데이 디너 현장](https://www.datocms-assets.com/42755/1796048049-1123-annecurtis-gucci-2.jpg?auto=format&fit=max&w=1200 "L'Officiel Philippines|https://www.lofficielph.com/fashion/gucci-holiday-dinner-2026-anne-curtis-pia-jauncey-brent-manalo")
+
 ## 주석
 
 - 활성화(activation) 커버리지: 브랜드가 직접 연 쇼·디너·캠페인 등 자체 이벤트 보도로, 소비자 여론과 구분해 가중치를 낮춰 해석한다.
@@ -96,6 +98,8 @@ Two Gucci cards now cost more than they gain — cuts up to ~40% fed resale surg
 ## 3. What to Watch Tomorrow
 
 Gucci should reframe the cuts as normalization and lean on craft storytelling and the Shanghai show; the base case is flat but the downside grows on fresh discount or closure news or a second Carey wave (details in the appendix)[4][5][12][8][13].
+
+![Inside Gucci's holiday dinner in Manila](https://www.datocms-assets.com/42755/1796048049-1123-annecurtis-gucci-2.jpg?auto=format&fit=max&w=1200 "L'Officiel Philippines|https://www.lofficielph.com/fashion/gucci-holiday-dinner-2026-anne-curtis-pia-jauncey-brent-manalo")
 
 ## Notes
 

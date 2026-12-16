@@ -20,7 +20,7 @@
 
 ## 1. 프로필 개요
 
-로즈베리의 현재 위치는 '7년 차 유임 CD, 프랑스 쿠튀르를 이끄는 첫 미국인'이라는 한 줄로 요약된다 — 2019년 4월 베르트랑 기용(Bertrand Guyon)의 후임으로 발표됐고, 두 달 뒤인 7월 첫 쿠튀르를 선보였다[1][2]. 그는 1985년 9월 5일 텍사스 플레이노에서 성공회 사제의 아들로 태어났고, 뉴욕 FIT를 2년 만에 중퇴한 뒤 톰 브라운에서 경력을 쌓았다 — 즉, 유럽 쿠튀르 시스템 밖에서 자란 디자이너가 프랑스 하우스의 수장에 직행한 이례적 사례라는 뜻이다[1]. 다만 이 이력에는 균형추가 필요하다 — 영입 당시 그는 정식 오트쿠튀르 훈련을 받은 적이 없었고 프랑스어도 하지 못했다[1].
+로즈베리의 현재 위치는 '7년 차 유임 CD이자 프랑스 쿠튀르 하우스를 이끄는 첫 미국인'이다 — 2019년 4월 베르트랑 기용(Bertrand Guyon)의 후임으로 발표됐고, 두 달 뒤인 7월 첫 쿠튀르를 선보였다[1][2]. 그는 1985년 9월 5일 텍사스 플레이노에서 성공회 사제의 아들로 태어났고, 뉴욕 FIT를 2년 만에 중퇴한 뒤 톰 브라운에서 경력을 쌓았다 — 즉, 유럽 쿠튀르 시스템 밖에서 자란 디자이너가 프랑스 하우스의 수장에 직행한 이례적 사례라는 뜻이다[1]. 다만 이 이력에는 균형추가 필요하다 — 영입 당시 그는 정식 오트쿠튀르 훈련을 받은 적이 없었고 프랑스어도 하지 못했다[1].
 
 ![스키아파렐리가 셀러브리티 선호 하우스가 된 과정·유료 광고 없는 레드카펫 전략](https://wwd.com/wp-content/uploads/2023/01/GettyImages-1458722150.jpg?w=1200 "WWD|https://wwd.com/pop-culture/celebrity-news/schiaparelli-celebrity-favorite-fashion-brand-1235553306/")
 
@@ -28,7 +28,7 @@
 
 ## 2. 경력과 전임 하우스 성과
 
-로즈베리의 이력은 '톰 브라운 10년'과 '전임 쿠튀르 하우스 부재'라는 두 특징으로 요약된다 — 즉, 그는 여러 메종을 거쳐 승진한 인물이 아니라, 뉴욕 테일러링 하우스 한 곳에서 10년을 보낸 뒤 곧장 파리 쿠튀르 수장에 올랐다. 먼저 교육을 보면, 그는 텍사스 애디슨의 트리니티 크리스천 아카데미를 거쳐 FIT에 진학했으나 2008년 중퇴했다[1]. 또한 중퇴 직후 톰 브라운에 합류해 10년 넘게 일하며 남성복과 여성복을 아우르는 디자인 디렉터(design director)까지 올랐다 — 미국식 과장 테일러링과 강한 런웨이 연극성을 체화한 계보에 속한다는 뜻이다[1].
+로즈베리의 이력에서 눈에 띄는 특징은 두 가지, 톰 브라운에서 보낸 10년과 쿠튀르 하우스 경력의 부재다 — 즉, 그는 여러 메종을 거쳐 승진한 인물이 아니라, 뉴욕 테일러링 하우스 한 곳에서 10년을 보낸 뒤 곧장 파리 쿠튀르 수장에 올랐다. 먼저 교육을 보면, 그는 텍사스 애디슨의 트리니티 크리스천 아카데미를 거쳐 FIT에 진학했으나 2008년 중퇴했다[1]. 또한 중퇴 직후 톰 브라운에 합류해 10년 넘게 일하며 남성복과 여성복을 아우르는 디자인 디렉터(design director)까지 올랐다 — 미국식 과장 테일러링과 강한 런웨이 연극성을 체화한 계보에 속한다는 뜻이다[1].
 
 톰 브라운에서의 성과는 로즈베리 개인의 숫자로 떼어 공개된 바 없다 — 그가 이끈 것은 자기 레이블이 아니라 창업자 톰 브라운의 하우스였고, 당시 하우스의 매출·손익은 로즈베리에게 귀속되지 않는다(미확인). 다만 이 공백에도 해석은 가능하다 — 그가 톰 브라운에서 쌓은 것은 상업 실적이 아니라 '옷을 서사로 연출하는 문법'이었고, 이 역량이 스키아파렐리의 레드카펫 전략으로 그대로 이어졌다고 보는 것이 정확하다[2]. 마지막으로 공적 평가의 한 지표는 2024년 — 그는 패션 분야 창의적 영향력에 주는 니만 마커스 어워드(Neiman Marcus Award)를 받았다[1]. 다만 이 수상에도 균형추가 필요하다 — 평단·업계가 그의 영향력을 인정한 신호이지, 하우스의 손익 개선을 입증한 지표는 아니다.
 
@@ -46,13 +46,13 @@
 
 ![다니엘 로즈베리 인터뷰(유럽 시스템 밖 성장·예술로서의 패션)](https://gagosian.com/media/images/quarterly/interview-fashion-and-art-daniel-roseberry/YcFPifK0qu1__1200x1200.jpg "Gagosian Quarterly|https://gagosian.com/quarterly/2026/04/23/interview-fashion-and-art-daniel-roseberry/")
 
-이 심리는 기성복 전략으로도 이어진다 — 그는 자신보다 먼저 존재했던 유산의 무게 뒤에 '숨을' 수 있다는 데서 오히려 정당성을 얻는다고 밝혔고[10], 그 유산의 무게를 발판으로 사람들이 일상에서 선택할 수 있는 기성복 라인을 쌓아가려 한다. 즉, 한 번의 스펙터클로 가시성을 사기보다, 쿠튀르가 쌓은 유산의 무게에 기대어 일상의 선택지로서 정당성을 얻는 쪽을 지향한다는 뜻이다. 다만 본 분석의 판단은, 이 철학이 하우스의 손익 숙제와 직접 충돌한다는 것이다 — 레드카펫의 화제성은 이런 정당성을 쌓는 데 강력하지만, 공개된 2025년 손익이 여전히 400만 유로 적자라는 사실은 화제성이 아직 수익으로 번역되지 않았음을 보여준다[5].
+이 심리는 기성복 전략으로도 이어진다 — 그는 자신보다 먼저 존재했던 유산의 무게 뒤에 '숨을' 수 있다는 데서 오히려 정당성을 얻는다고 밝혔고[10], 그 유산의 무게를 발판으로 사람들이 일상에서 선택할 수 있는 기성복 라인을 쌓아가려 한다. 즉, 한 번의 스펙터클로 가시성을 사기보다, 쿠튀르가 쌓은 유산의 무게에 기대어 일상의 선택지로서 정당성을 얻는 쪽을 지향한다는 뜻이다. 다만 본 분석의 판단은, 이 철학이 하우스의 손익 숙제와 직접 충돌한다는 것이다 — 레드카펫의 화제성은 이런 정당성을 쌓는 데 강력하지만, 공개된 2025년 손익은 여전히 400만 유로 적자다. 화제성이 아직 수익으로 이어지지 않았다는 뜻이다[5].
 
 ## 5. 현 하우스에서의 행보
 
 로즈베리의 스키아파렐리 행보는 '레드카펫 지배, 기성복 확장, 손익 적자'의 세 축으로 정리된다. 먼저 레드카펫에서 그는 하우스를 패션위크 최고 화제주로 끌어올렸다 — 2021년 1월 레이디 가가가 바이든 취임식에서 붉은 볼가운과 네이비 재킷, 금빛 평화의 비둘기 브로치를 입었고, 2023년 1월 카일리 제너가 실물 크기 사자 머리를 얹은 벨벳 가운으로, 도자 캣이 3만 개의 스와로브스키 크리스털을 몸에 붙인 채 같은 쿠튀르 쇼에 등장했다[3][4]. 더불어 비욘세·미셸 오바마·킴 카다시안·벨라 하디드 등이 그의 쿠튀르를 입으며, 유료 광고 없이도 하우스는 주요 셀러브리티 행사 다음 날 전 세계 피드를 채우는 이름이 됐다[2][3].
 
-![카일리 제너의 스키아파렐리 2023 봄 쿠튀르 사자 머리 가운 — 로즈베리의 레드카펫 바이럴](https://theimpression.com/wp-content/uploads/2025/07/schiaparelli-spring-2026-couture-fashion-show-the-impression-003-scaled-1.jpg "The Impression|https://theimpression.com/schiaparelli-fall-2025-couture-fashion-show-review/")
+![스키아파렐리 2025 가을 쿠튀르 런웨이 룩, 다니엘 로즈베리 (2025년 7월, 파리)](https://theimpression.com/wp-content/uploads/2025/07/schiaparelli-spring-2026-couture-fashion-show-the-impression-003-scaled-1.jpg "The Impression|https://theimpression.com/schiaparelli-fall-2025-couture-fashion-show-review/")
 
 또한 그는 쿠튀르 화제성을 기성복으로 확장하는 전환을 시작했다 — 하우스는 2023년 3월부터 기성복을 런웨이로 선보이기 시작했고, 이를 통해 레드카펫의 쿠튀르 서사를 일상 착장으로 끌어내리는 작업에 착수했다[10]. 다만 이 확장에도 균형추가 필요하다 — 기성복은 아직 하우스 서사의 중심이 아니라 쿠튀르·레드카펫의 후방 확장이며, 그 상업 전환의 규모는 공개 수치로 확인되지 않는다(미확인). 더불어 2025 봄 기성복이 '쿠튀르 감성의 편안한 번역'이었는지, 모나코 부티크 실적이 기대를 웃돌았는지 등 매체가 전한 세부는 1차 출처가 유료 장벽에 막혀 재확인되지 않았다(미확인).
 
@@ -66,11 +66,11 @@
 
 둘째 함의는 사업 모델의 대비다 — 스키아파렐리는 유료 광고 없이 레드카펫 한 방으로 화제를 사는 쿠튀르 선행·소형 모델이고, 구찌는 기성복과 가죽제품의 대중 럭셔리 규모로 움직이는 하우스다[2]. 이로부터 구찌가 참고할 벤치마크가 성립한다 — 로즈베리는 '셀러브리티 한 명의 순간을 전 세계 노출로 번역하는' 레드카펫 공학을 유료 광고 예산 없이 구현했고, 이는 구찌의 앰배서더·셀러브리티 드레싱 전략이 광고비 대비 화제 효율을 재점검할 참조점이 된다. 다만 이 벤치마크에는 경고가 함께 붙는다 — 스키아파렐리의 2025년 손실 원천이 바로 그 '프로모션 비용'이라는 점에서, 화제성 투자가 손익으로 번역되지 않으면 소형 하우스에서도 적자가 쌓인다는 반례이기도 하다[5].
 
-셋째 함의는 규모의 비대칭이다 — 스키아파렐리의 매출은 로열티 기준 730만 유로로, 2026년 3분기에만 12.9억 유로를 올린 구찌와는 세 자릿수 배 차이의 체급이다[5]. 즉, 스키아파렐리는 구찌의 매출 경쟁자가 아니라 '레드카펫·화제성'이라는 좁은 전장에서의 경쟁자이며, 구찌가 배울 것은 규모가 아니라 화제 공학의 효율이라고 보는 것이 정확하다. 더불어 거버넌스 측면에서도 대비가 선명하다 — 스키아파렐리는 상장 지주의 분기 실적 압박에서 벗어난 오너 개인 자산이라 적자를 길게 감내할 수 있는 반면, 구찌는 케링의 분기 실적에 그대로 노출돼 인내의 시간 창이 더 짧다[5].
+셋째 함의는 규모의 비대칭이다 — 스키아파렐리의 공개 매출은 로열티 기준 730만 유로로, 구찌와는 체급 자체가 다르다[5]. 즉, 스키아파렐리는 구찌의 매출 경쟁자가 아니라 '레드카펫·화제성'이라는 좁은 전장에서의 경쟁자이며, 구찌가 배울 것은 규모가 아니라 화제 공학의 효율이라고 보는 것이 정확하다. 더불어 거버넌스 측면에서도 대비가 선명하다 — 스키아파렐리는 상장 지주의 분기 실적 압박에서 벗어난 오너 개인 자산이라 적자를 길게 감내할 수 있는 반면, 구찌는 케링의 분기 실적에 그대로 노출돼 인내의 시간 창이 더 짧다[5].
 
 ## 7. 전망
 
-다음 12개월의 관전 포인트는 세 가지다. 첫째, 스키아파렐리의 손익 적자가 축소되는지가 판단 기준이다 — 2025년 순손실이 400만 유로로 확대된 만큼, 다음 결산에서 매출 성장이 프로모션 비용을 앞질러 적자가 줄어드는지, 아니면 화제성 투자가 계속 손실을 키우는지를 확인하면 된다[5](가설: 오너가 적자를 '브랜드 구축 비용'으로 감내하는 한 단기 흑자 전환 압력은 낮다). 또한 둘째, 기성복·액세서리 확장의 실제 규모가 변수다 — 로즈베리가 쿠튀르 유산의 무게에 기댄 정당성을 발판으로 내건 기성복이 부티크 확장과 함께 매출 비중을 얼마나 끌어올리는지가 '레드카펫 하우스에서 상업 하우스로'의 전환 선행 지표가 된다[10]. 마지막으로 셋째, 그의 다음 쿠튀르가 '괴물 같은 쇼크'와 '절제된 재단' 중 어느 축으로 기우는지가 관건이다 — 2026 봄의 본능적 포식자 서사와 2025 가을의 바이어스 재단 사이에서, 화제성과 장인정신의 균형을 그가 어떻게 조정하는지가 벤치마크다[7][8].
+다음 12개월의 관전 포인트는 세 가지다. 첫째, 스키아파렐리의 손익 적자가 축소되는지가 판단 기준이다 — 2025년 순손실이 400만 유로로 확대된 만큼, 다음 결산에서 매출 성장이 프로모션 비용을 앞질러 적자가 줄어드는지, 아니면 화제성 투자가 계속 손실을 키우는지를 확인하면 된다[5](가설: 오너가 적자를 '브랜드 구축 비용'으로 감내하는 한 단기 흑자 전환 압력은 낮다). 또한 둘째, 기성복·액세서리 확장의 실제 규모가 변수다 — 로즈베리가 쿠튀르 유산의 무게에 기댄 정당성을 발판으로 내건 기성복이 부티크 확장과 함께 매출 비중을 얼마나 끌어올리는지가 '레드카펫 하우스에서 상업 하우스로'의 전환 선행 지표가 된다[10]. 마지막으로 셋째, 그의 다음 쿠튀르가 '괴물 같은 쇼크'와 '절제된 재단' 중 어느 축으로 기우는지를 본다 — 2026 봄의 본능적 포식자 서사와 2025 가을의 바이어스 재단 사이에서, 화제성과 장인정신의 균형을 그가 어떻게 조정하는지가 벤치마크다[7][8].
 
 ![스키아파렐리 2025 결산(로열티 매출 730만 유로·순손실 약 400만 유로·누적 적자 1.6억 유로 초과·델라 발레 개인 지주 소유구조)](https://www.affaritaliani.it/wp-content/uploads/2026/09/Imagoeconomica_2729565-e1789469241751.jpg "Affaritaliani|https://www.affaritaliani.it/economia/della-valle-schiaparelli-bilancio-2025.html")
 
@@ -151,7 +151,7 @@ This psychology carries into his ready-to-wear strategy too — he has said he a
 
 Roseberry's Schiaparelli run sorts into three axes — red-carpet dominance, ready-to-wear expansion, and a P&L in the red. First, on the red carpet he lifted the house into Fashion Week's top talking point — in January 2021 Lady Gaga wore a red ballgown, navy jacket and a golden peace-dove brooch at the Biden inauguration, and in January 2023 Kylie Jenner arrived in a velvet gown bearing a life-size lion's head while Doja Cat appeared at the same couture show covered in 30,000 Swarovski crystals[3][4]. Beyoncé, Michelle Obama, Kim Kardashian and Bella Hadid have worn his couture, and without paid advertising the house became a name that fills global feeds the day after any major celebrity event[2][3].
 
-![Kylie Jenner's Schiaparelli Spring 2023 Couture lion-head gown — Roseberry's red-carpet virality](https://theimpression.com/wp-content/uploads/2025/07/schiaparelli-spring-2026-couture-fashion-show-the-impression-003-scaled-1.jpg "The Impression|https://theimpression.com/schiaparelli-fall-2025-couture-fashion-show-review/")
+![Schiaparelli Fall 2025 Couture runway look by Daniel Roseberry (July 2025, Paris)](https://theimpression.com/wp-content/uploads/2025/07/schiaparelli-spring-2026-couture-fashion-show-the-impression-003-scaled-1.jpg "The Impression|https://theimpression.com/schiaparelli-fall-2025-couture-fashion-show-review/")
 
 He also began a shift extending couture buzz into ready-to-wear — the house started showing ready-to-wear on the runway from March 2023, setting out to bring the red carpet's couture narrative down into everyday dressing[10]. That expansion needs a counterweight, though — ready-to-wear is not yet the center of the house narrative but a rearward extension of couture and the red carpet, and the scale of its commercial conversion is unconfirmed in public figures. Moreover, reported details such as whether the Spring 2025 ready-to-wear was a "comfortable translation of a couture sensibility" and whether the Monaco boutique performed beyond expectations could not be re-verified, as the primary source is paywalled (unconfirmed).
 
@@ -165,7 +165,7 @@ Schiaparelli hands Gucci a dual implication — maximalist rival and red-carpet 
 
 Second, the contrast is in the business model — Schiaparelli is a couture-forward, small-scale model that buys buzz with a single red-carpet moment and no paid advertising, while Gucci moves at mass-luxury scale on ready-to-wear and leather goods[2]. From this a benchmark for Gucci follows — Roseberry engineered the red-carpet machinery of translating one celebrity's moment into global exposure with no advertising budget, which becomes a reference point for Gucci to re-examine the buzz efficiency of its ambassador and celebrity-dressing strategy against ad spend. That benchmark carries a warning, though — since the source of Schiaparelli's 2025 loss is precisely that "promotional expense," it is also a counter-case showing that if buzz investment does not translate into P&L, losses accumulate even at a small house[5].
 
-Third, the implication is the asymmetry of scale — Schiaparelli's revenue of €7.3 million on a royalty basis is a weight class hundreds of times apart from Gucci, which posted €1.29 billion in Q3 2026 alone[5]. That is, Schiaparelli is not Gucci's revenue rival but a rival on the narrow battlefield of "red carpet and buzz," and the accurate description is that what Gucci can learn is not scale but the efficiency of the buzz engine. On governance, too, the contrast is sharp — Schiaparelli is an owner's private asset freed from a listed holding's quarterly pressure, able to absorb losses for a long stretch, whereas Gucci is exposed directly to Kering's quarterly results with a shorter window of patience[5].
+Third, the implication is the asymmetry of scale — Schiaparelli's disclosed revenue of €7.3 million on a royalty basis puts it in a different weight class from Gucci altogether[5]. That is, Schiaparelli is not Gucci's revenue rival but a rival on the narrow battlefield of "red carpet and buzz," and the accurate description is that what Gucci can learn is not scale but the efficiency of the buzz engine. On governance, too, the contrast is sharp — Schiaparelli is an owner's private asset freed from a listed holding's quarterly pressure, able to absorb losses for a long stretch, whereas Gucci is exposed directly to Kering's quarterly results with a shorter window of patience[5].
 
 ## 7. Outlook
 
