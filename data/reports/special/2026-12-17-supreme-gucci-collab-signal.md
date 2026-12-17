@@ -16,7 +16,8 @@
 
 이번 사안의 결론은 지금 확인된 것은 포스터뿐이고, 실제로 걸려 있는 것은 구찌의 가격 신뢰라는 것이다 — 12월 15~16일 맨해튼 남부 공사장 가벽에 구찌의 적·녹 스트라이프와 슈프림 로고를 합친 포스터가 붙었다는 보도가 나왔지만, 컴플렉스가 논평을 요청한 뒤에도 두 회사는 아무것도 확인하지 않았다[1][2]. 단서 자체는 가볍지 않다. 슈프림 창업자 제임스 제비아는 5월 구찌 크루즈 2027 쇼에 참석했고, 뎀나는 발렌시아가 시절 슈프림 협업이 유출됐다가 무산된 이력이 있다[6][8]. 하지만 이 협업이 실현되더라도 효과는 방향을 장담할 수 없다. 구찌는 매장 방문이 2년 연속 줄었고 에이스 스니커즈·메르카토 백 가격까지 내린 상태여서, 협업은 젊은 고객을 매장으로 끌어오는 도구가 될 수도 있고 '싸진 구찌'라는 인상을 키울 수도 있다[30]. 본 분석은 정식 협업일 가능성을 절반 정도로 보며(판단에 따른 주관적 확률), 확인 신호는 양사 공식 계정 게시와 다른 도시의 동시 노출이다.
 
-![뉴욕에 슈프림·구찌 포스터 등장, 양사 논평 요청, 공식 발표 없음 (2026년 12월 16일)](https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/etlzv5ihjn4dxzdtfen9 "Complex|https://www.complex.com/style/a/tracewilliamcowen/supreme-gucci-collaboration-speculation-posters-nyc")
+![제비아의 구찌 크루즈 2027 참석과 협업 추측, 2000년 구찌풍 박스 로고 티셔츠 언급 (2026년 5월 19일)](https://images.complex.com/complex/image/upload/c_crop,h_1082,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/image_aotjlj "Complex|https://www.complex.com/style/a/jose-martinez/supreme-gucci-collaboration-speculation")
+
 
 ## 1. 이벤트 개요
 
@@ -196,7 +197,8 @@ Our read is that the only confirmed fact is a set of posters, and what is actual
 
 Only two things are confirmed: posters went up, and both companies are silent — Complex reported on December 16 that Supreme and Gucci posters had appeared around New York, adding that it was not immediately clear whether they were legitimate promotional material[1]. The facts first. According to Sole Retriever, streetwear writer Lei Takanashi posted photos on X early on December 16 of posters pasted on construction sites in Lower Manhattan[2]. The long horizontal posters run Gucci's red, black and green stripe with a Supreme logo at the far right[2]. House of Heat describes Supreme's red box logo alongside Gucci's stripe and GG monogram[3]. Descriptions vary between outlets, and no outlet has verified the physical posters (unverified).
 
-![Supreme and Gucci posters in New York, comment sought, no announcement (Dec 16, 2026)](https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/etlzv5ihjn4dxzdtfen9 "Complex|https://www.complex.com/style/a/tracewilliamcowen/supreme-gucci-collaboration-speculation-posters-nyc")
+![box logo, red-green stripe and GG monogram poster description (Dec 16, 2026)](https://cdn.sanity.io/images/pu5wtzfc/production/7c35810fe12dfc57161e94ac0d96d984b844aed0-1600x1066.png?rect=0,113,1600,840&w=1200&h=630 "House of Heat|https://houseofheat.co/supreme/supreme-gucci-collaboration")
+
 
 Neither company has commented. Complex asked both brands for comment and said the story may be updated, but no outlet reports an announcement, release date or product line-up[1][3]. Even Takanashi hedged on what was real[2]. Put differently, this is a signal that has not yet become an event, so this report weighs scenario judgment and response design more than fact confirmation.
 
