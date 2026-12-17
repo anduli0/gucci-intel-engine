@@ -50,7 +50,6 @@
 
 트롱의 발맹 데뷔는 이미 작품으로 확인됐다는 점에서 '예고' 단계를 지났다 — 그는 2026년 3월 4일 파리의 한 창고에서 흰 커튼을 드리운 무대로 2026 가을·겨울 컬렉션을 선보였고, 지명에서 데뷔까지 6개월이 채 걸리지 않았다[2][5]. 즉, 임명 사실만 있고 첫 런웨이가 2027년 3월로 미뤄진 루스테잉의 라반과 달리, 트롱은 이미 평가 가능한 첫 컬렉션을 내놓았다는 뜻이다[11][12]. 이때 그는 전임의 계승도 단절도 아닌 제3의 길을 택했다 — 발맹의 1945년 창립 정신으로 돌아가 아카이브를 다시 읽는 방식으로, 데니엘 데마스(프랑스 최초 여성 에어프랑스 조종사)를 참조한 램스킨 비행 재킷을 오프닝에 세우고, 둥근 어깨·조인 허리·펜슬 스커트를 1946년 코드에서 끌어왔다[2][5].
 
-![Takeaways from Antonin Tron's debut Balmain show(2026-03-04 데뷔·1946/1953 참조·동물 프린트·비행 재킷·소재·42세)](https://numero.com/wp-content/uploads/2026/03/Balmain_FW26_VogueRunway_004.jpg "Numéro|https://numero.com/en/fashion/fashion-week-en/antonin-tron-debut-balmain-fall-winter-2026-2027-show-paris/")
 
 
 하지만 데뷔 반응은 둘로 갈렸다 — 그는 VIP 고객과 발맹의 핵심 도매 파트너로부터 "고무적"이라는 반응을 얻었으나, 일부 관찰자는 "발맹은 보통 거대하고 웅장한 글래머 상태인데 이번은 매우 절제되고 조용했다"며 '발맹다움'의 상실을 우려했다[4][5]. 즉, 평단의 축은 '진지하고 정교하다'는 호평과 '발맹의 과감함이 빠졌다'는 유보로 양분됐다는 뜻이다. 다만 이 양분된 반응에도 균형추가 필요하다 — 데뷔 반응은 평판 지표일 뿐 상업 지표가 아니고, 트롱의 절제 노선이 매출을 지켰는지 또는 떨어뜨렸는지는 발맹 비공개 숫자가 나오기 전까지 미확인이며, 조직 변화(아틀리에·스튜디오 재편)도 공개된 바 없다. 본 분석의 판단은, 트롱 데뷔가 '미학적으로는 성립했으나 상업적으로는 아직 입증 전'이라는 상태의 정확한 묘사라는 데 있다.
@@ -148,7 +147,6 @@ He also defines the Balmain woman as a modern body in command — "She's in cont
 
 Tron's Balmain debut is past the "announced" stage because it is already proven in work — he showed his fall/winter 2026 collection on 4 March 2026 in a Paris warehouse hung with white curtains, having taken less than six months from appointment to debut[2][5]. That is, unlike Rousteing's Rabanne, which has only the fact of appointment with a first runway deferred to March 2027, Tron has already delivered a first, assessable collection[11][12]. He chose a third path, neither continuation nor rupture — returning to Balmain's 1945 founding ethos to re-read the archive, opening with a lambskin flight jacket referencing Danielle Demás (the first female Air France pilot) and drawing rounded shoulders, cinched waists and pencil skirts from the 1946 codes[2][5].
 
-![Antonin Tron's Balmain fall/winter 2026 debut — Paris, 4 March 2026](https://numero.com/wp-content/uploads/2026/03/Balmain_FW26_VogueRunway_004.jpg "Numéro|https://numero.com/en/fashion/fashion-week-en/antonin-tron-debut-balmain-fall-winter-2026-2027-show-paris/")
 
 The debut reception split in two, though — he drew an "encouraging" response from VIP clients and Balmain's key wholesale partners, but some observers worried about a loss of "Balmain-ness," noting that "Balmain is usually in this giant, grandiose, glamour situation, and this was very stripped back"[4][5]. That is, the critical axis divided between praise for "serious and precise" and reservations that "Balmain's boldness is gone." This split needs a counterweight, though — debut reception is a reputational signal, not a commercial one, and whether Tron's restraint held or hurt sales is unverified until Balmain's private numbers appear; organizational change (atelier or studio reshaping) is also undisclosed. Our read is that the accurate description is "aesthetically it lands, but commercially it is not yet proven."
 

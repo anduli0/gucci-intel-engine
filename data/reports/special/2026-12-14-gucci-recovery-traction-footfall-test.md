@@ -31,6 +31,8 @@
 
 두 해의 감소율을 같은 표본에 연이어 적용하면 2024년 대비 방문은 약 35% 줄어든 셈이다(본 분석의 단순 계산, 표본이 동일하다는 가정). 주가 흐름도 같은 방향이다. 케링 주가는 10월 22일 이후 20% 넘게 내려 10년 내 최저권에 머물고 있고, 12월 4일 로이터 보도 기준으로는 연초 대비 40% 넘게 빠졌다[1][7]. 한편 같은 주에 구찌는 토론토 요크데일에 1만 2천 평방피트가 넘는 단독 매장을 열었고[11], 케링은 구찌 시계·주얼리 매출을 약 2억 유로에서 중기적으로 7억 유로로 키우겠다는 목표를 다시 확인했다[12][13]. 결국 이번 주에는 매장 투자, 사업 확장 목표, 매장 방문 감소라는 외부 자료가 한꺼번에 나왔다. 이 셋이 서로 맞지 않는다는 점이 이번 사안의 본질이다.
 
+![드 메오의 제품 투자 확대·생산 통합 계획, 케링 주가 연초 대비 40% 이상 하락](https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_11_6036339.jpg&width=920&format=jpeg "Reuters (Devdiscourse 게재)|https://www.devdiscourse.com/article/international/4016188-kering-to-invest-in-quality-in-difficult-luxury-market")
+
 ## 2. 크리에이티브 분석
 
 뎀나의 첫 번째 쇼 사이클은 화제를 만드는 데는 성공했지만 매장 방문으로 이어졌다는 증거는 아직 없다 — 로이터는 구찌가 스타들로 가득 찬 런웨이 쇼를 열고 F1 팀을 후원하는데도 여전히 고객을 잃고 있다고 적었다[1]. 먼저 사실을 확인한다. 5월 16일 뉴욕 타임스스퀘어에서 열린 크루즈 2027 'GucciCore'는 더블브레스티드 코트, 트렌치, 펜슬 스커트 같은 기본 아이템(archetype)을 전면에 세웠다[21]. 이어 9월 25일 밀라노의 2027 봄여름 쇼는 구찌 플래그십 매장을 그대로 재현한 세트에서 승마 헤리티지와 톰 포드 시기의 관능을 오가며 보스턴 백과 레이디 루네타 체인백을 내세웠다[20]. 즉, 뎀나는 무대 자체를 매장으로 만들어 '사고 싶은 물건'을 보여주겠다는 의도를 분명히 했다.
@@ -198,6 +200,8 @@ The event here is not a show or a launch but an external verdict — on December
 | Louis Vuitton | -7.8% | period not stated |
 
 Compounding the two years on the same sample implies visits roughly 35% below 2024 (our simple calculation, assuming an unchanged sample). The share price points the same way: Kering is down more than 20% since October 22, near ten-year lows, and was down over 40% year-to-date per Reuters on December 4[1][7]. In the same week Gucci opened a standalone store of more than 12,000 sq ft at Toronto's Yorkdale[11], and Kering restated its aim to grow Gucci watches and jewelry from about EUR200m to EUR700m over the medium term[12][13]. Store investment, expansion targets and an outside footfall dataset all landed in one week, and they do not line up. That mismatch is the substance of this event.
+
+![product investment, manufacturing centralisation, shares down 40%+ YTD](https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_11_6036339.jpg&width=920&format=jpeg "Reuters (via Devdiscourse)|https://www.devdiscourse.com/article/international/4016188-kering-to-invest-in-quality-in-difficult-luxury-market")
 
 ## 2. Creative analysis
 
