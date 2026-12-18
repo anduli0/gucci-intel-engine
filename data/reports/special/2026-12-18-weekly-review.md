@@ -90,6 +90,8 @@ LVMH 진영은 매장 투자를 멈추지 않았다. 루이 비통은 중국 매
 
 리스크는 네 가지로 정리한다. 첫째, 할인 이미지의 고착이다. 가격 인하와 방문 감소가 겹치면 '사도 손해'라는 인식이 굳을 수 있다(가설)[1][9][12]. 둘째, 홀리데이 분기 숫자다. 골드만삭스의 -4.3% 전망이 사실이라면 1~2월 실적 국면에서 이번 주 서사가 숫자로 재확인된다(전망치 자체는 미확인)[8]. 셋째, 루머 리스크다. 슈프림 협업이 확인되지 않은 채 소문이 커지면, 2023년 무산 사례가 다시 소환된다[27]. 넷째, 생산지 서사다. 신규 스니커즈 중국 생산 보도는 품질 투자 메시지와 충돌할 수 있다[1]. 여기에 측정 리스크를 덧붙인다. 동남아 신호 공백과 색인 정지가 이어지면 다음 주 지수 역시 표본 착시를 반복한다.
 
+![명품 가격 인하에 기존 구매자 허탈(2026-11-18, 맥락 자료)](https://img.etoday.co.kr/pto_db/2026/11/20261118084403_2419320_1199_702.jpg "이투데이|https://etoday.co.kr/news/view/2649275")
+
 기회도 있다. 향수와 소형 가죽 소품은 이번 주 소비자 쪽에서 긍정 흔적이 나온 드문 영역이다[66][23]. 또한 경쟁사가 대형 매장과 셀럽에 돈을 쓰는 사이, '품질과 보유가치'를 증명하는 하우스는 아직 없다. 다만 이 빈자리는 증거로만 채울 수 있다. 증거 없이 주장부터 내놓으면 오히려 역효과가 날 가능성이 높다.
 
 ## 6. 다음 주 — 캘린더와 볼 것
@@ -302,6 +304,8 @@ Five counterarguments can be made against our bearish verdict — and some of th
 These arguments soften the verdict. They do not reverse it. If the sector is hard on everyone yet Dior's visits rose while Gucci's fell in the same sample, that is a worse comparison for Gucci, not a better one [2]. The absence of new negatives also comes paired with an absence of new positives.
 
 We see four risks. First, a discount image could set in: price cuts combined with falling visits may harden the sense that buying Gucci means losing value (hypothesis) [1][9][12]. Second, the holiday quarter: if Goldman's -4.3% estimate is right, January–February results will confirm this week's narrative in numbers (the estimate itself unverified) [8]. Third, rumour risk: if talk of a Supreme collaboration grows without confirmation, the cancelled 2023 project will be recalled again [27]. Fourth, the production story: reports of new sneakers made in China may clash with the quality-investment message [1]. Add measurement risk. If the Southeast Asia signal gap and the index stall persist, next week's index will repeat the same sample illusions.
+
+![existing buyers deflated by luxury price cuts (2026-11-18, context)](https://img.etoday.co.kr/pto_db/2026/11/20261118084403_2419320_1199_702.jpg "Etoday|https://etoday.co.kr/news/view/2649275")
 
 There is an opportunity too. Fragrance and small leather goods are the rare areas where consumer-side positives appeared this week [66][23]. And while peers spend on big stores and celebrities, no house has yet proven a "quality and value retention" case. That gap, however, can only be filled with evidence. Claims made before the evidence would likely backfire.
 
