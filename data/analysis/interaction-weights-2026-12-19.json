@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-19",
+  "items": 5123,
+  "platforms": {
+    "bluesky": {
+      "n": 2293,
+      "H1_base_rates": {
+        "likes": {
+          "n": 2293,
+          "per_1k_reach_median": 0.0,
+          "mean": 2.011338857392063
+        },
+        "comments": {
+          "n": 2293,
+          "per_1k_reach_median": 0.0,
+          "mean": 0.20715220235499346
+        },
+        "shares": {
+          "n": 2293,
+          "per_1k_reach_median": 0.0,
+          "mean": 0.24509376362843435
+        }
+      },
+      "H2_marginal_information": {
+        "n": 2293,
+        "spearman_likes_comments": 0.391,
+        "partial_reach_comments_given_likes": 0.151,
+        "partial_reach_shares_given_likes": 0.07,
+        "spearman_likes_shares": 0.372
+      },
+      "H3_rank_robustness": {
+        "1-1-1": {
+          "weights": [
+            1,
+            1,
+            1
+          ],
+          "rank_robustness": 1.0
+        },
+        "1-2-3": {
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "rank_robustness": 1.0
+        },
+        "1-3-5": {
+          "weights": [
+            1,
+            3,
+            5
+          ],
+          "rank_robustness": 1.0
+        }
+      }
+    },
+    "mastodon": {
+      "n": 16,
+      "H1_base_rates": {
+        "likes": {
+          "n": 16,
+          "per_1k_reach_median": 0.0,
+          "mean": 0.0625
+        },
+        "comments": {
+          "n": 16,
+          "per_1k_reach_median": 0.0,
+          "mean": 0.0
+        },
+        "shares": {
+          "n": 16,
+          "per_1k_reach_median": 0.0,
+          "mean": 0.5
+        }
+      },
+      "H2_marginal_information": {
+        "n": 16,
+        "spearman_likes_comments": NaN,
+        "partial_reach_comments_given_likes": null,
+        "partial_reach_shares_given_likes": 0.513,
+        "spearman_likes_shares": 0.26
+      },
+      "H3_rank_robustness": {}
+    },
+    "reddit": {
+      "n": 228,
+      "H1_base_rates": {
+        "likes": {
+          "n": 228,
+          "per_1k_reach_median": 0.06714113065664025,
+          "mean": 33.85964912280702
+        },
+        "comments": {
+          "n": 228,
+          "per_1k_reach_median": 0.027843382610661067,
+          "mean": 12.736842105263158
+        },
+        "shares": {
+          "n": 0,
+          "per_1k_reach_median": null,
+          "mean": null
+        }
+      },
+      "H2_marginal_information": {
+        "n": 228,
+        "spearman_likes_comments": 0.609,
+        "partial_reach_comments_given_likes": 0.375
+      },
+      "H3_rank_robustness": {
+        "1-1-1": {
+          "weights": [
+            1,
+            1,
+            1
+          ],
+          "rank_robustness": 0.999
+        },
+        "1-2-3": {
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "rank_robustness": 0.999
+        },
+        "1-3-5": {
+          "weights": [
+            1,
+            3,
+            5
+          ],
+          "rank_robustness": 0.999
+        }
+      }
+    },
+    "youtube": {
+      "n": 2586,
+      "H1_base_rates": {
+        "likes": {
+          "n": 2495,
+          "per_1k_reach_median": 14.660493827160494,
+          "mean": 84.74308617234469
+        },
+        "comments": {
+          "n": 2549,
+          "per_1k_reach_median": 0.0,
+          "mean": 7.49352687328364
+        },
+        "shares": {
+          "n": 0,
+          "per_1k_reach_median": null,
+          "mean": null
+        }
+      },
+      "H2_marginal_information": {
+        "n": 2467,
+        "spearman_likes_comments": 0.59,
+        "partial_reach_comments_given_likes": -0.066
+      },
+      "H3_rank_robustness": {
+        "1-1-1": {
+          "weights": [
+            1,
+            1,
+            1
+          ],
+          "rank_robustness": 1.0
+        },
+        "1-2-3": {
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "rank_robustness": 1.0
+        },
+        "1-3-5": {
+          "weights": [
+            1,
+            3,
+            5
+          ],
+          "rank_robustness": 1.0
+        }
+      }
+    }
+  }
+}
