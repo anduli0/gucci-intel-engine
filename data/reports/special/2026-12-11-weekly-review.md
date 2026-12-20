@@ -97,6 +97,8 @@ LVMH 진영과 그 외에서는 아카이브·단일 히트·아이콘 집중이
 
 첫째, 할인을 '가격 재조정'으로 재프레이밍하고 품질 투자를 보증·수선 메시지로 바꾼다 — 채널은 북미·유럽의 공식 채널과 퍼스포럼·트러스트파일럿 응대, 타이밍은 홀리데이 피크 전, 대상은 정가 구매 기존 고객이다[13]. 즉 "같은 값에 더 좋은 물건"이라는 품질 서사로 할인이 벌린 신뢰의 틈을 메운다.
 
+![케링, 품질 투자 확대·제조 중앙화, 외주가 품질을 해쳤다 인정](https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1337126.jpg "Manila Times (Reuters)|https://www.manilatimes.net/2026/12/05/business/foreign-business/kering-to-invest-in-quality/2483932")
+
 둘째, 홀리데이 유료 증폭의 무게중심을 머라이어 캐리 필름에서 유기적 긍정 자산으로 옮긴다 — 진의 보그 코리아 커버·박보검·뎀나 룩북처럼 자발적 호응이 확인된 축으로 재타기팅하고, 조롱이 집중된 캠페인 컷의 노출 비중은 조용히 줄인다. 채널은 동북아 SNS, 타이밍은 즉시, 대상은 팬덤 전환 가능층이다[1][6].
 
 셋째, 동남아·중화권 앰배서더 온기를 VIC 리테일 전환으로 잇는다 — 태국(걸프·빌킨·PP크릿)·마닐라·타이베이의 사교계 노출을 제품 스토리와 현지 콜투액션으로 전환한다. 채널은 현지 리테일+앰배서더 SNS, 타이밍은 홀리데이 윈도, 대상은 범아시아 VIC다.
@@ -241,6 +243,8 @@ Further out, three external calendars set the sector's weather — Richemont Q3 
 The common principle behind this week's recommendations is one — move the axis of communication back to trust, not price. Shouting louder about discounts builds short-term traffic, but the "early buyers lose" narrative shaves aspiration and resale at the same time.
 
 First, reframe the cuts as a "repricing" and translate quality investment into warranty and repair messaging — channel: NA/EU owned channels plus PurseForum/Trustpilot engagement; timing: before the holiday peak; target: existing full-price buyers[13]. Fill the discount-opened trust gap with a "better product at the same price" quality story.
+
+![Kering to invest in quality, centralize manufacturing, admits outsourcing hurt quality](https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1337126.jpg "Manila Times (Reuters)|https://www.manilatimes.net/2026/12/05/business/foreign-business/kering-to-invest-in-quality/2483932")
 
 Second, shift the weight of holiday paid amplification from the Carey film to organically positive assets — retarget toward confirmed voluntary resonance (Jin's Vogue Korea cover, Park Bo-gum, the Demna lookbook) and quietly dial down the mocked campaign cuts. Channel: NEA social; timing: now; target: convertible fandom[1][6].
 
