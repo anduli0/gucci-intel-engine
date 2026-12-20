@@ -83,7 +83,6 @@ LVMH 진영과 그 외에서는 아카이브·단일 히트·아이콘 집중이
 
 리스크의 우선순위는 셋이다. 첫째, 보유가치 악순환이 가장 구조적이다 — 가격 인하가 리세일을 더 깎고, 낮아진 리세일이 다시 신품 구매의 열망(aspiration)을 깎는 고리가 커뮤니티(중국 smzdm·북미 퍼스포럼·한국 중고 플랫폼)에서 선행 지표로 돌고 있다[11][19]. 둘째, 품질 불신이 가격 신뢰와 겹쳐 "싼 게 맞았다"는 해석을 굳힐 위험이다. 셋째, 활성화 피로 — 캠페인·앰배서더·스폰서십이 쏟아질수록 "진짜 문제(수요·품질)를 가리려는 소음"이라는 냉소가 커질 수 있다. 미확인 항목으로 둘 — 샤오훙수에서 뎀나 부임 1년 만에 구찌가 Lyst 톱5에 복귀했다는 주장은 공개 출처로 검증되지 않았다(미확인)[22].
 
-![구찌 1년 잔존가치 45~55%(LV 65~75%)·중국 인하 후 중고 회수가 정가의 30~60%](https://www.verifyluxenow.com/storage/media_webp/2026-05/1778769900_xZQ8v9fDULoI6DMR.webp "verifyluxenow.com / smzdm|https://www.verifyluxenow.com/guides/gucci-resale-investment-guide")
 
 
 ## 6. 다음 주 — 캘린더와 볼 것
@@ -230,7 +229,6 @@ Each counter carries its own counterweight. The repricing logic weakens against 
 
 Risk priority is threefold. First, the resale-value doom loop is the most structural — cuts shave resale, lower resale shaves new-purchase aspiration, and that loop is circulating as a leading indicator across communities (China's smzdm, NA's PurseForum, Korean resale platforms)[11][19]. Second, quality distrust overlaps price distrust and risks hardening a "the cheapness was right" reading. Third, activation fatigue — the more campaigns, ambassadors and sponsorships pour out, the louder the cynicism that it is "noise to mask the real problem (demand, quality)." Flagged as unverified: a Xiaohongshu claim that Gucci returned to the Lyst top 5 one year into Demna is not confirmed by any public source[22].
 
-![Gucci one-year retention 45–55% (LV 65–75%); post-cut China recovery 30–60% of retail](https://www.verifyluxenow.com/storage/media_webp/2026-05/1778769900_xZQ8v9fDULoI6DMR.webp "verifyluxenow.com / smzdm|https://www.verifyluxenow.com/guides/gucci-resale-investment-guide")
 
 ## 6. Next Week — Calendar and Watch Items
 
