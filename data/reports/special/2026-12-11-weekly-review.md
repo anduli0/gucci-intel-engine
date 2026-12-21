@@ -81,6 +81,8 @@ LVMH 진영과 그 외에서는 아카이브·단일 히트·아이콘 집중이
 
 하지만 이 반론들에도 각각 균형추가 붙는다. 먼저 가격 재조정 논리는, 같은 분기 다른 하우스보다 구찌의 낙폭이 더 깊었다는 사실 앞에서 약해진다 — 케링 3분기 실적에서 구찌 비교매출은 −6%, 직영(리테일) 매출은 중국·일본 트래픽 둔화로 −9%였다[8]. 거시가 모두에게 불리한데 구찌가 더 불리하다면 그것은 공유된 불운이 아니라 더 불리한 비교다. 또한 뎀나 호평은 전문지와 애널리스트의 평가이지 소비자 지불의사의 회복이 아니며, 번스타인 스스로 "홈런은 아니다"라고 단서를 달았다[6]. 더불어 활성화의 질은 머라이어 캐리 캠페인의 조직적 조롱, 밀라노 AI 광고 "싸구려" 논쟁, 경복궁 마케팅 문화 전유 비판처럼 역풍을 동반했다.
 
+![2026년 3분기 매출: 구찌 비교매출 −6%, 직영(리테일) −9%(중국·일본 트래픽 둔화)](https://www.kering.com/images/fallback-large.jpg "Kering|https://www.kering.com/en/news/revenue-for-the-3rd-quarter-of-2026/")
+
 리스크의 우선순위는 셋이다. 첫째, 보유가치 악순환이 가장 구조적이다 — 가격 인하가 리세일을 더 깎고, 낮아진 리세일이 다시 신품 구매의 열망(aspiration)을 깎는 고리가 커뮤니티(중국 smzdm·북미 퍼스포럼·한국 중고 플랫폼)에서 선행 지표로 돌고 있다[11][19]. 둘째, 품질 불신이 가격 신뢰와 겹쳐 "싼 게 맞았다"는 해석을 굳힐 위험이다. 셋째, 활성화 피로 — 캠페인·앰배서더·스폰서십이 쏟아질수록 "진짜 문제(수요·품질)를 가리려는 소음"이라는 냉소가 커질 수 있다. 미확인 항목으로 둘 — 샤오훙수에서 뎀나 부임 1년 만에 구찌가 Lyst 톱5에 복귀했다는 주장은 공개 출처로 검증되지 않았다(미확인)[22].
 
 
@@ -88,6 +90,8 @@ LVMH 진영과 그 외에서는 아카이브·단일 히트·아이콘 집중이
 ## 6. 다음 주 — 캘린더와 볼 것
 
 다음 주에 확인할 것은 날짜가 붙은 신호들이다. 먼저 12월 16일 일본 '슈퍼 럭키 데이'(천사일)에 맞춘 일본 한정 소가죽 캡슐과 무료 각인(12월 25일까지)의 초동 반응이 — 모멘텀이 살아 있는 창구에서 선물 수요가 실제 트래픽으로 전환되는지를 보는 첫 시험대다[21]. 또한 홀리데이 시즌 막판(12월 말) 구찌 매장 방문·DTC 매출이 할인으로 당겨진 거래를 유지하는지, 머라이어 캐리 캠페인 조롱이 2차로 재확산되는지가 다음 판단 재료다.
+
+![12월 16일 길일 겨냥 일본 한정 소가죽 캡슐](https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261118-00010001-spur-000-1-view.jpg?exp=10800 "Spur / Precious.jp (Yahoo Japan)|https://news.yahoo.co.jp/articles/698a4756f6dd7400c0dfd152e19f3eece1c8da51")
 
 더 멀리는 세 개의 외부 캘린더가 섹터 전체의 날씨를 가른다 — 2027년 1월 14일 리슈몽 3분기 매출, 1월 25일 LVMH 연간 실적, 1월 하순 파리 오트 쿠튀르(디올·샤넬 2차). 구찌 자체 캘린더로는 2027년 2월 18일 밀라노 F1 알파인 리버리 공개와 5월 17일 상하이 크루즈 2028 쇼(중국 진출 30주년)가 선행 마커다 — 다만 그 상하이 유일 플래그십은 2026년 3월 폐점한다는 모순이 그대로 남아 있다[1]. 지수 쪽에서는 세 가지 체크포인트가 분명하다 — 첫째 동북아가 중립(45점)에 안착하는지, 둘째 유럽이 긍정 0건 상태를 벗어나는지, 셋째 넉 달째 0.5 부근에 머문 참여가 움직이는지다.
 
@@ -229,12 +233,16 @@ Fairness means stating the counter-case first. Gucci's defense rests on three le
 
 Each counter carries its own counterweight. The repricing logic weakens against the fact that Gucci's decline was deeper than peers' in the same quarter — in Kering's Q3 results, Gucci's comparable sales fell 6% and directly operated (retail) sales fell 9% on softer China and Japan traffic[8]. If the macro is bad for everyone and worse for Gucci, that is a worse comparison, not a shared misfortune. Demna's praise is a trade/analyst read, not a recovery of consumer willingness to pay, and Bernstein itself flagged "not a home run"[6]. And the quality of activation came with backlash — organized mockery of the Carey campaign, a "cheap" row over the Milan AI ad, cultural-appropriation criticism of the Gyeongbokgung marketing.
 
+![Q3 2026 revenue: Gucci comparable sales −6%, directly operated (retail) −9% on softer China/Japan traffic](https://www.kering.com/images/fallback-large.jpg "Kering|https://www.kering.com/en/news/revenue-for-the-3rd-quarter-of-2026/")
+
 Risk priority is threefold. First, the resale-value doom loop is the most structural — cuts shave resale, lower resale shaves new-purchase aspiration, and that loop is circulating as a leading indicator across communities (China's smzdm, NA's PurseForum, Korean resale platforms)[11][19]. Second, quality distrust overlaps price distrust and risks hardening a "the cheapness was right" reading. Third, activation fatigue — the more campaigns, ambassadors and sponsorships pour out, the louder the cynicism that it is "noise to mask the real problem (demand, quality)." Flagged as unverified: a Xiaohongshu claim that Gucci returned to the Lyst top 5 one year into Demna is not confirmed by any public source[22].
 
 
 ## 6. Next Week — Calendar and Watch Items
 
 Next week's checks are dated. First, the opening response to the Japan-exclusive small-leather capsule timed to the Dec 16 "Super Lucky Day" (tenshabi), with free engraving through Dec 25, is the first test of whether gifting demand converts to real traffic where momentum survives[21]. Also, whether late-December store visits and DTC sales hold the discount-pulled transactions, and whether mockery of the Carey campaign re-spreads, are the next inputs.
+
+![Japan-exclusive small-leather capsule timed to the Dec 16 lucky day](https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261118-00010001-spur-000-1-view.jpg?exp=10800 "Spur / Precious.jp (Yahoo Japan)|https://news.yahoo.co.jp/articles/698a4756f6dd7400c0dfd152e19f3eece1c8da51")
 
 Further out, three external calendars set the sector's weather — Richemont Q3 sales on Jan 14, 2027; LVMH full-year results on Jan 25; and Paris Haute Couture (Dior/Chanel second shows) in late January. On Gucci's own calendar, the Feb 18, 2027 Milan F1 Alpine livery reveal and the May 17 Shanghai Cruise 2028 show (30th China anniversary) are leading markers — though the contradiction remains that the only Shanghai flagship closes in March 2026[1]. On the index, three checkpoints are clear — whether NEA settles into Neutral (45), whether Europe leaves its zero-positive state, and whether Engagement, stuck near 0.5 for four months, finally moves.
 

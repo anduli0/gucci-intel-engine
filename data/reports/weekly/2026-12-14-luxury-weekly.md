@@ -25,6 +25,8 @@
 
 같은 흐름의 반대편에서는 '정가를 지킬 근거'가 없는 쪽부터 밀린다. 케링 드 메오 CEO는 12월 초 수요가 다시 둔화한다고 경고했고, 이보다 앞서 일부 상품이 과대 가격이었다고 인정하며 나이키 출신 가격 총괄을 영입했다[12][13]. 버버리는 정가 판매가 살아나면서 상반기 세전이익 1,900만 파운드 흑자로 돌아섰고[14], 에르메스 가죽제품은 3분기에도 10% 늘었다[16]. 즉, 가격 결정력이 업계 전체에서 꺼진 것이 아니라 근거가 있는 브랜드와 없는 브랜드 사이에서 갈라지고 있다는 뜻이다. 본 분석의 판단은 이번 주가 '인상의 시대'에서 '구조의 시대'로 넘어가는 구간에 있다는 것이다.
 
+![드 메오, 명품 수요 재둔화 경고, 중국 최대 부담·프랑스 시위 관광 영향](https://wimg.sedaily.com/news/cms/2026/12/03/rcv.NEWS1.NEWS1.20261117.2026-11-17T153601_1008218016_INDUSTRY_I_P1.jpg "Seoul Economic Daily|https://en.sedaily.com/world/2026/12/03/gucci-owner-kering-warns-luxury-demand-is-slowing-again")
+
 
 ## 2. 브랜드별 핵심 움직임
 
@@ -232,6 +234,8 @@ The clearest flow in luxury this week is money moving toward "proven value" — 
 
 
 On the other side of the same flow, houses with no ground to defend full prices are the first to be pushed back. Kering CEO De Meo warned in early December that demand is slowing again, and earlier admitted that some products were overpriced and hired a pricing chief from Nike[12][13]. Burberry returned to a pre-tax profit of GBP19M in the first half as full-price sales recovered[14], and Hermès leather goods grew 10% in Q3 as well[16]. In short, pricing power has not vanished across the industry; it is splitting between brands with a basis for it and brands without. Our judgment is that this week sits at the turn from an era of price increases to an era of structure.
+
+![De Meo warns luxury demand is slowing again, China the largest drag, effect of French protests on tourism](https://wimg.sedaily.com/news/cms/2026/12/03/rcv.NEWS1.NEWS1.20261117.2026-11-17T153601_1008218016_INDUSTRY_I_P1.jpg "Seoul Economic Daily|https://en.sedaily.com/world/2026/12/03/gucci-owner-kering-warns-luxury-demand-is-slowing-again")
 
 
 ## 2. Key Moves by Brand
