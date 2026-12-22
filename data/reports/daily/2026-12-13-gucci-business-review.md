@@ -14,6 +14,8 @@
 
 보도들은 구찌가 값을 내린 만큼 매력을 되찾지 못했다고 보지만, 수집 자료에 판매·수요 데이터는 없고 케링은 미국 인하가 제한적이라고 설명한다[10]. 한국에서는 메르카토 스몰 토트가 445만 원에서 350만 원으로 내려갔다는 보도가 나왔고, 중국 경제 매체는 부유층조차 구찌를 사지 않는다고 진단했다[1][2][3]. 12-12~13일자로 게재가 확인된 기사와 SNS 신호는 하나도 확보하지 못했다.
 
+![국내 명품 가격 인하 흐름, 구찌 메르카토 스몰 토트 445만→350만 원(12-04, 페이지 접근 불가·검색 요약 기반)](https://cdn.bizwatch.co.kr/news/photo/2026/12/04/89b8ee7cc1d97ca1fa4b829bb01cba54.png "BizWatch|https://news.bizwatch.co.kr/article/consumer/2026/12/04/0029")
+
 ## 1. 오늘의 판정
 
 오늘의 중심은 가격이다 — 비즈워치는 구찌가 한국의 인하를 주도해 "오늘이 제일 싸다"는 구매 논리가 흔들린다고 봤다[1]. 다만 이 보도는 페이지 접근이 막혀(403) 검색 요약만 확인했다. 유럽에서도 3,500유로 가방이 2,450유로로 내려간 사례를 업계 가격 문제의 증상으로 읽었다(게재일 미확인)[5]. 북미와 동남아에서는 로이터와 BoF가 드 메오 체제의 턴어라운드가 힘을 받지 못한다는 헤드라인을 냈지만, 본문은 확인하지 못했다(미확인)[6][7]. 네 권역의 분위기는 대체로 부정 쪽이고 수집량이 얇다.
@@ -75,6 +77,8 @@
 ## Key Summary
 
 Coverage argues Gucci's price cuts have not restored desirability, though the pool holds no sales data and Kering calls its US cuts limited[10]. Korea's Mercato Small Tote reportedly fell from 4.45M to 3.5M won[1][2] and a Chinese outlet said even the wealthy shun Gucci[3]; nothing dated 12-12/13 was captured.
+
+![Korean luxury price-cut trend; Gucci Mercato Small Tote 4.45M to 3.5M won (12-04, page not fetchable, snippet-based)](https://cdn.bizwatch.co.kr/news/photo/2026/12/04/89b8ee7cc1d97ca1fa4b829bb01cba54.png "BizWatch|https://news.bizwatch.co.kr/article/consumer/2026/12/04/0029")
 
 ## 1. Today's Verdict
 
