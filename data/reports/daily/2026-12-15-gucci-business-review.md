@@ -20,6 +20,8 @@
 
 물론 로이터 분석은 3분기 -6%를 다시 정리한 글이라 새 충격은 아니다[1]. 한편 골드만삭스는 버버리가 이름을 밝히지 않은 경쟁사보다 제품과 가격을 빠르게 조정했다고 평가했는데[5], 구찌를 그 경쟁사로 보는 것은 본 분석의 추론(가설)이다.
 
+![골드만삭스 버버리 상향, 버버리가 이름 없는 경쟁사보다 제품·가격을 빠르게 조정했다고 평가](https://journalarta.com/wp-content/uploads/2026/12/burberry-group-plc-burberry-shares-rise-2-2-after-goldman-14829b-ja-discover-1200x675.jpg "Journal Arta|https://journalarta.com/en/2026/12/09/burberry-shares-rise-2-2-after-goldman-sachs-upgrade-on-faster-product-reset/")
+
 ## 3. 내일 볼 것
 
 먼저 12월 16일 일본 한정 가죽 소품이 홍보 보도 밖에서 반응을 얻는지 본다(게재일 미확인)[6]. 또한 서울 연말 팝업 기사에 구찌가 없으므로[7], 이번 주 국내 채널은 화보보다 매장 방문형 선물 메시지를 앞세울 것을 권고한다. 다만 방문이 이미 -17.3%로 추정되는 만큼 방문 유도 메시지는 기대에 못 미칠 수 있고[2], 팝업 정리 기사 한 건만으로 구찌의 부재를 단정할 수도 없다[7].
@@ -64,6 +66,8 @@ Europe and North America worsened; Asia is too thin to judge — Deutsche Bank c
 ## 2. Evidence and Counterpoint
 
 Granted, Reuters restates Q3's -6%, so this is no new shock[1]. Separately, Goldman said Burberry adapted products and prices faster than unnamed rivals[5]; reading Gucci among them is our own inference (hypothesis).
+
+![Goldman upgrades Burberry, citing faster product and price adjustment than an unnamed rival](https://journalarta.com/wp-content/uploads/2026/12/burberry-group-plc-burberry-shares-rise-2-2-after-goldman-14829b-ja-discover-1200x675.jpg "Journal Arta|https://journalarta.com/en/2026/12/09/burberry-shares-rise-2-2-after-goldman-sachs-upgrade-on-faster-product-reset/")
 
 ## 3. What to Watch Tomorrow
 

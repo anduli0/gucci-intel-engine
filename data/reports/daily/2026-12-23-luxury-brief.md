@@ -14,7 +14,6 @@
 
 세 건의 부담은 각각 실적, 경영, 품질에서 나왔다 — 첫째, 제프리스는 LVMH 패션·가죽의 4분기 유기적 매출이 7.5% 줄 것으로 봤고, 케링의 2026년 이익 추정치를 13% 내렸다[1]. 에르메스는 매수 의견을 유지했다[1]. 둘째, 발렌티노 문제는 회계상 손실을 넘어 경영으로 번졌다. CFO가 1월 29일 떠나고, 주주인 케링과 마이훌라는 올해 1억 유로를 더 넣었으며, 1월 쿠튀르 쇼는 미뤄졌다[2]. 다만 회사는 디자이너 미켈레의 퇴임설을 부인했다[2]. 셋째, 몽클레르 바지가 상하이 당국의 염색 견뢰도 검사에서 떨어졌다. 60개 배치 중 유일한 불합격이었고, 회사는 판매를 중단했다[3]. 한 배치로 품질 전반을 의심할 수는 없고 매출 영향도 미확인이다.
 
-![발렌티노 CFO 퇴사, 1억 유로 추가 출자, 쿠튀르 쇼 연기(12월 22일)](https://data2.nssmag.com/images/galleries/50932/cover-val-crisis-wide.webp "nss magazine|https://www.nssmag.com/en/fashion/48194/problems-at-valentino-are-mounting")
 
 ## 3. 떠오르는 플레이어와 워치리스트
 
@@ -207,7 +206,6 @@ Hopes of a late-2027 rebound faded — on Dec 22 Jefferies cut Kering, Hermès a
 
 Pressure came from earnings, management and quality — first, Jefferies sees Q4 LVMH fashion-and-leather sales down 7.5% organically and cut Kering's 2026 earnings estimate 13%[1]; Hermès kept its Buy rating[1]. Second, Valentino: its CFO leaves Jan 29, owners Kering and Mayhoola added €100m this year, and January's couture show is postponed[2], though it denies Michele is leaving[2]. Third, Moncler pulled trousers that failed a Shanghai colour-fastness test, the only failure in 60 batches[3]. That proves no wider fault; sales impact is unverified.
 
-![Valentino CFO exit, EUR100m capital injection, couture show postponed (Dec 22)](https://data2.nssmag.com/images/galleries/50932/cover-val-crisis-wide.webp "nss magazine|https://www.nssmag.com/en/fashion/48194/problems-at-valentino-are-mounting")
 
 ## 3. Rising and watchlist
 
