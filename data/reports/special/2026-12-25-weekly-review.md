@@ -30,7 +30,8 @@
 
 사건은 12월 18일 파이낸셜타임스 보도로 시작됐다. 이 신문은 데 메오가 구찌 직원 수백 명 앞에서 5년 넘게 일한 사람들에게 손을 들게 한 뒤 브랜드 문제의 책임을 돌렸고, 직원들을 '우울하다'고 표현했으며 광고의 분위기에도 불만을 드러냈다고 전했다[2][3]. 본 리포트는 원문을 읽지 못했고 이를 인용한 다른 매체로 내용을 확인했다. 케링은 특정 집단을 탓한 적이 없으며 광고 언급도 뎀나의 창작 방향을 비판한 것이 아니라고 반박했다[2]. 데 메오는 이후 직원들에게 글을 보내 누구를 비난할 뜻이 없었다고 해명했지만 사과는 하지 않았다[3][4].
 
-![데 메오의 해명 서한, 밀라노 직원의 사기, 연 매출](https://static.open.online/wp-content/uploads/2026/12/luca-de-meo-1.jpg "Open|https://www.open.online/2026/12/21/de-meo-dietrofront-dipendenti-gucci-depressi-lettera/")
+![데 메오가 구찌 직원에게 보낸 메일](https://r.fashionunited.com/8tSFfWveE8UUZnfFk-eJ-I6g0L4lcqyey65jNjwOmX8/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMjEvNTMzYTkxNDktMS10NHZraTBwbi0yMDI2LTEwLTAxLWQ5ZmhwNGFpLTIwMjYtMTItMjEuanhs.jpeg "FashionUnited|https://fashionunited.com/news/business/luca-de-meo-ceo-of-kering-to-gucci-employees-i-will-always-push-you-to-do-better/2026122276434")
+
 
 이 보도에도 약점은 있다. 이탈리아 매체 nss는 직접 인용이 낱말 수준에 그치고 앞뒤 맥락이 빠졌다고 지적했다[5]. 회의의 날짜와 장소도 매체마다 달라, 라 콘체리아는 12월 18일 밀라노라고 적었다[6]. 하지만 발언이 닿은 자리는 이미 약해져 있었다. 구찌 인력은 2023년 21,086명에서 2025년 17,497명으로 17% 줄었고(정규직 환산)[7], 파이낸셜타임스가 입수했다는 사내 설문에서는 응답한 케링 직원의 40% 이상이 경영진의 비전에 강한 신뢰를 보이지 않았다. 그 가운데 가장 부정적으로 답한 집단이 바로 구찌의 이탈리아 직원이었다[1]. 이탈리아 매장·물류 직원 약 1,000명의 노사 분쟁은 2025년에 시작된 것이어서 이번 발언의 결과는 아니다[1]. 즉, 발언은 불만의 원인이라기보다 쌓여 있던 불만에 이름을 붙인 사건에 가깝다.
 
@@ -307,7 +308,8 @@ There is no evidence yet that consumers have turned away because of it. Public p
 
 The story began with a Financial Times report on 18 December. It said de Meo, speaking to hundreds of Gucci employees, asked those with more than five years' service to raise their hands and then held them responsible for the brand's problems. He reportedly called staff "depressed" and was also unhappy with the mood of the advertising[2][3]. We have not read the original and rely on outlets quoting it. Kering denied that he blamed any group and said the advertising comment was not a criticism of Demna's creative direction[2]. De Meo later wrote to staff that he had not meant to blame anyone, but he did not apologise[3][4].
 
-![de Meo's letter, Milan staff morale and annual sales](https://static.open.online/wp-content/uploads/2026/12/luca-de-meo-1.jpg "Open|https://www.open.online/2026/12/21/de-meo-dietrofront-dipendenti-gucci-depressi-lettera/")
+![de Meo's email to Gucci employees](https://r.fashionunited.com/8tSFfWveE8UUZnfFk-eJ-I6g0L4lcqyey65jNjwOmX8/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMjEvNTMzYTkxNDktMS10NHZraTBwbi0yMDI2LTEwLTAxLWQ5ZmhwNGFpLTIwMjYtMTItMjEuanhs.jpeg "FashionUnited|https://fashionunited.com/news/business/luca-de-meo-ceo-of-kering-to-gucci-employees-i-will-always-push-you-to-do-better/2026122276434")
+
 
 The report has weaknesses. The Italian title nss pointed out that only single words are quoted directly and that the surrounding context is missing[5]. Outlets also disagree on where and when the meeting took place: La Conceria put it in Milan on 18 December[6]. Even so, the remarks landed on a workforce already under strain. Gucci's headcount fell 17%, from 21,086 full-time equivalents in 2023 to 17,497 in 2025[7]. In an internal survey seen by the FT, more than 40% of responding Kering employees did not express strong confidence in management's vision, and Gucci's Italian employees gave the most negative answers of all[1]. The dispute involving about 1,000 Italian store and logistics staff dates from 2025, so these remarks did not cause it[1]. They gave a name to discontent that was already there.
 
