@@ -26,6 +26,8 @@
 
 반론도 있다 — 아말 클루니가 뎀나의 맞춤 구찌를 입은 보도(미확인, 홈페이지 URL만 확보)[4]와 진의 보그 맨 코리아 화보[8]는 노출을 넓혔다. 그러나 둘 다 구찌가 만든 활성화 보도여서 여론이 나아졌다는 근거는 되지 못한다. 한국 예능에서 30년간 모은 구찌 빈티지 백을 희소품으로 다룬 장면은 헤리티지 자산이 아직 살아 있다는 신호다(가설)(미확인, 홈페이지 URL만 확보)[9]. 다만 인하가 중고가를 끌어내린다는 리셀 업계의 설명대로라면, 이 자산도 함께 깎일 수 있다(가설)[10].
 
+![진, 보그 맨 코리아 12월 구찌 디지털 화보(12-08, 활성화 보도)](https://www.koreadaily.com/data/photo/thumbnail/2026/12/09/96f8561c-9f33-4337-aa46-75898d90d056.jpg "Korea Daily(OSEN)|https://www.koreadaily.com/article/20261208213942365")
+
 ## 3. 내일 볼 것
 
 먼저 로이터와 BoF 본문을 확보해 비판의 구체 근거를 확인한다[6][7]. 이어서 한국의 인하가 다른 품목과 브랜드로 번지는지 본다[1][2]. 이번 주 국내 마케팅은 인하 사실을 알리기보다 빈티지 헤리티지 이야기를 앞세우는 편이 위험이 작다(가설)(미확인, 홈페이지 URL만 확보)[9]. 다만 눈에 보이는 가격 인하에 침묵하면 회피로 비칠 수 있다는 점이 이 방안의 가장 큰 약점이다.
@@ -89,6 +91,8 @@ Price dominates — a snippet-only report (page returned 403) says Gucci led Kor
 ## 2. Evidence and Counterarguments
 
 Activation items — Amal Clooney in custom Gucci by Demna (unverified, homepage URL only)[4] and Jin's Vogue Man Korea shoot[8] — widened exposure, not opinion. Korean TV coverage of vintage bags collected over 30 years hints heritage equity survives (hypothesis; unverified, homepage URL only)[9], though resale pressure could erode it[10].
+
+![Jin, Vogue Man Korea December Gucci digital pictorial (12-08, activation coverage)](https://www.koreadaily.com/data/photo/thumbnail/2026/12/09/96f8561c-9f33-4337-aa46-75898d90d056.jpg "Korea Daily (OSEN)|https://www.koreadaily.com/article/20261208213942365")
 
 ## 3. What to Watch Tomorrow
 

@@ -18,6 +18,8 @@
 
 가장 큰 위험은 정가에 대한 신뢰다(가설) — 북미에서는 새로 산 구찌 가방이 두 번 고장 났다는 사연이 영상으로 소개됐고[6], 한국 커뮤니티에는 구찌에 저렴한 이미지가 생겼다는 글이 올라왔다[7]. 물론 모두 개별 사례이고, 최근 산 구찌 제품 여섯 상자를 반갑게 공개한 수집가도 있다[8]. 동남아는 자료가 적어 판단을 보류한다.
 
+![구찌의 디자인과 이미지를 비판한 글(12/24, 발췌문 기준)](https://zzbang.dcinside.com/m_entertainer_new1_temp.jpg "DC Inside|https://gall.dcinside.com/board/view/?id=m_entertainer_new1&no=26484684")
+
 ## 3. 내일 볼 것
 
 1~2주 동안은 정체 또는 소폭 악화를 예상한다(가설) — 회사가 근거 자료를 내면 개선, 침묵이 이어지면 정체, 당국이 정식 조사에 들어가면 악화다. 이번 주에는 첫째, 본사 법무팀과 홍보팀이 마몽의 가격과 소재에 관한 공식 설명을 하나로 내고, 둘째, 그 전까지 마몽의 가치를 내세운 광고를 보류하며, 셋째, 일본 CRM팀이 내일 문을 닫는 오이타 매장의 고객에게 먼저 연락할 것을 권한다[9].
@@ -112,6 +114,8 @@ Negatives led again, with coverage concentrated in Italy — consumer group Coda
 ## 2. Evidence and Counterweight
 
 Trust in full price is the main risk (hypothesis) — a North American clip cited a new Gucci bag that broke twice[6], and a Korean post called the brand's image cheapened[7]. But these are individual voices, and one collector enthusiastically unboxed six recent purchases[8]. Southeast Asian evidence is too thin to judge.
+
+![post criticising Gucci's design and image (12/24, excerpt only)](https://zzbang.dcinside.com/m_entertainer_new1_temp.jpg "DC Inside|https://gall.dcinside.com/board/view/?id=m_entertainer_new1&no=26484684")
 
 ## 3. What to Watch Tomorrow
 

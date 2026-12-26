@@ -22,6 +22,8 @@
 
 내일 확인할 일은 블룸버그 본문이 새 수치를 더하는지 하나다(미확인)[7]. 이번 주 마케팅은 토론토 매장의 예약 상담실 같은 고객 관리 채널[8]과 뱀부 헤리티지 콘텐츠[3]를 앞세우는 편이 광범위한 가격 메시지보다 위험이 작다(가설). 다만 이 방안으로는 방문객 감소 자체를 되돌리지 못한다는 점이 가장 큰 약점이다.
 
+![구찌 토론토 요크데일 캐나다 첫 단독 매장, 예약 상담실 2곳(12-10, 활성화 보도)](https://vitamagazine.com/wp-content/uploads/2026/12/PABL0086_GucciToronto_v1_QC_R150-scaled.jpg "VITA Daily|https://vitamagazine.com/2026/12/10/guccis-gorgeous-new-toronto-boutique-is-a-fashion-destination-in-itself/")
+
 ## 부록 — 오늘의 기타 신호
 
 1. 이탈리아 매체는 클루니가 교황 레오 14세를 만날 때 입은 검은 구찌 수트를 사실 위주로 전했다(미확인, 홈페이지 URL만 확보)[9].
@@ -85,6 +87,8 @@ The counterweight is heritage — Vogue Italia praised the Bamboo bag as Italian
 ## 3. What to Watch Tomorrow
 
 Check whether the Bloomberg body adds data (unverified)[7]. Clienteling such as Toronto's appointment rooms[8] plus Bamboo heritage content[3] looks lower-risk than broad price messaging (hypothesis), but cannot reverse falling footfall.
+
+![Gucci's first standalone Canadian boutique at Toronto Yorkdale, two appointment rooms (12-10, activation coverage)](https://vitamagazine.com/wp-content/uploads/2026/12/PABL0086_GucciToronto_v1_QC_R150-scaled.jpg "VITA Daily|https://vitamagazine.com/2026/12/10/guccis-gorgeous-new-toronto-boutique-is-a-fashion-destination-in-itself/")
 
 ## Appendix — Other Signals Today
 

@@ -16,6 +16,8 @@
 
 이번 사안의 결론은 구찌 회복을 평가하는 잣대가 쇼와 서사에서 매장 트래픽으로 옮겨갔고, 그 잣대로는 아직 회복의 증거가 없다는 것이다 — 로이터가 인용한 Colliers·Placer.ai 자료에서 구찌 매장 약 20곳의 방문은 2025년 21.9%, 2026년 17.3% 줄었고, 디올 방문은 10.9% 늘었다[1]. 주가도 같은 판정을 내렸다. 케링 주가는 10월 22일 3분기 실적 이후 20% 넘게 빠져 드 메오 취임 이후 상승분을 모두 반납했고, 도이체방크는 목표가를 295유로에서 195유로로 내렸다[1][4]. 다만 이 판정에도 균형추가 필요하다. 방문 자료는 20곳 안팎의 표본이고 지역 구성이 공개되지 않았으며, 뎀나의 2027 봄여름 상품은 아직 매장에 본격적으로 깔리기 전이다(가설). 그래서 뎀나 체제 두 번째 사이클인 2027년이 증명해야 할 것은 화제성이 아니라 같은 매장에 다시 사람이 들어오는지이고, 첫 공식 판정은 2월 중순으로 추정되는 케링 연간 실적에서 나온다.
 
+![도이체방크 에르메스·LVMH 보유 하향, 케링 목표가 195유로, 4분기 업계 성장 약 2%](https://media.gazewire.com/media/article-hero/2026/12/01a24fd5-98a1-77dd-8349-2a34171cf267/card.webp "GazeWire (Investing.com 인용)|https://gazewire.com/economy/capital-markets/deutsche-bank-downgrades-luxury-giants-amid-lvmh-leadership-shakeup")
+
 ## 1. 이벤트 개요
 
 이번 스페셜이 다루는 사건은 쇼나 출시가 아니라 외부에서 내려진 판정이다 — 로이터는 12월 11일 분석 기사에서 드 메오가 취임 1년이 넘도록 구찌 회복의 동력을 얻지 못하고 있다고 진단했다[1]. 사실 관계부터 정리한다. 구찌 3분기 매출은 환율 조정 기준 6% 줄었고 직영 매장 매출은 9% 줄었으며, 매출 감소는 3년째 이어지고 있다[1][3]. 즉, 고객이 직접 걸어 들어오는 채널의 부진이 전체 평균보다 깊다는 뜻이다. 같은 기사는 부동산 컨설팅사 Colliers가 위치 데이터 업체 Placer.ai 자료로 집계한 구찌 매장 약 20곳의 방문 감소를 처음 공개했고, 경쟁사 수치도 함께 실었다[1][2].
@@ -224,6 +226,8 @@ This week's T1 business and financial coverage was largely critical, while the p
 | HSBC | EUR280 → EUR240 | Buy maintained | reported by Dec 1 (exact date unverified) |
 
 The Deutsche Bank, Berenberg and Oddo BHF changes are confirmed in their respective reports[4][6][5]; the HSBC change rests on a single French market report and needs corroboration[5]. The stock was around EUR170 on December 1[5]. Berenberg's EUR165 sits below that price while HSBC's EUR240 is about 40% above, which shows how far apart views on recovery timing are. Sector assumptions are shifting too: de Meo's April plan assumed around 4% annual industry growth, against Bain's 0–4% and JP Morgan's flat 2027[1], and Deutsche Bank sees Q4 sector growth at about 2%[4].
+
+![Deutsche Bank luxury downgrades, Kering target EUR195](https://media.gazewire.com/media/article-hero/2026/12/01a24fd5-98a1-77dd-8349-2a34171cf267/card.webp "GazeWire (citing Investing.com)|https://gazewire.com/economy/capital-markets/deutsche-bank-downgrades-luxury-giants-amid-lvmh-leadership-shakeup")
 
 
 Social and regional reaction is thin. This week's four-region collection retrieved no fresh Reddit, TikTok or Instagram posts, so quantitative social metrics stay unverified. Confirmed exposure is the Manila holiday dinner, where local celebrities wore Demna's FW26 and Cruise 2027 looks[23], and the Toronto opening[11]; both were staged by the brand and are not public opinion. De Meo named China the biggest drag on demand in early December[8], while the country mix of the Placer.ai sample is undisclosed (unverified). In short, outside assessment this week was negative, and no organic positive reaction was found to offset it.
