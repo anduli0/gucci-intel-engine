@@ -31,6 +31,8 @@
 
 다만 루머에 침묵하면 팬의 기대를 저버릴 수 있고(가설), 무료 각인 혜택은 가격 인하 뒤 드러난 수요 약화와 엇갈려 보일 위험이 있다[7].
 
+![구찌의 선별적 20~30% 가격 인하가 수요 약화를 드러낸다는 분석(2026년 11월 추정)](https://retail-insider.com/wp-content/uploads/2024/10/3F03F6A4-E7E4-49C2-94F0-CBA58CD40131.jpg "Retail Insider|https://retail-insider.com/retail-insider/2026/11/guccis-price-cuts-expose-a-bigger-problem-for-luxury-fashion/")
+
 ## 주석
 
 이 리뷰에는 지수 관련 수치가 없다. 지수 관련 수치는 같은 날짜의 지수 해석 리포트를 참조한다.
