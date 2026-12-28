@@ -12,6 +12,8 @@
 
 확장이 곧 수요의 증거는 아니다 — 루이 비통은 중국 매출이 줄어든 시점에 홍콩에 약 3,700㎡ 매장을 열고 14일 전시까지 붙였지만, 방문·매출 수치는 내놓지 않았다[1][2]. 더구나 도이체방크는 케링과 함께 LVMH·에르메스 목표가도 낮췄고, 본 분석의 판단은 섹터 기대치가 아직 내려가는 중이라는 것이다[3].
 
+![루이 비통 홍콩 K11 뮤제아 대형 매장 12월 12일 일반 개장, 중국 부진 속 투자](https://apicms.thestar.com.my/uploads/images/2026/12/11/4257331.jpg "The Star (Bloomberg)|https://www.thestar.com.my/lifestyle/style/2026/12/11/louis-vuitton-megastore-opens-in-hong-kong---what-does-it-signal-for-fashion")
+
 ## 2. 핵심 3건
 
 일부 강한 하우스는 투자를 늘리고 있다 — 루이 비통에 이어 카르티에도 로데오 드라이브에 대형 매장을 짓는다[5]. 반면 로이터에 따르면 케링은 2026년 성장 복귀 목표를 접고 매장 100곳 이상 폐점을 추진 중이며, 약 20개 매장 표본에서 올해 구찌 방문이 17.3% 줄 때 디올·샤넬은 보합이거나 늘었다[4]. 소더비 주얼리 경매는 추정 상한의 2배가 넘는 2,500만 달러를 기록했다[6]. 다만 컬렉터 한 명의 세일이고, 리슈몽은 11월 걸프 관광 둔화로 주얼리 성장이 예상을 밑돌았다[7].
@@ -208,6 +210,8 @@ Luxury split this week between houses adding stores and houses closing them. The
 ## 1. Today in One Line
 
 Expansion is not demand proof — Louis Vuitton opened a ~3,700 sqm Hong Kong store and a Dec 14 exhibition as China sales fell, without traffic or sales data[1][2]. Deutsche Bank also cut LVMH and Hermès targets alongside Kering's; we judge that expectations are still falling[3].
+
+![Louis Vuitton K11 Musea Hong Kong megastore opens to the public Dec 12](https://apicms.thestar.com.my/uploads/images/2026/12/11/4257331.jpg "The Star (Bloomberg)|https://www.thestar.com.my/lifestyle/style/2026/12/11/louis-vuitton-megastore-opens-in-hong-kong---what-does-it-signal-for-fashion")
 
 ## 2. Three Things That Matter
 

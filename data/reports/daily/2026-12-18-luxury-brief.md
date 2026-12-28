@@ -20,7 +20,8 @@
 
 세 건은 무게가 향수와 주얼리로 옮겨 가는 흐름을 보여 준다 — 아르마니의 뷰티 라이선스 파트너인 로레알이 이사회 의석과 함께 지분 10%를 확보했고[6], 라이선스 파트너가 하우스 지분까지 쥐는 방식은 다른 하우스로 번질 수 있다(가설). 커니는 향수가 연 10% 안팎으로 큰다고 자체 추정했고[7], 푸이그는 파르팡 드 말리 모회사 지분 75%에 약 12억 유로를 쓰기로 했다(종결 전)[8]. 남성 주얼리 검색은 350% 늘었지만[9], 베인은 주얼리 성장이 물량이 아니라 객단가에서 나온다고 본다[10].
 
-![아르마니 지분 15% 매각 확정, 로레알 10%와 이사회 의석](https://r.fashionunited.com/pJyq8gQEciwgpZD6vWPozgFO-O4g5ECmmKzmlitXKFY/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMDMvMTgvZWEtc3RvcmUtYmVybGluLTl5cnAyM2VyLTIwMjYtMDMtMTguanhs.jpeg "FashionUnited|https://fashionunited.com/news/business/armani-deal-official-loreal-acquires-10-percent/2026121676352")
+![커니 2027 뷰티 전망, 향수 연 10% 성장](https://www.journalduluxe.fr/files/resize/outside/875-875-chiffres-marche-beaute-kearney-tendances-2027_24b4a597e3d7da2342bc3ff1110b93b6.jpeg "Journal du Luxe|https://www.journalduluxe.fr/fr/beaute/etude-beaute-chiffres-marche-937-milliards-dollars-kearney")
+
 
 ## 3. 떠오르는 플레이어와 워치리스트
 
@@ -205,7 +206,8 @@ Pessimism has reached the scarcity model — Barclays cut its Hermès target to 
 
 Weight is shifting toward fragrance and jewelry — Armani's beauty licensee L'Oréal took a 10% equity stake with a board seat [6]; licensees holding equity could spread (hypothesis). Kearney estimates fragrance grows about 10% a year [7], and Puig agreed to pay about EUR1.2bn for 75% of Parfums de Marly's owner (pre-closing) [8]. Men's jewelry searches rose 350% [9], yet Bain sees growth from spend per item, not volume [10].
 
-![Armani 15% stake sale, L'Oréal 10% with board seat](https://r.fashionunited.com/pJyq8gQEciwgpZD6vWPozgFO-O4g5ECmmKzmlitXKFY/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMDMvMTgvZWEtc3RvcmUtYmVybGluLTl5cnAyM2VyLTIwMjYtMDMtMTguanhs.jpeg "FashionUnited|https://fashionunited.com/news/business/armani-deal-official-loreal-acquires-10-percent/2026121676352")
+![Kearney 2027 beauty outlook, fragrance at about 10% a year](https://www.journalduluxe.fr/files/resize/outside/875-875-chiffres-marche-beaute-kearney-tendances-2027_24b4a597e3d7da2342bc3ff1110b93b6.jpeg "Journal du Luxe|https://www.journalduluxe.fr/fr/beaute/etude-beaute-chiffres-marche-937-milliards-dollars-kearney")
+
 
 ## 3. Rising players and watchlist
 

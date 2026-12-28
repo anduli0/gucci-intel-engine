@@ -108,7 +108,6 @@ LVMH 진영은 매장 투자를 멈추지 않았다. 루이 비통은 중국 매
 
 둘째, 한국·일본 디지털과 매장에서는 향수·소형 가죽 소품·주얼리 입문 품목으로 연말 선물 큐레이션을 운영하고, 할인 표현을 배제한다. 시점은 12월 19~31일, 대상은 선물 구매자다[36][37][23]. 입문 가격대만 앞세우면 '싸진 구찌' 인상을 키울 수 있어, 장인 공정과 각인 같은 보유가치 요소를 함께 묶는 편이 낫다.
 
-![커니 2027 뷰티 전망, 향수 연 10% 안팎 성장](https://www.journalduluxe.fr/files/resize/outside/875-875-chiffres-marche-beaute-kearney-tendances-2027_24b4a597e3d7da2342bc3ff1110b93b6.jpeg "Journal du Luxe|https://www.journalduluxe.fr/fr/beaute/etude-beaute-chiffres-marche-937-milliards-dollars-kearney")
 
 셋째, 북미 PR·소셜에서는 슈프림 루머에 대한 무대응을 유지하되, 공식 확인이나 부인이 나올 때 바로 쓸 질의응답을 지금 준비한다. 시점은 즉시, 대상은 북미 스트리트·젊은 층 매체다[25][27]. 침묵하면 확인 시점의 화제를 놓칠 수 있다는 약점은 남는다.
 
@@ -323,7 +322,6 @@ One principle runs through this week's recommendations — say only what can be 
 
 Second, across Korean and Japanese digital and stores, run holiday gift curation around fragrance, small leather goods and entry jewelry, with no discount language. Timing: December 19–31; target: gift shoppers [36][37][23]. Leading only with entry prices risks a "cheaper Gucci" impression, so pair them with value-retention cues such as craftsmanship and engraving.
 
-![Kearney 2027 beauty outlook, fragrance at about 10% a year](https://www.journalduluxe.fr/files/resize/outside/875-875-chiffres-marche-beaute-kearney-tendances-2027_24b4a597e3d7da2342bc3ff1110b93b6.jpeg "Journal du Luxe|https://www.journalduluxe.fr/fr/beaute/etude-beaute-chiffres-marche-937-milliards-dollars-kearney")
 
 Third, in North American PR and social, keep silent on the Supreme rumour but prepare Q&A now for the moment of confirmation or denial. Timing: immediate; target: North American street and youth media [25][27]. Silence still risks missing the buzz if the collaboration is confirmed.
 

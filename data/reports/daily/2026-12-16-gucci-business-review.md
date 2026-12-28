@@ -19,9 +19,13 @@
 ## 1. 오늘의 판정
 
 판정은 약세 지속이다 — 로이터는 3분기 비교 매출 6% 감소(직영점 9%)와 매장 방문객의 2년 연속 두 자릿수 감소, 10년 내 최저권의 케링 주가, 도이치방크의 목표가 하향을 함께 짚었다[1]. 한국에서는 구찌가 가격 인하에 먼저 나섰다는 보도가 나왔다. 메르카토 스몰 토트가 445만 원에서 350만 원으로 내려갔다는 내용이지만 본문은 미확인이다[2].
+
+![데메오 체제 1년, 구찌 회복 부진 분석(3분기 -6%, 매장 방문객 감소, 주가·목표가)](https://newsimg.koreatimes.co.kr/2026/12/11/ce8e0f91-9988-44e6-8b90-29b7322b1d00.jpg "Reuters (The Korea Times 전재)|https://koreatimes.co.kr/world/20261211/more-than-a-year-in-kerings-de-meo-struggles-to-gain-traction-with-gucci")
 ## 2. 근거와 반론
 
 반론 재료는 회사가 내놓은 것뿐이다 — 토론토에 연 캐나다 첫 단독 매장[3], 시계·주얼리 매출을 약 2억 유로에서 7억 유로로 키운다는 목표[4]는 모두 구찌 측 발신이어서 여론 개선으로 읽을 수 없다. 가격 인하가 방문객 감소와 겹치면 할인 브랜드라는 인식이 굳을 수 있다(가설)[1][2]. 바클레이즈의 업종 전망 하향을 보면 업황 전체가 어렵지만, 그렇다고 구찌의 부진이 면책되지는 않는다[5].
+
+![구찌 캐나다 첫 단독 매장 토론토 요크데일 개장](https://vitamagazine.com/wp-content/uploads/2026/12/PABL0086_GucciToronto_v1_QC_R150-scaled.jpg "VITA Daily|https://vitamagazine.com/2026/12/10/guccis-gorgeous-new-toronto-boutique-is-a-fashion-destination-in-itself/")
 
 ## 3. 내일 볼 것
 

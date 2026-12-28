@@ -16,7 +16,6 @@
 
 이 도시의 결론은 하나로 모인다 — 맥시밀리언 데이비스(Maximilian Davis)는 2022년 3월 외부 영입으로 페라가모 크리에이티브 디렉터에 올라 4년째 자리를 지키고 있으나, 평단이 그의 '조용한 세련'을 인정하는 속도와 매출이 그를 추인하는 속도는 여전히 어긋나 있다[1][2]. 2026년 9개월 매출은 6억 7,480만 유로로 보고 기준 -2.8%, 환율 중립 기준 +0.2%에 그쳤고, 3분기만 떼어 보면 -6.2%로 다시 꺾였다[3]. 그럼에도 창업 가문은 2025년 마르코 고베티(Marco Gobbetti) CEO 이탈 국면에서 데이비스와 전략을 공개적으로 재신임했다[4]. 본 도시의 판단은, 페라가모가 바로 구찌·뎀나 리셋의 '먼저 간 축소판'이라는 데 있다 — 외부 영입 디자이너, 헤리티지 재해석, 평단 호평과 상업 지연의 시차가 거의 그대로 겹친다.
 
-![맥시밀리언 데이비스, 페라가모 2025 가을·겨울 — 초현실주의와 네오익스프레셔니즘 무대](https://images-prod.anothermag.com/1600/azure/another-prod/450/8/458010.jpg "AnOther Magazine|https://www.anothermag.com/fashion-beauty/16215/ferragamo-aw25-fw25-show-collection-maximilian-davis-review-interview")
 
 ## 1. 프로필 개요
 
@@ -114,7 +113,6 @@
 
 The conclusion of this dossier converges on one point — Maximilian Davis was recruited externally to become Ferragamo's creative director in March 2022 and has held the seat into a fourth year, yet the pace at which critics endorse his "quiet polish" and the pace at which revenue ratifies him remain out of sync[1][2]. Nine-month 2026 revenue came to €674.8 million, down 2.8 percent reported and up just 0.2 percent at constant currency, and Q3 alone bent back down to -6.2 percent[3]. Even so, the founding family publicly reaffirmed Davis and the strategy through the 2025 exit of CEO Marco Gobbetti[4]. Our read is that Ferragamo is the already-run miniature of the Gucci–Demna reset — externally recruited designer, heritage reinterpretation, and the lag between critical praise and commercial payoff map almost directly onto each other.
 
-![Maximilian Davis, Ferragamo Autumn/Winter 2025 — surrealism and neo-expressionist staging](https://images-prod.anothermag.com/1600/azure/another-prod/450/8/458010.jpg "AnOther Magazine|https://www.anothermag.com/fashion-beauty/16215/ferragamo-aw25-fw25-show-collection-maximilian-davis-review-interview")
 
 ## 1. Profile Overview
 
