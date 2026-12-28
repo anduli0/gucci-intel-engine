@@ -1,0 +1,1689 @@
+{
+ "date": "2026-12-29",
+ "method": "symmetric-gnews-rss-7d",
+ "window": "2026-12-23~2026-12-29 (최근 7일)",
+ "material": "Google News RSS에 색인된 편집 기사(뉴스·리뷰·피처); 권역별 로컬 에디션",
+ "criteria": [
+  "브랜드 19곳(Gucci + pool.json competitor_set 18곳)에 동일한 질의 템플릿 (\"영문명\" OR \"현지어명\") when:7d 를 권역별 에디션마다 1회씩 실행",
+  "권역 에디션: NEA=KR/ko·JP/ja·HK/zh, SEA=TH/th·SG/en, NA=US/en, EU=GB/en·FR/fr·IT/it; 동일 깊이(RSS 1페이지, 에디션당 최대 100건)",
+  "발행일이 2026-12-23~2026-12-29 안에 확인되는 기사만 집계; 권역 안에서 제목 정규화로 중복 제거",
+  "스크립트 집계(scripts/collect_sov.py) — 브랜드별 탐색 깊이가 구조적으로 동일하며, 집계 매체와 예시 링크를 evidence에 남김"
+ ],
+ "criteria_en": [
+  "Same query template (\"English name\" OR \"local alias\") when:7d, once per brand per edition, for 19 brands (Gucci + 18 competitor_set houses)",
+  "Editions: NEA=KR/ko, JP/ja, HK/zh; SEA=TH/th, SG/en; NA=US/en; EU=GB/en, FR/fr, IT/it; identical depth (one RSS page, max 100 items per edition)",
+  "Only articles dated 2026-12-23 to 2026-12-29; de-duplicated by normalised title within a block",
+  "Script-counted (scripts/collect_sov.py): search depth is identical per brand by construction; outlets and two example links kept as evidence"
+ ],
+ "editions": {
+  "NEA": [
+   [
+    "KR",
+    "ko"
+   ],
+   [
+    "JP",
+    "ja"
+   ],
+   [
+    "HK",
+    "zh-HK"
+   ]
+  ],
+  "SEA": [
+   [
+    "TH",
+    "th"
+   ],
+   [
+    "SG",
+    "en"
+   ]
+  ],
+  "NA": [
+   [
+    "US",
+    "en"
+   ]
+  ],
+  "EU": [
+   [
+    "GB",
+    "en"
+   ],
+   [
+    "FR",
+    "fr"
+   ],
+   [
+    "IT",
+    "it"
+   ]
+  ]
+ },
+ "queries": 165,
+ "errors": [
+  "EU/Bottega Veneta/IT-it: HTTP Error 429: Too Many Requests"
+ ],
+ "regions": {
+  "NEA": {
+   "Gucci": 99,
+   "Louis Vuitton": 157,
+   "Dior": 145,
+   "Chanel": 137,
+   "Prada": 121,
+   "Bottega Veneta": 40,
+   "Saint Laurent": 33,
+   "Balenciaga": 64,
+   "Burberry": 36,
+   "Hermès": 136,
+   "Loewe": 54,
+   "Miu Miu": 65,
+   "Celine": 56,
+   "Fendi": 63,
+   "Valentino": 41,
+   "Givenchy": 24,
+   "Versace": 13,
+   "Armani": 39,
+   "Dolce & Gabbana": 17
+  },
+  "SEA": {
+   "Gucci": 71,
+   "Louis Vuitton": 78,
+   "Dior": 89,
+   "Chanel": 70,
+   "Prada": 60,
+   "Bottega Veneta": 29,
+   "Saint Laurent": 25,
+   "Balenciaga": 21,
+   "Burberry": 27,
+   "Hermès": 57,
+   "Loewe": 28,
+   "Miu Miu": 19,
+   "Celine": 64,
+   "Fendi": 18,
+   "Valentino": 61,
+   "Givenchy": 18,
+   "Versace": 29,
+   "Armani": 33,
+   "Dolce & Gabbana": 39
+  },
+  "NA": {
+   "Gucci": 62,
+   "Louis Vuitton": 70,
+   "Dior": 68,
+   "Chanel": 71,
+   "Prada": 54,
+   "Bottega Veneta": 28,
+   "Saint Laurent": 25,
+   "Balenciaga": 22,
+   "Burberry": 26,
+   "Hermès": 54,
+   "Loewe": 27,
+   "Miu Miu": 17,
+   "Celine": 63,
+   "Fendi": 14,
+   "Valentino": 59,
+   "Givenchy": 17,
+   "Versace": 23,
+   "Armani": 32,
+   "Dolce & Gabbana": 37
+  },
+  "EU": {
+   "Gucci": 146,
+   "Louis Vuitton": 110,
+   "Dior": 146,
+   "Chanel": 128,
+   "Prada": 121,
+   "Bottega Veneta": 33,
+   "Saint Laurent": 117,
+   "Balenciaga": 40,
+   "Burberry": 36,
+   "Hermès": 98,
+   "Loewe": 35,
+   "Miu Miu": 34,
+   "Celine": 94,
+   "Fendi": 28,
+   "Valentino": 142,
+   "Givenchy": 25,
+   "Versace": 36,
+   "Armani": 75,
+   "Dolce & Gabbana": 56
+  }
+ },
+ "evidence": {
+  "NEA": {
+   "Gucci": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "LINE TODAY",
+     "ウォーカープラス",
+     "Bella.tw儂儂",
+     "SNKRDUNK",
+     "懂球帝"
+    ],
+    "examples": [
+     {
+      "title": "알핀 F1 팀, 2027 시즌 '구찌 레이싱'으로 공식 변경 - Hypebeast.KR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3BGOUc4bU5HY2Q5WUI5YU5CNU9vQ2pid2pmcWFJUFNsWXhXVkZuSnFLYk9oeXVNNFRKT3RvSkc0Rlg1dmoxWHlVLXhCR0dTdEhfU2YwdVZYcHQ1d3pOQkVmN2YtVldPaHlqUTJtZTI3VGczWEZLYmpQOUhGNkpmandzeEk3dFNlaGNlNVVwUQ?oc=5"
+     },
+     {
+      "title": "‘실적 부진’ 구찌, 새 앰버서더에 ‘산소같은 女’ 이영애…효과 볼까? - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQzJfZ0tKQnM0MV92WjRmQ1VHcUh6LVVpVVQ3Y0hGdWM1U3A3Ml9xbm0tMWtLZ01YbzN2S2Q2dDNKcFZnZklsNGxaem5xcVRs?oc=5"
+     }
+    ]
+   },
+   "Louis Vuitton": {
+    "outlets": [
+     "ファッションプレス",
+     "Yahoo!ニュース",
+     "SNKRDUNK",
+     "PR TIMES",
+     "BAILA（バイラ）",
+     "au Webポータル"
+    ],
+    "examples": [
+     {
+      "title": "두 자릿수 역성장…루이비통 中 총괄 후보에 韓 대표 케빈 송 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UZjhYc0ZXeHFnRzRsblRyMkE5WlNGajdCbDMtV29mb3d6UnNwejdpU2Vock44cGh1clQwd1oyMG9sQkNBNzB0TU9idkZFT08zQXfSAVNBVV95cUxOYkhPM050Z2lGclR5QmZlTjJtbjNOWlZLSWxvSThqTm5Xd28xd0F5Nm5sVGV5NG1yLURhNE14ekMzdkFYOVJSeExMOXIzbHRGYTVjaw?oc=5"
+     },
+     {
+      "title": "블랙핑크 리사, 콘서트 스태프에 루이비통 선물…남다른 클래스 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ERVBOaFNSWXBFZlRTOXZraVMyR0JQOFF1djAwVDZQNkxZZDFWeW1IZGRBNFhmeWdyVlFkVFJLVTBlWnNRZVhZT0hwNVlrNldsZkhEMQ?oc=5"
+     }
+    ]
+   },
+   "Dior": {
+    "outlets": [
+     "ファッションプレス",
+     "Yahoo!ニュース",
+     "PR TIMES",
+     "Bella.tw儂儂",
+     "SBS 뉴스",
+     "톱스타뉴스"
+    ],
+    "examples": [
+     {
+      "title": "광채와 향기 사이, 크리스챤 디올 뷰티의 ‘2027 디올 어딕트 컬렉션’ - Vogue korea",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQVXRhbVo0Z0xKM2ZWOXZtQ2R6RlZHT1doUWNHanBBQ3NYMnVmVS1wT0dMUm9nYzZSZF9jeklSWEQtT3ZrZThoemhKWFI2REFHTzJLbXVtWFNkenVOeHVQajN6dl9uaXN0VnhpbDBna2ViUWt1TUQ5c1hfVGV1ZHFWWVZJc2NaVy1CNXJvd2dVOVhOWHB3UE9kN2U1bE5oNGNTbTFzaUdEaGJTTDhEaXBmLUdaR2o4alFuQ2tPU0R6M05DNEdpRE5zcExyR1c4RzhsWG0wZTBtRUVZLWVHY2VqN09WWkNkV09WWEZnbTlfS1VDb1BYdmZVQjRGdERkZE1rUUNEQkpKeDBOcFJsM0dGQmhrMG1vQ3FCZ0dsb3dDOEFKVmNtb0ZGT2lTLUJka01MZXVaX1JNUWVZZ1lQOTZvbg?oc=5"
+     },
+     {
+      "title": "디올 뷰티, 립 메이크업·향수 담은 ‘2027 디올 어딕트 컬렉션’ 출시 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUDJZSk9vNU5ReVgwT24zZUZSdFNXdUtxaWcwc1JJOEFWR25ab1pNT2U3aVZkUVBZNnEtajNWUWRlM0IxQWJPLTV3N19pemdJQXJ1Y3R4TW1XaUdmdjFWeXgtY3U?oc=5"
+     }
+    ]
+   },
+   "Chanel": {
+    "outlets": [
+     "ファッションプレス",
+     "Yahoo!ニュース",
+     "Weverse",
+     "Harper's BAZAAR HK",
+     "香港01",
+     "스포츠경향"
+    ],
+    "examples": [
+     {
+      "title": "샤넬이 로마에서 발견한 의외의 섹시함 - Vogue korea",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWFZPb2hGa3d5ZlRnejdTd0ZpczVySXlvQzB0aEZuNW0tYzNLOTd2TmdfR19BWVY2N2RGU1BSOTZRMk43SmRwVVBDWHFyZXBDQ1h6Q09VRGxETnNjcmZtakFGRzljRmM0QUZSejBjZlExTmtHMVdSUWtvb1M0UnpKWTBVenRHdzVnaGxsTjk5eFFOZ2JWaERSNXFOdHZUWGZidE5SRzNXbDdhakJ6NE52RXRDRFNBY0dnWldralhuQWdGVkhySEZPanhxRGNibXFvcGNSWXFjRF9HcjZqTWJCTGR4M195bFJUNkk2b3lnX1FBWnBWS0JhMVI0UnR3NGFiRS1tNlVlWFA0b0JIN3lLVklB?oc=5"
+     },
+     {
+      "title": "남성과 여성의 경계를 허무는 샤넬의 보이프렌드 워치 - Marie Claire Korea",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWTVfRXdBRlF2Vk5iMmx2ZGVEQ0F1ZmNPU2pKLXJwYUtfbnRUdTFlZ25WUi1aZTUzOVFQOVRLLUxLRkRqYW9KbkpiM0dVUDBnWjE5UHNZT2dJSmtkQUIwRUZmTHhWcFNnZVJn?oc=5"
+     }
+    ]
+   },
+   "Prada": {
+    "outlets": [
+     "SNKRDUNK",
+     "Yahoo!ニュース",
+     "Vietnam.vn",
+     "ライブドアニュース",
+     "ウォーカープラス",
+     "中時新聞網"
+    ],
+    "examples": [
+     {
+      "title": "프랭크 오션의 호머 브랜딩이 더해진 카모 프라다 아메리카스 컵 스니커즈 공개 - Hypebeast.KR",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVNrMWU1WjFjUTFaUmZIM2NIM0J2cGFRdmtDbm1mMWhzdFQ1cVdyWGRrZXRWaHRuZzJWSmdpcnVBclY5WVpGaDNhZjNMX2xSR2ZGNlFpWkJ2Qjd4NUROUWdvZm9uZmxNejc3RHE5U0EwR1E2MWY1d2JhMFR5NV9wUENTNS1mSWVpRjJmOUJMLTlDSXc?oc=5"
+     },
+     {
+      "title": "블러셔 하나로 메이크업 분위기를 바꾸는 프라다 터치 블러쉬 - 엘르 코리아 │ ELLE KOREA",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWDlRdHd1UEI2VHBUNV9TVUw0allSQ0FiTk9UZl9NQXpqVHpRZXBQbnB2Z19oTHRQTjI0b3Rta3FxQUp0eGNCeV9hRk5ZYTQ?oc=5"
+     }
+    ]
+   },
+   "Bottega Veneta": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "SNKRDUNK",
+     "ｄメニューニュース",
+     "TRILL",
+     "fashionsnap.com",
+     "Hypebeast"
+    ],
+    "examples": [
+     {
+      "title": "셀린느부터 보테가 베네타까지, 겨울을 짙게 물들일 패션 하우스의 향수 - 에스콰이어 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ydmNzRWprMWEwWnNtcXFDVHlUREp4LS1jbWFzVkhUM0NZQkQtb3FYY0Z2T2kwR1UxbDhERHF1aU9oRmRpTUlHQjhzR1pKSXFzNFdqc0dhUE9Tdw?oc=5"
+     },
+     {
+      "title": "보테가 베네타, 신세계백화점 대구점 매장 이전 오픈 - 시사N라이프",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90NnZUaldwRW9uYUwwenJMd1FmN0oySkhZYkwwV0JfVF9ZTXJqUzNQcTd3Qk10aC1wc0laN083Um1fbk1PMUxvSlhod3BiVEY1?oc=5"
+     }
+    ]
+   },
+   "Saint Laurent": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "TRILL",
+     "etnet 經濟通",
+     "UOMO",
+     "美的.com",
+     "ｄメニューニュース"
+    ],
+    "examples": [
+     {
+      "title": "[Fashion N Story] Le Smoking at 60 and the Changing Rules of the Tuxedo - 뉴스컬처",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKTlVwQ1FVMUp2Ymo0VmsxTGRhQ29lTDh3dlJCWThtZnhYdWFrcmxmc21TQ0ZNbG1feVJNTGN1Y1pfVjJxdEVFdEZmM0tpenhtdk1Cb25hNDFqaF94NktEV3NHcC1QZw?oc=5"
+     },
+     {
+      "title": "새해 첫 달에 찾아오는 낯선 감각 - W Korea",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVV9PdFpqeW42WXF4bE9EaDVuNDVCVS1OTEJDM3BmSU9HNnlCU0JzVVhtTUNpQ1gwTnVOSWQ3QXpxN0VVS1BqWmNhWjktNEp5S215M0JLRGdqRmxiU053eGxPbzZqekRHRV9UTElCNlN3TENWWTFocnB0U1dmd2h2SWRBZGpoNG5kUlVETENNT3hHd3Ztcy13ZmVoejdJRldIR1dOUjltVEJsbGN5aVZmLVQ2XzNpWDZnc0dtSmZGYUNPYnZPN1djMXQ3anpUdTZGajJqMk1UbkZ1UGZ1SERRdmd4Sk5YNGFRTUxXM3Vn?oc=5"
+     }
+    ]
+   },
+   "Balenciaga": {
+    "outlets": [
+     "TVBS新聞",
+     "Yahoo!ニュース",
+     "마이데일리",
+     "Kagit",
+     "스포츠경향",
+     "ファッションプレス"
+    ],
+    "examples": [
+     {
+      "title": "발렌시아가 르 시티 백 25주년 기념, 니콜 리치 모녀의 특별한 외출 - Vogue korea",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOdzNJR1EtMzJwT3NGdEx1RmtfTmFRTGNUd0YwNDVUVnFmc0QyMWlxZENQMEJBME9zLWVrNXpwUjlWa19jbE8yeXRjcXRsSzlUX0tfLUhIZXlpTjEtSDNRQU9wQzItTktzWXd1bWZNaXR6Q3NZRWZDMDMxSUFxUUxVN1VxRlZycno5ZTRvdjhSNzN3dTZFUkc5ZzBZdFFjdTQxRWpvRVVWcmNUdVN2clNhVHVoQnEzOWtJS0FwNDFhb1JCTVZ6dzFXOFdvWE1hM0tRTk81RnlmcGVQZ1l3cjBVRlluQmFnZTFMSlJ6SkVsazEtc0VEU05ENUhhMU9xbnJPVE9VbTNpNmdJVmRKeXFlWXFBT096d3JiaEZxM0J2aXJRcHlFeHF4bkdvR0c4YVhacVhHWUk3RnUyREtzTmdwWXo2dHROTUJlNFE?oc=5"
+     },
+     {
+      "title": "BTS 정국, 싱가포르 발렌시아가 쇼핑…매장 셔터도 내려갔다 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9raVgxdHdXaEFwTHVGajJ0WGJESHFqTVRCckhHVjVWQlhRMUtpY3RqcnFhZkxlT0ZjN1lhZkJMcVNhQmFJdDFKajk1WVB1UW04LTFkWDJjMDc?oc=5"
+     }
+    ]
+   },
+   "Burberry": {
+    "outlets": [
+     "ウォーカープラス",
+     "fashionsnap.com",
+     "ニコニコニュース",
+     "TradingView",
+     "Bella.tw儂儂",
+     "디자인플러스"
+    ],
+    "examples": [
+     {
+      "title": "패션이 크리스마스를 상상하는 법, 2026 베스트 홀리데이 필름 - 디자인플러스",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fX3A5WUhabkIwemRvbTdYMkgteXpnUjZUYklxS0tQbnhjVmpEQzk0NElaMlBOczFCR3lfWmw4dWszQXVUd2tQakVybmI?oc=5"
+     },
+     {
+      "title": "무한 생성의 시대, 좋은 디자인은 어떻게 결정되는가 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XandYaGU3MDBMdXdTM05sWHh3WmszNE44ZU5kcWk3WUVTVGJnSzl3VnhzTUFKeVU3ZjZMZFRoV0dhZDU2dGluX25ZeFo?oc=5"
+     }
+    ]
+   },
+   "Hermès": {
+    "outlets": [
+     "www.5news.com.hk",
+     "SNKRDUNK",
+     "Yahoo!ニュース",
+     "ライブドアニュース",
+     "Vietnam.vn",
+     "조선일보"
+    ],
+    "examples": [
+     {
+      "title": "“한부모 가정 출신이 에르메스 코트?” 18세 日 야구 유망주 향한 뭇매 - 레이디경향",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSjI4eTVobmVKMFkyd3hlM3U2ZVZTOVlPb2NhYTUxVXhpaklGQURFMGZlbmdER1VaNnBwUGdvV2dWSVlRSEtlaEpXUVU1YW81dTc2dlQxVm5PM0RHUkloTERmRQ?oc=5"
+     },
+     {
+      "title": "케네디의 에르메스 가방, 200만 달러에 매겨진 역사의 무게 [문화 인사이트] - 케이트렌디뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53UmFXcnAtQUw2Nm1famVtM3R6T1g5al9FeW5Xcy1fYnYtcVliaThTMzEtMm5hNURIUDFFUnpVbHQtRl96YkFrTnlPM01XYnQxVUZYSWRGOVpjWUtxcElib0lCaU93cU16OHlDbUxmWEc?oc=5"
+     }
+    ]
+   },
+   "Loewe": {
+    "outlets": [
+     "ライブドアニュース",
+     "LINE TODAY",
+     "Yahoo!ニュース",
+     "W Korea",
+     "SNKRDUNK",
+     "ｄメニューニュース"
+    ],
+    "examples": [
+     {
+      "title": "로에베, 잠실 롯데월드타워 스토어 확장 오픈…한국 공예상 수상작 전시 - 피앤피뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tekNOZU5TNXlEOXJma04zY2lYSGluTkhlR2FMR2tYanU0a3VzZ2dVQlJYdEZtZ3BVNndSSXNIaTRUT1JoSFpYak5sUWJxRlpXZnpGM1hB?oc=5"
+     },
+     {
+      "title": "로에베, 롯데百 에비뉴엘 월드타워점 확장 오픈 - 핸드메이커",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sclFxaVZJUzBva250N2hldDVRNGcybnJVeXprWGdPeFVsdElwLXBQdy1hdm5CUzJoQmVNSjgyQmZ4Qm1hQUJpUXJ6YUVEYzlacmx4TWVWak0ySDVnWnBjeC1sZVdPRDjSAWtBVV95cUxOTmFYOFhPOGZ6MF96STEtdDQ2UTRDdDNIN0tQTVhaV3dMb21tcTd6YUhiY29wOHNUQ3hNanVyNXI0b1l5elMzSlpzcnpnd3ZyNUd5VVJtTG9oTF9QbXJYQnQ3S1FobTk1NEdSZw?oc=5"
+     }
+    ]
+   },
+   "Miu Miu": {
+    "outlets": [
+     "www.5news.com.hk",
+     "au Webポータル",
+     "W Korea",
+     "Yahoo!ニュース",
+     "TRILL",
+     "CLASSY.[クラッシィ]"
+    ],
+    "examples": [
+     {
+      "title": "새해 첫 달에 찾아오는 낯선 감각 - W Korea",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVV9PdFpqeW42WXF4bE9EaDVuNDVCVS1OTEJDM3BmSU9HNnlCU0JzVVhtTUNpQ1gwTnVOSWQ3QXpxN0VVS1BqWmNhWjktNEp5S215M0JLRGdqRmxiU053eGxPbzZqekRHRV9UTElCNlN3TENWWTFocnB0U1dmd2h2SWRBZGpoNG5kUlVETENNT3hHd3Ztcy13ZmVoejdJRldIR1dOUjltVEJsbGN5aVZmLVQ2XzNpWDZnc0dtSmZGYUNPYnZPN1djMXQ3anpUdTZGajJqMk1UbkZ1UGZ1SERRdmd4Sk5YNGFRTUxXM3Vn?oc=5"
+     },
+     {
+      "title": "2026년, 프런트 로에서 발견한 새로운 얼굴들 - Vogue korea",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPY0tVVmxPTEJReXVvRHlOb21yaHBuRDRDdXU5OVRTV3dQUnV3T3NyQ1lBOVVNX18wTVEzQ2dieE5pTjZNWVRtTWF4ZW1Xc19neEMzRk1VTXUzSHJUY2R6SzV6NDJpbjBnYjlRTGRPTWFiQUtyRVdLUnJvM1czWnd6eEJwMlc5M25IRzl4Qmd1WVhrVXdiS2VyWDA4bGh4aDVBbXY4eWt1NUtGeVNlYlhuclYtYXp1OG1lVkFUelgtV1RXM3c5S0FHdVRib0N2eG5yWkhHTTg5cGwyZVRZN0MtREJ0X1BBaUxCUndjTXI2M1VkOXJGN0YyTTNZUjBGSFVXcXZHNHVrWTMzMllhZzB0TUl2SXVVQ2xR?oc=5"
+     }
+    ]
+   },
+   "Celine": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "山陽新聞",
+     "vocus.cc",
+     "에스콰이어 코리아",
+     "Vogue korea",
+     "W Korea"
+    ],
+    "examples": [
+     {
+      "title": "셀린느부터 보테가 베네타까지, 겨울을 짙게 물들일 패션 하우스의 향수 - 에스콰이어 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ydmNzRWprMWEwWnNtcXFDVHlUREp4LS1jbWFzVkhUM0NZQkQtb3FYY0Z2T2kwR1UxbDhERHF1aU9oRmRpTUlHQjhzR1pKSXFzNFdqc0dhUE9Tdw?oc=5"
+     },
+     {
+      "title": "2027년, 멋쟁이들은 청량한 '바다색'을 입습니다 - Vogue korea",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUFp1Sy1Qc29SMGxFOG1RNi11ZWNEQTZpYzdKcWZ6Sy05M0hlSXZPY3NiVnNJOV9LM1d3VDNxY011NXFoSDRIRDl0OHhyMzBtUVYtOVVkM3gyamNxUEdaakNpR3AxOEtXcVhCUGFyX0FKR3dqZkVTTng4V05Gd3lfd3AyNWphTE9Lc2pabHpOT3B0ckU3MmNYZVJVWGVBdDZ6dnczMmdydHJwUDFiZ196ejR4OWdZZm9yd1U1ZGpjLWE5Z0FqTDNtcXhqVFF1U1BRYnNHQ2psTnRQWVVQRmxmWEJUTXdvcGVYaHRKWkFJVGU4VEF6ajRhVWZVbDVuNFBwSlZuWUk0aG5jTXdpTFRMUlhtMzFEeVdHUnItOHVSY3NLYUtEd1V6ag?oc=5"
+     }
+    ]
+   },
+   "Fendi": {
+    "outlets": [
+     "懂球帝",
+     "Yahoo!ニュース",
+     "marie claire [マリ・クレール]",
+     "ELLE",
+     "經濟日報",
+     "山陽新聞"
+    ],
+    "examples": [
+     {
+      "title": "혈압 안 잡히던 환자에 새 선택지… '박스펜디' 통할까 - 히트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WMzJaQUVFbXRxY2Rwc2J3WERmYkRJV1hkQ1RqX0ZyeG1vWXFXZEtxUUd5ZnpqdHVmZDBJRWNuaVlvZ2U5eFR0UzBaWlhnRjRvMEF0aVhRZHFoT0dRaFFaNkJjZGR6Rk1vUC1z?oc=5"
+     },
+     {
+      "title": "3제 요법에도 안 잡히는 혈압…신약 박스펜디 구원투수 될까 - 메디칼타임즈",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUkg3YVJjaTQ0TXVVZE95NHFPeEZZUEFYMkJLOVI2QnVEcXV3SnFOMnpTM0VjbFpITjdzTVF4Ym4wZkhPRTIzM3FDckJtMzlUbDJVc2dpUm1DZGw3NmswTHZOekUyQ2RiWWN2MWlsZElGdEk?oc=5"
+     }
+    ]
+   },
+   "Valentino": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "The Fashion Post",
+     "Motorcycle Sports",
+     "GQ Japan",
+     "Numero TOKYO",
+     "Vogue Japan"
+    ],
+    "examples": [
+     {
+      "title": "케링, 2027년 실적 발표 앞두고 발렌티노 지분 가치 12억 유로 상각 - Hypebeast.KR",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFJLa0VSVkxmODNhQ05ZYW5QSkNTQ3hoN09HVEFnX1FiTkI1RFRrYWJFek5XNUxCT0tlbktZNjRObWg2NWtzYWc5OEowMlpKQ3dBaGZ6NFpXdjdPZm9qT2I5RG52V20xWG9EWFFxeU9fbTR5Vm5aT2J1R015ZWpJQkxFNnJWWFdiZ240eHBVMGpaX1pVeUVlMndUemlYdkVEMnJr?oc=5"
+     },
+     {
+      "title": "케링, 3년 전 17억 유로에 산 발렌티노 지분에서 12억 유로 손실 처리 [KtN 리포트] - 케이트렌디뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rcFQtZjgwbWhaRFA2WjJDbmljdlIwb3Z4bzZsQ2J5ZHRTcWZHUG1HTzRlWmd4RXF0ck1EQkRyeEpOdFFRT1pkUndQSmRfdURqTTY0TzhJWjE4MlB6MnFScjNCeEUtTWRBNWpfQXNJMzg?oc=5"
+     }
+    ]
+   },
+   "Givenchy": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "ファッションプレス",
+     "Vogue Hong Kong",
+     "Vogue korea",
+     "Vietnam.vn",
+     "Hypebae"
+    ],
+    "examples": [
+     {
+      "title": "스트레이트 진부터 청 재킷까지, 2027년 유행할 데님은 이런 모습! - Vogue korea",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNlBkbzNSaHRvcEVIY0xxaGlpZWpCUzdiYTZEZi16MzZTdGNQaE1xVGlxQV9EemlUc2Q4WWhYcXBNQmprYzkxX2dYQ0Y1V0JlbTR5ZnVUaTNydGlyMVNkcUR1N0RsRnVTTGNHVWNHVlFhNExHNF9VNUd0SWRuWHkzMmJUUHlXUFNaOEk3Y3NyM2M0MVNCMnNieGZHV05FOGtiQjN0d2JZS0NPZUpiQTRNMTd1cEhRSnJsSG5Od2tXVEVFMksyYzhCRVU1aEdKbXJRU0JNX2JnbzdqNWVwMTBMZ1pFTWZwOEVvWnFvZUFycm1fOTlfb2p1eVdDVzlQV0JyLW4yNFNOSk5LdUlFdjR4V2d2TXdQamdMWHg0?oc=5"
+     },
+     {
+      "title": "훙옌은 \"녹색 채널\" 메커니즘을 활용하여 사회 주택 사업을 추진합니다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNHJQUDJMQzRvd2kyX0JOQVV4cjRwM3hKU2RQSTByb1E3THZXVG4yLXRHcG5mMURXRGtNY0ZfQktIU29rMjFnVWhObXF5NC12cnlmRzdXbUloTU1wTlFNSTFFOWppWDFEOXRWRVB3elhyVHpUMEtfNVppZUNUdzFaZlNRRTBPS25jZjhlRWdSS0Z0RHM?oc=5"
+     }
+    ]
+   },
+   "Versace": {
+    "outlets": [
+     "Yahoo!ニュース",
+     "VOCO News",
+     "GQ Japan",
+     "山陽新聞",
+     "Fashionsnap.com",
+     "madameFIGARO.jp"
+    ],
+    "examples": [
+     {
+      "title": "ダリオ・ヴィターレ、愛された“一発屋”のヴェルサーチェ像──ファッションで振り返る2026年 - GQ Japan",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2FLVHBNa24yWWlORTUtZGRkU05ySHE2Rmo4azRfQkVBQ2hFcDBhMTd3NEdaVzFxejBoU0IzMkJtYkN3TWhCOTVrU3o3ZkU3ekNNZDBfd2U1VFNUeFJFdWYtTUxveDRyXzRJRjJMRHViQW95d0UwcEZRcVFBbmhHNXc3UDEySTVaWnV5Z0QybER2UlU?oc=5"
+     },
+     {
+      "title": "アン・ハサウェイ、『ヴェリティ／真実』の衣装を紹介 撮影2日前に出会った赤いヴェルサーチェのドレスも - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGaE9mRkpTMjR3WF90T1F1ZFdjQzFrQjB1eXhmNVlZV2JyUWVYZTEwZHVYOTJYMmRNUDlqZmVMM1FLVWkwMVJDMTRLVTVreDljZUs5Y0EwYXVQQzJGajlSN1NEWDZUSjA?oc=5"
+     }
+    ]
+   },
+   "Armani": {
+    "outlets": [
+     "ウォーカープラス",
+     "Yahoo!ニュース",
+     "TRILL",
+     "Precious.jp",
+     "BigGo ファイナンス",
+     "25ans"
+    ],
+    "examples": [
+     {
+      "title": "\"송년회에 어떤 시계 찰까?\" 엠포리오 아르마니가 제안하는 연말 스타일링 - 뉴스탭",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNDZORXlHU1VKaEtGRm5pV1NfUjJ6X0ZoVDJLQzBoQUNmdHpNaHQ5eGtRaENUZXZDd2pDSk9vTTJaN0I5REhmYjdZeHJDR0pLdmJqOGlYakh2N1NINEZraUJMMnJFS1FyZUlpQg?oc=5"
+     },
+     {
+      "title": "에실로룩소티카, 아르마니 그룹과 2042년까지 동행… 개발·생산등 계약 5년 연장 - fn아이포커스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUVDFKMDA3RlRjd2J4Yk5wNk9UcTFjTDNCZWRZdUJoMlJMU1Z3N2NleVFDdFN6enphOE9oWmhDWG1GOUxRSEpxWVp5dTYwZm41THF4WWZiYUFlSkNlSFFQODFSREllOHlWUGtsSQ?oc=5"
+     }
+    ]
+   },
+   "Dolce & Gabbana": {
+    "outlets": [
+     "문화일보",
+     "매일경제",
+     "시애틀N",
+     "GQ Japan",
+     "carview!",
+     "marie claire [マリ・クレール]"
+    ],
+    "examples": [
+     {
+      "title": "버킨백에 돌체앤가바나 안경 쓴 정치인?…임시대통령 낙점된 로드리게스의 자본주의 성향 - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qaHBjc0duaUdxUXNkeUg3RnZ4QXMzS2FNM1BPdTgzUEdQNi1yUEpIUXJLQXYwa0xqZ1k5eGdZc3ZUa1FSMHpFM3RfT05FQWhh?oc=5"
+     },
+     {
+      "title": "[포토] 김영대, 사로잡는 손하트 - 스타투데이 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRkE3Z2tHUG5sWG41emNvQ2lra2hGMGsxbkRpeEJJRDl0MXF1WjVrVElWTjVFeVRzcks4SkJNMlM4clV4Y1E3VWZXN0o3anpzOHFMN2tHYW1OWEdyUng4Qk94c0VkVnFOMkotQVpaRk93ZHAzQ3hLbnNrYTZaeU9zMm80MjNpakYzQWt1bnlheFdMWUxXdHZncTNB?oc=5"
+     }
+    ]
+   }
+  },
+  "SEA": {
+   "Gucci": {
+    "outlets": [
+     "SNKRDUNK",
+     "WWD",
+     "Vogue",
+     "Hypebeast",
+     "懂球帝",
+     "Yahoo"
+    ],
+    "examples": [
+     {
+      "title": "อัลพีน ประกาศรีแบรนด์เป็น ‘Gucci Racing Alpine Formula One Team’ พร้อมเปิดตัวรถ A527 วันที่ 17 กุมภาพันธ์ 2027 - thestandard.co",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkT25wdzNodk5CTTA3N1NDN0RnSF9MdjduZDk2c3JNR0hNRTN4cHhsMVBkWXVsaFZkZDZ6VWdST1Y1RHhRZGFYWnp2V2xqX3pCdDhFenBlNldXNEhtM29fSl9LanU?oc=5"
+     },
+     {
+      "title": "ร้อนแรงสะกดทุกสายตา 'Gucci' รังสรรค์ชุด Custom Made สีแดงเพลิงสุดพิเศษให้ 'พีพี-กฤษฏ์' เฉิดฉายในคอนเสิร์ตเดี่ยว - แนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BUFVLU0JqS2M1UG4zRnlhbHBmNVBKbk9zVVJDWDNNakNJLUlVRjlBWFJGRkd6WnM0ZG9pLTVqaWZVY1hFN3VvdXV2cGJmWkR6RkxERFExRQ?oc=5"
+     }
+    ]
+   },
+   "Louis Vuitton": {
+    "outlets": [
+     "Vogue Thailand",
+     "Haute Living",
+     "Bloomberg.com",
+     "Hypebeast",
+     "Travel + Leisure",
+     "Haute Time"
+    ],
+    "examples": [
+     {
+      "title": "Louis Vuitton เปิดตัว Epi Collection 2027 จากลายรวงข้าวปี 1985 สู่ 5 กระเป๋าไอคอนิกตลอดกาล - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWHZrMVBpRzZJWmU0NkpMY2VnZUhCYWtpLWtqOWFvLUFuUEhCZ2hsYTllVWVQdEVvNnJPYTZXUXVlOXJpb2NTQTJtVUpmSjYzblJjZml3SmI0aEJzSUFLd0I4QlF4RFk?oc=5"
+     },
+     {
+      "title": "คนจีนเริ่มหมดศรัทธาในแบรนด์หรูตะวันตก Louis Vuitton เสี่ยงยอดขายในจีนร่วง 23% - Thairath.co.th",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04ajRNZDlpYkZHN1lfR25mdk9fQmo5S3dTbUpqcGZmNENQNHplRGFzRnVST1BOOUNlZk9qT0tUdFM2OU40SWQ2eU5yYzFZLTJDQjAzaF9MTVNtdXhlRmVjemYtZXVpcXdGTHFpVkRWMFRzU2xE?oc=5"
+     }
+    ]
+   },
+   "Dior": {
+    "outlets": [
+     "ELLE Thailand",
+     "Manila Bulletin",
+     "SNKRDUNK",
+     "FashionNetwork France",
+     "Vogue Thailand",
+     "Hypebeast"
+    ],
+    "examples": [
+     {
+      "title": "ตระกูล Arnault เสนอซื้อหุ้น Dior ที่เหลือในราคา 426 ยูโรต่อหุ้น - thestandard.co",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuaWVHNEQ5cTJXNEY3em1lRXk3MGs0Z2swRGh0ckxPM0hKVzg4X2dYWEVUb0tqQlprMzNORGNpQlVaM2VuN0RQZU9fd1VfUGtqS085YmVlNWxtY0g4c3lGN2lKb2t2dw?oc=5"
+     },
+     {
+      "title": "เปิดโลกจินตนาการของ Dior ผ่านภาพยนตร์แอนิเมชั่น Christian Dior’s Night in Color - ELLE Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsTEk0U3lwd0FPNGI2SDk4ZjZPdmdieDEyNGJNcWMxSm1yYzNPdUU0Y0FmUU1NODFkcmdPMnA4a2hKNTg5MTg5N29zcmkydkRsRVpmNG5oclBySDNfVlFxbnBSWnJwQldP?oc=5"
+     }
+    ]
+   },
+   "Chanel": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "Yahoo",
+     "Lifestyle Asia Hong Kong",
+     "Vogue Adria",
+     "스포츠조선",
+     "WWD"
+    ],
+    "examples": [
+     {
+      "title": "ภาพถ่ายเกือบร้อยปีของ Coco Chanel ถูกนำมาสร้างสรรค์เป็นเรือนเวลารุ่นพิเศษ Mademoiselle J12 La Pausa - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzJLbVpLbHI0OUQycG5zLWxJV2tXM2NCX1RYc2dsdWlwbkpPcDN4R2pnVDFrRHBINnlyMGszeE5oSHpycmhHQ3RBXzBoXzhqU25TcW1xaVpPc28xalFOYlJpZHEtTlNTSWdnSnIxa1lxd2FvMDFhWDJNY0pnMGFuX2R6d1FyZUVacy1fbQ?oc=5"
+     },
+     {
+      "title": "เมื่อนักออกแบบแฟชั่นไม่เพียงแต่ออกแบบเสื้อผ้าเท่านั้น แต่ยังนั่งในตำแหน่งผู้กำกับอีกด้วย - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFVfUlBWYmxCZUJSRldtZS1LWkZPanFGZTBJWDZ5c3QxWjVFWklER0xCUnh0WmtKZlowNVNFU2dtWlRiTGlEc0p3WFFsSWFQdkxTbk1Xc0FlNHlqWmg4Y0hpbTVRaEx6WW05Z3Q3S3dydHVfUHFuRmV2WWI5eGVzY01LVXFJMnNRUzZrRlFRa0REeDdmRHdUSV9sSGdiMnRqdHc?oc=5"
+     }
+    ]
+   },
+   "Prada": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "Vietnam.vn",
+     "Hypebeast",
+     "ABC7 New York",
+     "SNKRDUNK",
+     "FashionNetwork France"
+    ],
+    "examples": [
+     {
+      "title": "เปิดมิติแห่งสีสันอัญมณีจาก Prada คอลเล็กชั่น Couleur Vivante ผ่านเหล่าศิลปินในหลากสไตล์ - ELLE Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUV0VBT2dUWmtfd1pxVGgwdVh4cEg0VVRQYk5DTV9ZZnFiVEdGSDdEOUhxem5sMHc2T05UdENpZ0I5b0FDemVYOEE0cFhGUFhhazJMbDBYZlRlZjA?oc=5"
+     },
+     {
+      "title": "Jake และ Jungwon ENHYPHEN นำทีมศิลปินเกาหลีเผยมนตร์เสน่ห์ไปกับจิวเวลรี 'Couleur Vivante' จาก Prada - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQXVuWnlPMHRremhsaWtfbzBHd0pGV0lYRmpUNHRyTmcwZjdSMFVEOWg2NldDS3djeVNDZVoyaXRhaGY1LTZOd0I3cXVvdmV6bmR3SWJiU0p5TFJraDFZRUZDMUNjR1BvckY1TFlhQXVLWjhYRkdSdVpFbVNUNzliZnVraw?oc=5"
+     }
+    ]
+   },
+   "Bottega Veneta": {
+    "outlets": [
+     "Real Simple",
+     "FashionNetwork France",
+     "Red Carpet Fashion Awards",
+     "Man of Many",
+     "People.com",
+     "Coveteur"
+    ],
+    "examples": [
+     {
+      "title": "Harry Nuriev วาดลวดลายสคริบเบิลฟรีแฮนด์ลงบนลำโพง “Whisper” จาก Silence Please - Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnJHSUtNam1kVWhXZHZ2amdxSlEzUERKQTdhQjlzQVN0dzJPR3hOMGVRV2JiQ3haOVJFMXRFZkNBTlRURVlJNDRnQmRCQWR0RnJ1V1JnQ3VsbjdrQ1dBZ3c2RjBnUGNHei01dEN2NXhGTTduODhMY0tsV05IaFlPRXdYTlR2UlhpNkZiMTNPRlpQa3Y1bHd6SkloZUk?oc=5"
+     },
+     {
+      "title": "Not playing it safe: A uniquely bold $120k renovation inspired by Kinokuniya bookstore and Bottega Veneta green in Woodleigh - Home & Decor Singapore",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakxPcnZpbEczSnNqZjM2VHloVjRubW13UTV3MmpkQmFBVmw2WkF0ZmVTWGVCQ1J0b0k0cXk5b2NNTXhjRFVpb09iSDlwVkxnRUNCMURTWndsVVZHTUl6MkZTc2RqU0pWcWpvUk1Mc3liTlljNFBVVDNnYmdJaGV5dVhSWG5UZ3RET2s3eWRQbjZBUHduUmswWE9GX2gtOE5xVHFFSDBicm9tR2tERmFZRE9tOWZHaVhKZ1pvdUZrUmI1VVRtNENIM1ZHa1praUtmV1NFcjVPOGR0bW5lSmJGa3ZUSWg?oc=5"
+     }
+    ]
+   },
+   "Saint Laurent": {
+    "outlets": [
+     "SNKRDUNK",
+     "NewsBreak: Local News & Alerts",
+     "WWD",
+     "springnews",
+     "Mint Magazine Thailand",
+     "Harper's BAZAAR"
+    ],
+    "examples": [
+     {
+      "title": "เมื่อแฟชั่นสปอร์ตระดับพรีเมียม ครองตู้เสื้อผ้าผู้หญิง - springnews",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16cU5raDlta1k1OWVDc2F1YVBIS3A5bGN0NjZCS2w0QTRVMjNYZV9wWWFNWXduYl9uR0hKZVBEWTZaQ1BMODBmNXN1VnU0aDI4d3NVNndWdl9LUQ?oc=5"
+     },
+     {
+      "title": "รีแคปความปัง! ย้อนคนไทยนั่งตำแหน่ง Brand Ambassador / Friend of the House เหล่าแบรนด์หรูในปี 2026 - Mint Magazine Thailand",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2WVI1YmFKTzRfeU9Cc3B6bVN4dEhncGFzcVdJSTNaRzVRZ1pGRHFFWElUQW9UWkNlMEo5ZXpoaVBrZ2tZeHZsXzJWRlB3ZGZsQ1EyRDM5cXFQVWVXaWU3SE1OVVpoZjlROTBxUlF0dk5NT3lkOVNROThBZ2NYcjQ?oc=5"
+     }
+    ]
+   },
+   "Balenciaga": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "SNKRDUNK",
+     "Tunesloaded",
+     "InStyle",
+     "The Ritz Herald",
+     "FashionNetwork France"
+    ],
+    "examples": [
+     {
+      "title": "BALENCIAGA Women's New Beginnings Crew Neck T-Shirt \"Black\" - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WcUFlbDRPSm1Db0tuNGJraGdfM0p1bXRkRzUzQkt0Zk85VXhzU3dIVHhUYWxBSzBaajBFaXdyX3NrX1ZhWWYwNE5LYXhna0R4NkFnVQ?oc=5"
+     },
+     {
+      "title": "I Coveted Nicole Kidman’s and Sarah Pidgeon’s $4,590 It Bag All Year—My Quince Doppelgänger Costs 96% Less - InStyle",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUlZQTFxTTItSnJ4SF80amFybVFRVGlPdzZkUjJ5V3pqUTZtMzB0SlVZT19oME55WTZlY2pMYWpQNGhCSWlIcUZuQXJlcUVBd0hHNjA0cnFfZmY5cDJUbFE0bEJVSlVueUhVRm9Uc1o4S0EtUzVZU3dTTWkxdDVDbm9jMjVud3Q4NF9ybm1kUmdPRXplMmg4b3ZB?oc=5"
+     }
+    ]
+   },
+   "Burberry": {
+    "outlets": [
+     "TradingView",
+     "Hypebeast",
+     "RETAILBOSS | Substack",
+     "ข่าวสด",
+     "WWD",
+     "whitewall.art"
+    ],
+    "examples": [
+     {
+      "title": "พาชม ‘Ever Forward: The Archive on Stage’ นิทรรศการผลงานอาร์ไคฟ์ครั้งยิ่งใหญ่ที่สุดของ Burberry - Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2JQUXpIRFE0RUt4UDV4V3J5ME9rX3dsd0huR01TWWhaQ2VwZXJYektqVEZOaHh0N3dTcFdvQ3puOHk1VTVWZG9wTVhfdE13MEtrblllOXdTdm92ZWpzWlBxWkVfTmdUQXBSeVZKUDRVSGlaZmk4aTNYYmQ5Vl9lZHk3LXp5aER3YkFxUkgzWFFHSllGc2hxMkxHNWFpUUE3ZUtIVlpESkUzeXhyaUlKdjFjckV5Z1BSdFBRSEdBQ19JQQ?oc=5"
+     },
+     {
+      "title": "เมกาบางนา เปิดปฏิทินแห่งความสุข ส่งเซอร์ไพรส์ตลอดเทศกาล MEGA HAPPINESS SEASON 2026 กับกิจกรรม “ADVENT CALENDAR” ลุ้นรับของขวัญจาก 53 แบรนด์ดัง แจกทุกวันตลอด 34 วัน รวมมูลค่ากว่า 7 ล้านบาท - เส้นทางเศรษฐี - ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kNThkVzZkNzdEaFpMbjBXTnJCSUlldUpHbzF2bjk3UjNoUGt1cXZjSG5JeGotTnRKWU5QZW1vbmpvTnQ2WjJjUzZnbVhnWHdqX2pVNGNFYXNaSFAtenlhX21YQXYzeHYtOEVnbml1VEFIcXpvQ0E?oc=5"
+     }
+    ]
+   },
+   "Hermès": {
+    "outlets": [
+     "Haute Living",
+     "IndulgExpress",
+     "KarloBag.eu",
+     "AOL.co.uk",
+     "NewsBreak: Local News & Alerts",
+     "Daily Mail"
+    ],
+    "examples": [
+     {
+      "title": "‘Made in China’ ไม่ได้แปลว่าถูก! เมื่อแบรนด์ลักชัวรีจีนรุกท้าชนยุโรป ปั้นอัตลักษณ์ท้องถิ่นชิงกำลังซื้อคนรุ่นใหม่ - Positioningmag",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UdkdLLV9XUXRjNzRfdkJwaTYxM09ZVGNhckcwd3lGVXVkY1FLVi1IbVYxcVJyWDlkaHIxQTZrVE1FNWZ0eVY2cUJ5VWJabE5wRUl6R01weGd5dG9U?oc=5"
+     },
+     {
+      "title": "รายชื่อ 10 ครอบครัวที่ร่ำรวยที่สุดในโลกในปัจจุบัน - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50MHIxN0I0T1QzNmFRcXJaZXdTMzdFUjVhcXZ0WE1vcFdVOTljQ3h0Y2t0WmVlQkJWUjgyb0xWVTFiLUtCUVpoN0VKeU4wUWE0VlRCdGp1aVVORkpVYTBjZzBWNXdvMlg0b3JoczJtY2NxS0pVR0dmbENyajJFbzg?oc=5"
+     }
+    ]
+   },
+   "Loewe": {
+    "outlets": [
+     "SNKRDUNK",
+     "Vogue Adria",
+     "Vogue Thailand",
+     "Mint Magazine Thailand",
+     "Hashtag Legend",
+     "Alpha Audio"
+    ],
+    "examples": [
+     {
+      "title": "L-O-E-W-E ออกเสียงอย่างไรกันแน่! แบรนด์มีคำตอบผ่านแคมเปญแข่งขันสะกดคำที่เต็มไปด้วยความเก๋ - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZU1ZRQzRaT3ZvS3k2dXBJSW5ydlU0QTFkM2pXdGE4WkFiRDl2blQ4c2RDR0M2NTlEMTV4eXNKRjZWeXV4dUZsU1pNdV9ZRzJISEl0LVJYSURfc2ZCVVllVnNFWmI?oc=5"
+     },
+     {
+      "title": "รีแคปความปัง! ย้อนคนไทยนั่งตำแหน่ง Brand Ambassador / Friend of the House เหล่าแบรนด์หรูในปี 2026 - Mint Magazine Thailand",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2WVI1YmFKTzRfeU9Cc3B6bVN4dEhncGFzcVdJSTNaRzVRZ1pGRHFFWElUQW9UWkNlMEo5ZXpoaVBrZ2tZeHZsXzJWRlB3ZGZsQ1EyRDM5cXFQVWVXaWU3SE1OVVpoZjlROTBxUlF0dk5NT3lkOVNROThBZ2NYcjQ?oc=5"
+     }
+    ]
+   },
+   "Miu Miu": {
+    "outlets": [
+     "SNKRDUNK",
+     "AOL.co.uk",
+     "ELLE Thailand",
+     "Vogue Thailand",
+     "Highsnobiety",
+     "Jing Daily"
+    ],
+    "examples": [
+     {
+      "title": "Miu Miu x New Balance จากสนีกเกอร์ไอคอนิกสู่โลกแห่งจินตนาการ - ELLE Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hNHlzOEE2X3BNU0VZZUZfMDFiMWN4WTZ6dlo4al9jbWhuM1BwbTNUc2VLbFpIWUtmYlhLQXlVRDBISWhGelJVc09nS21CaHMtVFhJMlZUR3NFcEdYdm1LbjVB?oc=5"
+     },
+     {
+      "title": "เจาะลึกคอลเล็กชั่น FW2021 แบรนด์ Miu Miu ความกล้าหาญและความฝันที่สัมผัสได้จริง - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnMWFqei1HOXBPT1ZZUzFXN3pWTlludWsxQlkyOXJVb1FoX1VGVE9UYlFxVV9kdGNuQmFJbnVTRzNCVmZrTWhGejBiZk5ubEFzaVpr?oc=5"
+     }
+    ]
+   },
+   "Celine": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "Limapagi",
+     "bsinews.id",
+     "Demokratis.co.id",
+     "WWD",
+     "cwibc.co.id"
+    ],
+    "examples": [
+     {
+      "title": "CELINE ส่งท้ายปีด้วยลวดลายพิเศษบนบรรจุภัณฑ์ของน้ำหอมและลิปไอเท็ม - ELLE Thailand",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02dXF1WUNrUmoxTGp1c1VvQU5qM0hsS3p4LWh1QmN3LVZtdnE1VzRMS1hXdmxxMTFsMlZoQzdIV2dqeWdsWE5PdHVJS1pjWjlqeWhKVmVpWVJydGtDY2hKZmxPRFBqeElDd3EteFRNZEI?oc=5"
+     },
+     {
+      "title": "Interior lighting by MUG | Modern and designer lamps Celine Collection - Archiproducts",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2tkVkNHaXRILV8yaFdfbTY1a2dVa19lT2NJN09XeFo1bXBrekF1cWszeEZaa1JoUVNmY3VxY3hjbE5MdWFxME9CSE9tX2RpOUpPZnVTTFFHY0t6ZzAwdU8tN1Bsb2tmRFZPVDIzaVB1WGFpR1E5ZEVlcUtpTkczN1Z2RGVHakdYTnBkaEtNUnQ2OWFaWWRj?oc=5"
+     }
+    ]
+   },
+   "Fendi": {
+    "outlets": [
+     "FashionNetwork France",
+     "SNKRDUNK",
+     "Cultured Mag",
+     "Luxus Plus",
+     "Hashtag Legend",
+     "NewsBreak: Local News & Alerts"
+    ],
+    "examples": [
+     {
+      "title": "FENDI FF Stitching T-Shirt \"Blue\" - SNKRDUNK",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0Z6SnNtTDlFLTNEN3lLMlNBN0VBaHZCRFZwLUZOZXJNQjl5Y29rbERXWGZsSGVCblFZNU1XY1pjdlFQVXVLTUxuSWIyZW8yVjMzR21rZnVtbGdOZ2RWbEV0YjJZTE80b1NvLXhyanlPaHNIQ3V0YXR4dkp1dDNoTUtXY0hYY0djdTRBSzZFbjlLT2tJWXBQNC1qVVNqMUlOamc?oc=5"
+     },
+     {
+      "title": "Because she loves Fendi, and she’s sure to love this delicate accessory too… - Cultured Mag",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUxPY2ZHbjRqS3Y0emZiU0xuMUlHVC15WmlYTnN2MDZGQkJuY0hTMVdvSG56b3FMYjNSV0ZqZ053c3BJSFR0Q0VkSDNINlY4TFJ3Q1RieHNHTkphMlVhampYaTlpQk5oY1otOVU2c1k5NlMxVDVKZF9EdmRWSmRubklSLUlsNzd4ZkYtTG5PZzY1ZlZlWFdjNHpqUWJyb3hqek9ZZ3o3ZkxLVUJBMG5PLU5wOF9KbDA?oc=5"
+     }
+    ]
+   },
+   "Valentino": {
+    "outlets": [
+     "Motorcycle Sports",
+     "MotoGP News",
+     "NewsBreak: Local News & Alerts",
+     "TrendyHipHop",
+     "Six9ja - Music News Website",
+     "Red Bull"
+    ],
+    "examples": [
+     {
+      "title": "เกิดอะไรขึ้นกับ Valentino? ทำไม Kering ถึงลดมูลค่าหุ้นหายไปกว่า 4.38 หมื่นล้านบาทในข้ามคืน - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zTC02allBc3J5cjhTQzNTSFNtOGwwdXZWQ2JIOFZLMEkwMHFEaFhsUS11dGw4NGQxTDlTQ0NjaHVjQ3gzYnFkQVd0bHdvT3MzRlR6NHJEYXZYVXV5SWl1WkFoa3RBWmFidy1obkE4aUhnUQ?oc=5"
+     },
+     {
+      "title": "Red Bull Heavy Metal Qualifier – Salt Lake City: Event info - Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56azFyYm1GbFpIZWlYSi1NdW5vRHRrVms3Z1NDQ2tRQmhIdzVjTGtrLVdtNkh3Yk8xVjRvT1J0T1NuRTAxX3hOLVI3OG02SWhwSlJ5UV83NnltclgtZUcyUDIyVXY3Y0lKLW9VV2lqdTZZM3A0RkdqbWxfTnA?oc=5"
+     }
+    ]
+   },
+   "Givenchy": {
+    "outlets": [
+     "Vogue",
+     "ข่าวสด",
+     "Dao Insights",
+     "FashionNetwork France",
+     "Complex",
+     "Luxus Plus"
+    ],
+    "examples": [
+     {
+      "title": "เมกาบางนา เปิดปฏิทินแห่งความสุข ส่งเซอร์ไพรส์ตลอดเทศกาล MEGA HAPPINESS SEASON 2026 กับกิจกรรม “ADVENT CALENDAR” ลุ้นรับของขวัญจาก 53 แบรนด์ดัง แจกทุกวันตลอด 34 วัน รวมมูลค่ากว่า 7 ล้านบาท - เส้นทางเศรษฐี - ข่าวสด",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kNThkVzZkNzdEaFpMbjBXTnJCSUlldUpHbzF2bjk3UjNoUGt1cXZjSG5JeGotTnRKWU5QZW1vbmpvTnQ2WjJjUzZnbVhnWHdqX2pVNGNFYXNaSFAtenlhX21YQXYzeHYtOEVnbml1VEFIcXpvQ0E?oc=5"
+     },
+     {
+      "title": "Givenchy Beauty turns Yun Qi’s appointment into JD-exclusive drop - Dao Insights",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRlNIZTJaUXF1eU1GMWFKcG9iN05yQmRVWDZQMFg4dlNpQ1YwQkktbVdSenJseEhmd0x4T2pxcTJVVF9GQWFTd1RYZHVZZnJQRnpka3FvUm9pNURKOUNIV1ZkM2Nvcjlt?oc=5"
+     }
+    ]
+   },
+   "Versace": {
+    "outlets": [
+     "FashionNetwork France",
+     "NewsBreak: Local News & Alerts",
+     "Howl.link",
+     "ABP Live English",
+     "Vogue Thailand",
+     "Vogue"
+    ],
+    "examples": [
+     {
+      "title": "เปิดภาพลุค Versace สั่งตัดพิเศษของ ‘ป่าน-ณิชาภัทร’ สำหรับงาน Met Gala 2024 พร้อมภาพสเกตช์ - Vogue Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NNk4xWHVqa1p6S1gwWThfakhJVTBCdng0MlFNUHhRaWZUaDgzbnNlTXRBWUNDbG1jLXBVaGN2LWdCWWxNem0xUnp6SnNJODJFNlZ5Wm1mTllCSnVzR0hzOGI0cmVWel9YMHc?oc=5"
+     },
+     {
+      "title": "#HUHYUNJIN #KAZUHA 님과 쏘씬 쏘씬 🥫 @le_sserafim #NEXZ #SAUCIN_Challenge - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHamcwVi1xdmNJVjV2dG04VWliVlRwSGxIWGw3SElROEQ1VS04YWFDMVNNWGhJeGZVcEE4?oc=5"
+     }
+    ]
+   },
+   "Armani": {
+    "outlets": [
+     "FashionNetwork France",
+     "EuroLeague Basketball",
+     "FloWrestling",
+     "Letem světem Applem",
+     "365Scores",
+     "Wah So Shiok"
+    ],
+    "examples": [
+     {
+      "title": "คลินต์ อีสต์วูด เสียชีวิตแล้ว - Letem světem Applem",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hTS04NjNnaHpvZmlWSHBTdlpIam10VDJwYWNqdGJyQmZQb0lYeEJkSS1peW9FZ0tsaGNKczExOXBRWk40Vnh5Tjl0YlpXZlBpakhOSGdXXzNjWWp5VnkzaVBTa0VyaWNKTFVNLXRoX2kteUhNaFdEWA?oc=5"
+     },
+     {
+      "title": "Atletico Atenas 75 - 82 Defensor Sporting: ข้อมูลการแข่งเช่นคะแนนสดจากสนาม ทีม สถิติ พนันแพ้ชนะ และอื่น ๆ - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnJ4amRmVTVuZFpka25CSnBOZ1NJMWx0OHNrV2tfZUpvbjQwTXpQWEx2T3hqUUdZc3hkSXRkR0c1MTRDN01URUx0ZGFCdXRzeFB2TWpad2o5MEU3WlJ3S18zQklsNllweU84bEM2eHJsd211SVJBNnBzUFAwUmtYZ0N2U0RENmUyVlpPNndTWGVmYVNaUzE5LUZ0MklmTWl1T2NlUm5VVHUwV1NlM1ZwTUUyZVdHQQ?oc=5"
+     }
+    ]
+   },
+   "Dolce & Gabbana": {
+    "outlets": [
+     "FashionNetwork France",
+     "Nacionale",
+     "매일경제",
+     "The Kit",
+     "Britannica",
+     "Everything-PR"
+    ],
+    "examples": [
+     {
+      "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5"
+     },
+     {
+      "title": "Dolce & Gabbana: How a Campaign Triggered a China Backlash - Everything-PR",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GUlFtOTFwRGY4dEpMd01ORFFtLU5RQ2FtVUI2bDdyMVVHM0FDdnpCbkx0YUJvdVlNcTlWaWNfN1FEeDYzZExuT05falB1SlN1SkJJa3hwLVFXNjNXNFJBY05Vbk0?oc=5"
+     }
+    ]
+   }
+  },
+  "NA": {
+   "Gucci": {
+    "outlets": [
+     "SNKRDUNK",
+     "WWD",
+     "Vogue",
+     "Yahoo",
+     "NewsBreak: Local News & Alerts",
+     "Formula 1"
+    ],
+    "examples": [
+     {
+      "title": "Alpine announce 2027 season launch date as they welcome Gucci as title partner - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR201M3BBc0pPX3RPRm5Nc3JIZ3FVUGJKQU1hZG14TnhrZ0NRalQ1Q2s4bnBLSDZORU1QNXRxdTkxM0M4UkFnX25ZN3Bfd2s3VUZHb1ItUU1UNnlqT0VGT0dvM2Z2YndDdTlzaWFvSHVvMldTZzNPNS1IQ293c1M5MjByQTF1VHZ3LWpoOHU1ZFpCWXV5amVJV29YMmZUSUhvSmNCUVVoVUhrQVVhR1dSaGdKUF9YcXFaUmgwRU1WeXpFTV95VWdpTDhRa0tYaE1pMUs3SUFVcWJibGkx?oc=5"
+     },
+     {
+      "title": "Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing - WWD",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJwU0tmM0VoM0FhTW5sWFE3SkhnZ2M3ZUlGRjZJb0xpeFFFSEdYNHpuRDlEN2E1WGhjQjNIYmd4a3FVR1Z4TFRoQXc5cEEtSVpVdVUxS1dRQktfb0cxZWVVRUNxS3lLZ1o5MXhuYXBBZkVyZ283SGVnN0FYRHVSdkM5ckVQNmY3Z0ZsZmRRcS1DN05Wa00w?oc=5"
+     }
+    ]
+   },
+   "Louis Vuitton": {
+    "outlets": [
+     "WWD",
+     "Haute Living",
+     "Bloomberg.com",
+     "NewsBreak: Local News & Alerts",
+     "Travel + Leisure",
+     "Haute Time"
+    ],
+    "examples": [
+     {
+      "title": "A Closer Look at Louis Vuitton’s Keith Haring Collection - Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWt1U19iRG5md1VzdmFhcnV6WkNIeDlHR0p6T3RSUWNnZUVDdmFjMzIyREZSYTNUUThEaFhYUTd3SWdSTEFuN0twdmZnLXk5NzNfRFlhX3N6OFVIMHRXTnBtN2JvQ3BzcW00Y0xXaFY2eXhvQXZRSTV4c0RsSkhYdWM5NUFlTFZYRjdsNXJIeWViWHR0U19JRmFEWHViWGtLeXJGeg?oc=5"
+     },
+     {
+      "title": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UUzZvbE5CVG44T2Nkc09kOEZDRGNRREZBOXlKSjVtOENtcmV1N1VnUjVyX1dTOE5WdURrX1lQSTNHbUl3aTVLN1dLQ1VZUndKLUk0?oc=5"
+     }
+    ]
+   },
+   "Dior": {
+    "outlets": [
+     "FashionNetwork France",
+     "SNKRDUNK",
+     "Reuters",
+     "Haute Living",
+     "WWD",
+     "Complex"
+    ],
+    "examples": [
+     {
+      "title": "Arnault family to offer €426 per share for remaining Christian Dior stake - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW9SYXFyRlRidnU0VkhBeG1ILUtSRGtXMENMZnNhdm5oWHMwMWU0djB5VHhPakhSZldvNE9GMy1Gb3VxaFhxY1p2ZWNhdEZtalNWLXlVLVpwUjdMcDVJVDlxRl9sYXhrUDBlSlFveTRRMURQdE9xZWVQMVlpWGRHbGF3YWNYSF9lZFF3Mk1wWUJ6bzUxR1cwS0QtV2pOUnBZbjhTQTE5LU9IY2VDNmtLN043U3lzUFA4V2VxSFBoVjRLNUdn?oc=5"
+     },
+     {
+      "title": "Dior's Addict Lip Maximizer Tint-in-Gloss Leaves Behind A Fruit-Stained Hue - Coveteur",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVFNOTkJFeFFGdWdmVDlwN09VeUx5dFFPc3BjX0FSVkJMWGhEZS1qRmxfbjB0Yy1DZFBLRVNjbFJnRmFxeVB4VFhMWmZrX0JHWUtGTzA2ZC1oVUdNY01TOVgyOTRxN3gxWGtDZQ?oc=5"
+     }
+    ]
+   },
+   "Chanel": {
+    "outlets": [
+     "Yahoo",
+     "People.com",
+     "WWD",
+     "Vogue Adria",
+     "Lifestyle Asia Hong Kong",
+     "Coveteur"
+    ],
+    "examples": [
+     {
+      "title": "Rihanna and A$AP Rocky Mix Vintage Mugler With Chanel and Dior at AWGE’s Holiday Party - Complex",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWllYSVgwZHpjay0xRmVtelFNVThHYVlZeHROMXlCU2FjUnNCY19WbE9PZ2w5UVdJV253NVJzd3ltVVM4UzJxcXhRNGNqRXdlbkhsR3RKZmlqVGFZRHF6ZDgzMlJSWl9lRlpNamZiVWs1dEg1UUtlU0FXRFRzR3U3YUNiM0xIbXhHbXpKaVJWbUV4dWs?oc=5"
+     },
+     {
+      "title": "‘Avengers: Doomsday’ superstar completely unrecognized by Chanel store during Christmas shopping trip - Page Six",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkQyZXJxNGU3SlFPNC1NcEtMcTVMSy14ODBHUFJFRldMVi1kWFpMTG85OHBKaEhsNUZIdnVkMnloMU1SR0JJMWRyNnEtNlNuenhFbGtxZy1jd3BUaGxYMEU0YmRFeXBHSVR4c1JMTl96VVFPWWRJWENGcU1ub1lhMFFhMVNzd21sbk1nQXNuS1FNbHpKeXBZaFQwUDRtWFNmNm1FUU9scVVjVGF5eEZpMmZuekVIVndJRl8zeDBaWTBJd2MwOWNaWHpLaHVITF9vUmhscE1Mbw?oc=5"
+     }
+    ]
+   },
+   "Prada": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "SNKRDUNK",
+     "Hypebeast",
+     "ABC7 New York",
+     "FashionNetwork France",
+     "Yahoo! Finance Canada"
+    ],
+    "examples": [
+     {
+      "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces - Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTZxdU84T0xfYjJRalNXdE5jVG5oMHp2SGVBMXJKWkZzd1ZDek9vbTJHSWs0SVRoN21uVUIxRFE4MGpIelFibXg1ODN5QWpKdEZ1a3ZtMFNDT1B2Ykc0dTZSdVpWbWlEeEllUUxqS1luMEFYVGJ2Q2Y0RHQ1Y0RsTzFyOXI2WHV6M3dLRG42eTRhTTdh?oc=5"
+     },
+     {
+      "title": "Thieves steal $28K from Moncler, Prada stores in SoHo - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR292UGZJM3dkbk1PMlVoN3Fsa2hDNmVEU0NCdGFqdWM0OW1YZjJ5SUd1dFdzaW1mWkhUS1NIMlV5SWZuMXh6S3NoYS1KMy15Q25vSGdUWjNKSERvQk42R1VkWDBGSnEyS2RmWE1LNURMNmRaZVFFaWJFR0VVbm5HQ1VJY9IBiAFBVV95cUxOaXZabi1mb2MtU2M2dC1TR3Fma1hPYnA1bDZsRWp1NnlpWHFKV0lHZUZrTmdjMzVEb0licHEycGFIM1B0X1F0YjkwQjJKLTZKTG1mdmpCdC1faE1FaWhRTEdNU3JvRlE4dVRTU0tlVGhZb1NfOGxDX0Vaeng3MDdLZ3diZDJWZHJQ?oc=5"
+     }
+    ]
+   },
+   "Bottega Veneta": {
+    "outlets": [
+     "Real Simple",
+     "FashionNetwork France",
+     "Red Carpet Fashion Awards",
+     "Man of Many",
+     "People.com",
+     "Coveteur"
+    ],
+    "examples": [
+     {
+      "title": "I Ditched My Overstuffed, Messy Bag for This Designer-Looking Woven Style That Keeps Me Organized - Real Simple",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEVlZmFFWVJ3cGIzM3E5YzNSbEtBcDZyTmstR1VnT0dlam03bGFvRzVwdlEtOXZuTDczMmpESEVpRl85ZjNVSkt2anhaeVBUalRlS1ZhTHVqM0k0X1RJM1hOYVAtSENnOHRBWTVMUi1hVG9kZ09uN3gwX1JvYVYtWGFZWVh6aFMwcnI4T0RSWQ?oc=5"
+     },
+     {
+      "title": "Buoyant US market drives new retail openings by Schiaparelli, Bottega Veneta, Loro Piana, Salomon, Snipes - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZFVKRjVTRmM2UzhvYW1Wamc5YklINUxfbXQ1akJWVjRNNzZyM1ZQelh6dXZpUGI0WWFKbW9sem92RHZuUG55ZWZnZVlHZERhXzZRNlRLMnNQMXlfbjhPWldma3NFLTE3VlRUS1BiRHFiMG1uckVUMXI2bmlVREwzdkw4clJ0RWNnaXh6TEczZHFfelREWU9oMUhWVWxLeGd4N0FXMklRSDlzazFwamxtRnEzOXZJclk4RnZqVVgyN0NWOFI5ck02cE5Qb1ZJZ3Qwd2dNcUZhdzVsV1prLVpGNDlBOA?oc=5"
+     }
+    ]
+   },
+   "Saint Laurent": {
+    "outlets": [
+     "SNKRDUNK",
+     "NewsBreak: Local News & Alerts",
+     "WWD",
+     "Haute Living",
+     "Harper's BAZAAR",
+     "Marie Claire"
+    ],
+    "examples": [
+     {
+      "title": "Yves Saint Laurent Auction at Christie’s Paris 2027 - Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnNXOXB0S1RFOWc3X3hmY2ljUmoxOTBXdlhHLVhvTEc5cjAwaFh0VE5jOWdfSEExU2JBNERzYnFJWThjNlRpV1dPTFZ0X2tkdkctbWRhejYySXg1bV82MVhpZlhwYlFSa2FwZUR5eGgtSzh5SHFVeTZiTlFMMjJmRVVZelhlVnlHTWV5NWc2enk?oc=5"
+     },
+     {
+      "title": "Dua Lipa’s ‘90s Saint Laurent Dress Bares a Cheeky Hint of Bum - Harper's BAZAAR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzR0c3EyZm14akZqc0ppUEd6MzdKVFR5UUhiSWJrY19TSDRHbk1ZTHFKVWpaMUxOOS12YmhyM0c5TkRQNmpGdEM3Tkw5MzM2a2E5aGE4TG54ZnZwQm1VU1FJYm9MODVaTTM0VGNBOVYyTVdvM2gxMWNxUUlPaFZTbDJTN3pFZkJCVzROX3NtWkVDaDFrdV9vZXpvQXp6UUQ1SG8wSHZiQzBTNXBYODlxekg1alVrdzFOU2Y2Q0ktVUxNZw?oc=5"
+     }
+    ]
+   },
+   "Balenciaga": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "SNKRDUNK",
+     "Tunesloaded",
+     "Alderney Journal",
+     "InStyle",
+     "FashionNetwork France"
+    ],
+    "examples": [
+     {
+      "title": "Balenciaga Track Trail Laces WMNS Pink - Alderney Journal",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHRlSk1NX3AtV2JXTXN1VnBJbmNEUlRISktHLXVjOXp5cmtrU2JVbTAyRmVvd1BHYVdUQzhYejVoQ3lMMlEySzFZNHQwZUpZVGxnLXpScU1oQ1hXUmJNNm5XWHg0V004SUpoUDVSWUI2WmtGWm0ydTdQanE2ZWZQOVowUWthY184OHhUTkRNenBVenZEbEZ0YlB5UHRQeTlFTDZEVGtSYVR5WnlqNXhNRA?oc=5"
+     },
+     {
+      "title": "I Coveted Nicole Kidman’s and Sarah Pidgeon’s $4,590 It Bag All Year—My Quince Doppelgänger Costs 96% Less - InStyle",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUlZQTFxTTItSnJ4SF80amFybVFRVGlPdzZkUjJ5V3pqUTZtMzB0SlVZT19oME55WTZlY2pMYWpQNGhCSWlIcUZuQXJlcUVBd0hHNjA0cnFfZmY5cDJUbFE0bEJVSlVueUhVRm9Uc1o4S0EtUzVZU3dTTWkxdDVDbm9jMjVud3Q4NF9ybm1kUmdPRXplMmg4b3ZB?oc=5"
+     }
+    ]
+   },
+   "Burberry": {
+    "outlets": [
+     "TradingView",
+     "RETAILBOSS | Substack",
+     "WWD",
+     "Observer",
+     "Hypebeast",
+     "whitewall.art"
+    ],
+    "examples": [
+     {
+      "title": "EXCLUSIVE: Burberry Names Buzzy Chinese Actress Sun Qian Global Brand Ambassador - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2xUWmVmM0s0amszdklTdXdCUVNVR0R1LXNZUlcwa09Xa0JQTGdjNFMwOXBUeXJFUVB1a2w1R1pPQUVOQ3U4YkRTNVRzOUFjbUFpbmRscm5mZmVzZEx0cndNWGQ0bXZIcGZnRW9PdDNvT3M0WFJKMTgtQ0RIMzdxal9XNXQyTDhfVjA2NlFwQk1tdWREOFktMkVMWHhtLWV3NlFRc2RmT3dLUQ?oc=5"
+     },
+     {
+      "title": "Why Burberry CEO Joshua Schulman Put a Cashmere Trench Next to a £450 Scarf - Observer",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc3JPRVBNNDlHcWVZWWhSOFZycVFsT0RBdFVYMHVZZzFid3JURWdMYmZxT3Y4WHpjVTlBRkthWW9lWE9BbE1tOFl0WnVWZWh3U3JtcXBuNmVHZ19mSERkdGxNVUUtbjNpUXQ0RS1iRjZzLXhJWWF1emNvTUJLQjExMEFB?oc=5"
+     }
+    ]
+   },
+   "Hermès": {
+    "outlets": [
+     "Haute Living",
+     "IndulgExpress",
+     "KarloBag.eu",
+     "AOL.co.uk",
+     "NewsBreak: Local News & Alerts",
+     "Daily Mail"
+    ],
+    "examples": [
+     {
+      "title": "California Dreamin’ At Hermès’ AW26 Second Chapter - 10 Magazine",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54QVJLYk1IcVRRNTNpUzFaTy15ZHlxME5TYjZULU02eWFiQVNtLUtkRE5Xd1VDMExQMWxfNUpnbjA3d0V3dUNHZmxIbVVZeE5BT0pUNDRyMDJsNS1XQThyMHpoOGh2QVNNbC1Xd2JJdw?oc=5"
+     },
+     {
+      "title": "John F. Kennedy’s Hermès Crocodile Briefcase Heads to Christie’s New York - Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmZHeFFIZnBqUlREc2ZUanFabUdQRjRLYXc5VVl4S3J1M3I1dEFjVUFESXBJU24zR3l6Rlc5RjY1Y3Z5SG4xZDZHNU1ZNUtESTRZNFlyQjlqWlVUbDJ5N3F4Ym5hLS1La0ZndVBBMy1taEhkSEszcjBTV21GLXpwMEU4NXpQM3Q4NUV2dw?oc=5"
+     }
+    ]
+   },
+   "Loewe": {
+    "outlets": [
+     "SNKRDUNK",
+     "Vogue Adria",
+     "RETAILBOSS | Substack",
+     "Alpha Audio",
+     "Hashtag Legend",
+     "Jing Daily"
+    ],
+    "examples": [
+     {
+      "title": "This Week in Retail: LOEWE Opens Three Winter Boutiques, Burberry Beauty Expands in China, Under Armour Adds Nine Stores in Europe, HOKA Enters India - RETAILBOSS | Substack",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3bGRFdU8xcjFjWTVFRVc1OHltYmpPTExxUnJPMWdpR280OHJGZFZUM0dpSzBtaW1LZ3NCcTJpaHJwSW1HZFE5cWRnZFpPR3FpX3ZqTkRDVHlTaXRrZkN4cVk4UmhFdG9acl9QMnhSSVZhYTFNTndYS3BXVQ?oc=5"
+     },
+     {
+      "title": "Loewe Atelier TV with Dolby Atmos - Alpha Audio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXd2bm5WcjJDVzE2andLMmJtaGlTaGpiMmw5SkdXcnhPcUpwX0ZQYzR5V05rNW1nX1RyYmNwcW82ZlhOQTllQ3hSS1JBVVlnN0hnbnpwS0NBOXdrUlBWd3BLNGJraXg3VGVFdEZTRnBTZlJzUEg4ZExmX1ZaMjVqVzdPempTSHBJWjVIUmJlSjhZZnhMY2xCODREc1NlZw?oc=5"
+     }
+    ]
+   },
+   "Miu Miu": {
+    "outlets": [
+     "SNKRDUNK",
+     "theFashionSpot",
+     "Highsnobiety",
+     "AOL.com",
+     "Jing Daily",
+     "L'OFFICIEL USA"
+    ],
+    "examples": [
+     {
+      "title": "Nike’s Slim Retro Sneaker Has Gone “Miu Miu” (Again) - Highsnobiety",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96YW02YzlEeXNwMUs4WDNra21vSFZXRHJtM0o2UjVRWmxOMXZiZm84SGJrSE44U3Mxa0NpOFhHbldwMEZkOFYxeGNYSWROZm1lQXVrc3prcUNFSktGOHpvR3M0YlN5NmdOaHRkN014aHQ0RlJ4UFE?oc=5"
+     },
+     {
+      "title": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HLU5aQXhOS3dDaHctMTRvTWVKUmFKU3dzbGg4ZGpoOFktbU4ycXhjR1hOX19WSERjQm4tYXBEWllZZ24waF9Day0yTFNtb21lR1FrQTBiUVVBbE02RVFXM28tbVY5bXlTMWNxUm9HTVdEZjg?oc=5"
+     }
+    ]
+   },
+   "Celine": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "Limapagi",
+     "bsinews.id",
+     "Demokratis.co.id",
+     "WWD",
+     "cwibc.co.id"
+    ],
+    "examples": [
+     {
+      "title": "Celine Herbin-Marshall | Results | LPGA | Ladies Professional Golf Association - LPGA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZakY0SlkwNGVmckZqZnlKN21ZOUtWT1AxaXVQc0JxbVk3M1pRVGw2ZDRLTHpGdS1DUmNNenZ2MkxoVXRCeFVDOWozaTNiamZPQmFWQnlzTjJtdTlXUFVPR2c2T3ktcXRhZWhLR1Q2U2hQZUdl?oc=5"
+     },
+     {
+      "title": "At Celine, Fort Point gets a neighborhood bistro with Canadian flair - The Boston Globe",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdC1EOHBIdDdBdnBfNXVNXzJ1Rk5PX3JvTUw0eW9rR1BTb3hiTGhoUEhELTI1VWdUekpxejI2bi03TmtsNWZic29Td3Vndm11N3Y0N2hBRTNvRDdTRVE4b0drN0RqdW9EaTJrcFpvaTdkOVlUenF6UWZZSVdPU2NtY2FSdVI3a0RETkR2R3Q4ZUE3QUl6dmVlR3B2YzBvd3hzVFUwOQ?oc=5"
+     }
+    ]
+   },
+   "Fendi": {
+    "outlets": [
+     "Vogue",
+     "New York Social Diary",
+     "Lampoon Magazine",
+     "Luxus Plus",
+     "WWD",
+     "DAMAN Magazine"
+    ],
+    "examples": [
+     {
+      "title": "The Results Are In: These Are 2026’s Top-Shopped Handbags - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkV3RwVURDNlB2SVQ1UnVwa1VlWnR4UjBJQzVCUEl6ZGsxS09MSWkxbjZNUGI5V08weV9GdGoyREZ4Z2tUSERBT3kzZXFPRWRfWFUwZGphZXlBaE0?oc=5"
+     },
+     {
+      "title": "It’s All Happening at Doubles This Christmas - New York Social Diary",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVFYYmhfQUF0QlltOU5WTVY4cGpLcmRGYzZaTWpmMXFwaWx6TEdWSUVLaWM1NmRmTmk3eUpOclNGbXNld1Z6eWlJNjVldzhFbnhVeWVTM3dFdFlNZXhGanA4REFGQmRsYmZHTEpCMUVrbXNab0NSNUVwU2laN1hwbF80UXpNZw?oc=5"
+     }
+    ]
+   },
+   "Valentino": {
+    "outlets": [
+     "Motorcycle Sports",
+     "MotoGP News",
+     "NewsBreak: Local News & Alerts",
+     "Six9ja - Music News Website",
+     "TrendyHipHop",
+     "FloWrestling"
+    ],
+    "examples": [
+     {
+      "title": "MotoGP's Valentino Rossi Is Bitter, And It Extends to Motorcycle Royalty Now - RideApart.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVdEb1JiXzZEbGpsY052X1FuMno4SUNzUmdSSWVMM2NlUmJCSGdfejBlSVRkMnJoRkthalhfYUdkdGo4Q2dIM1lWd29wODlqMDZTOW1TNlJlVE9haG9yZzhFZFR2UVZOaGt4elRMODZSYlpUWVBEcEI3Rkw5T0xkcFhRendlQjVnZElGRUQ1QlVZcFBxVktGb2hvTGRib0tCUEE?oc=5"
+     },
+     {
+      "title": "Cozying Up At Snow Polo & Playing Pool With Valentino - NYLON",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GUXpTNW53TXJCdGEwTFNfck9BUTNUTmxtTWNSYnk1UjFHVFVuMHZFY3RxWTZrMnpEbHExSWJBV1RFSjhoSkZreGpGTTctNXMzQWgzdkY1WFk0cm56QUIwYnRwbW5LbEJzYjJjd0lOc1prQQ?oc=5"
+     }
+    ]
+   },
+   "Givenchy": {
+    "outlets": [
+     "Vogue",
+     "FashionNetwork France",
+     "Dao Insights",
+     "Complex",
+     "Luxus Plus",
+     "The Kit"
+    ],
+    "examples": [
+     {
+      "title": "Givenchy - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jR1A3RDJ0bjk0aXpJWDVjV1p6bWo0TFJtdTduX1F0MGtwMlgxR2xQVm52YTIwSThMd3JqaDhWTTJPNUsyaG5zSElnbkdvVldCMGUxRXRhOFdTVDB1dl9FZldWbFF6X2ZlSXR1LWxzVWpESm5pbUtuTw?oc=5"
+     },
+     {
+      "title": "Givenchy Beauty turns Yun Qi’s appointment into JD-exclusive drop - Dao Insights",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRlNIZTJaUXF1eU1GMWFKcG9iN05yQmRVWDZQMFg4dlNpQ1YwQkktbVdSenJseEhmd0x4T2pxcTJVVF9GQWFTd1RYZHVZZnJQRnpka3FvUm9pNURKOUNIV1ZkM2Nvcjlt?oc=5"
+     }
+    ]
+   },
+   "Versace": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "FashionNetwork France",
+     "ABP Live English",
+     "Vogue",
+     "dscene magazine",
+     "Haute Living"
+    ],
+    "examples": [
+     {
+      "title": "Atelier Versace Fall 1995 Couture Collection - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5"
+     },
+     {
+      "title": "Versace - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTmNpbVY4TEJaVUtWcWVnM2dNUHJ2MHpCVlNqZERCOXBrSmM4LTZ2dWFhUWVYQkM2NXdDMnVVaUZ5VERiRXNiRktoSm0yU3BJRjZzWTROUjJOUy1EQTFhdkR0bFZTbDdsel9ZVDFTdDNXVHpyTFVB?oc=5"
+     }
+    ]
+   },
+   "Armani": {
+    "outlets": [
+     "FashionNetwork France",
+     "FloWrestling",
+     "EuroLeague Basketball",
+     "WWD",
+     "Personal Care Insights",
+     "TradingView"
+    ],
+    "examples": [
+     {
+      "title": "Giorgio Armani: 30 Memorable Red Carpet Looks - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHFkc2pBcTBFTVpmcUw3cUxPbVpyaUJlOEE2WXYtZkhsbWo3YUdhNmhyeWkxWUxnOXhVcHNRdEcxTTV6X2dUWDBXU2paQ2tIU2l3UEloQ3Fiam1CM2JJQUIycXYwT3VaZ05mSDBFLXFyaHY0Rzg3X0VFbDJTNXNIVjhtRlFGcGF6a2lEZ2RZU0FoNlUyZmtRdFNnbjc0dDZjUDc2LUlYYjY?oc=5"
+     },
+     {
+      "title": "Valuations for Gucci, Armani, and Valentino have fallen over the past three years, but other leading Italian luxury brands are holding firm - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPLTkzTHlnSEZQUGtnVTljSHAxUENkSlRTVEMwVWIzTFNET1pIUTNiSXlkQzBUMU1IT2g1SGdNVXA0NkMteUdJTm1vbGE4dFgzNXFIWGVVQnZIQWhyV3hjRmlGbXRXWHRPVWM3OFRRbC1TZy1mUFBkbDlDWHMxT3NfZzExM0s2alQtWnNJd2RNZ2pOdFhYeHpFYmMzRFFiYW1qamZOWVJIN0ZXTXBtWEhzUUhDb2VRbk9GNzZ1MXZlYUlIV25XZW1hVDZwVm1acXBtLUNoaWF2YjZQODlXcThJNy1vdTVoOFo3emRUeFcxMTRLUkExSDBKZEUxZnhLcUpEVlF3UWZuQVdlLV96d1RaNmF3?oc=5"
+     }
+    ]
+   },
+   "Dolce & Gabbana": {
+    "outlets": [
+     "FashionNetwork France",
+     "Nacionale",
+     "매일경제",
+     "Britannica",
+     "The Business Journals",
+     "Everything-PR"
+    ],
+    "examples": [
+     {
+      "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5"
+     },
+     {
+      "title": "Italian luxury fashion house Dolce & Gabbana expands to Dadeland Mall - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaU1QQl8xUDFNRlQxXzhTdm9PZ1pxejNpOVZINl9lSlFuQjg5MkY5eFN6MGwtQTlWTUFjTjNnU2N3MW1UZWxwTHhhT2lKSE5XQ0VTdTQwckhjRV9mdWlCeGdyb2JZRXdBMUozaXZCMmpNbEYySG1uREYwcC01QTdPMlgyZE9MZVNpT1BCeUc5RVRKQWdVaTRmcWlfUjZIMDdTc1RiYmRR?oc=5"
+     }
+    ]
+   }
+  },
+  "EU": {
+   "Gucci": {
+    "outlets": [
+     "WWD",
+     "AOL.co.uk",
+     "FashionNetwork France",
+     "la Repubblica",
+     "Formula 1",
+     "Vogue"
+    ],
+    "examples": [
+     {
+      "title": "Alpine announce 2027 season launch date as they welcome Gucci as title partner - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR201M3BBc0pPX3RPRm5Nc3JIZ3FVUGJKQU1hZG14TnhrZ0NRalQ1Q2s4bnBLSDZORU1QNXRxdTkxM0M4UkFnX25ZN3Bfd2s3VUZHb1ItUU1UNnlqT0VGT0dvM2Z2YndDdTlzaWFvSHVvMldTZzNPNS1IQ293c1M5MjByQTF1VHZ3LWpoOHU1ZFpCWXV5amVJV29YMmZUSUhvSmNCUVVoVUhrQVVhR1dSaGdKUF9YcXFaUmgwRU1WeXpFTV95VWdpTDhRa0tYaE1pMUs3SUFVcWJibGkx?oc=5"
+     },
+     {
+      "title": "Gucci ‘cheated’ customers on handbag prices, boss admits - The Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzJfanBJSTFxdzJ6TlZsWkRwMG1YX3JNZnN3cFQtdVN2WHk1cExzTGFUdzRpcVFVbFRpOGtjUnNMNDR5OGdzUDhOd2w3dXBKUWV4OXZ0OHVVdDZ2a2pSdGJaMUxDZTBDSjFWZW9JMkdJcU9OSUlpWkt2YTQyR3pSS3c4a0U2U2tDeVlVd0d4YVhHNUg1MEtjYl8xZTlVbFhHUDRKMlY5Q1ItWUhf?oc=5"
+     }
+    ]
+   },
+   "Louis Vuitton": {
+    "outlets": [
+     "America's Cup",
+     "Haute Living",
+     "Hypebeast",
+     "Bloomberg.com",
+     "WWD",
+     "Paris Select Book"
+    ],
+    "examples": [
+     {
+      "title": "ALL THEY WANT FOR CHRISTMAS IS... - America's Cup",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53aWt2bWhrWWt1N0txOWtuUU1pc1ZlYVljelVBM0FGS0x2aWNLd2REcUJnMjlXbFlDN2FXT19XcDZkWWpFc25PeFJZWFFpVmJ4b2MtQjJNd0pDVVdQajc2YWhLOTFpM01WQ0RyM2VteFpJNFJ0Sks4?oc=5"
+     },
+     {
+      "title": "Louis Vuitton’s watchmaking ambition: Matthieu Hegi on why emotional design still matters in the smartphone age - Monocle",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVmeEJCcVg0ZDhGX3RQUUUySFk2YjgyUHNNMG5Fcm9laHdZVXVtTFc5cTBlVTNLcHNicFpUeXVNS3EzWGdDWExLOUhJNk5rNWMtZjBXczA1OHV1QmV3MjNkdUZNcXRZTVY3V1lHSkwxWnZaN08wbEI3R01rOFRTd2RyeDNQWGRYcFhHLW1Faw?oc=5"
+     }
+    ]
+   },
+   "Dior": {
+    "outlets": [
+     "Manila Bulletin",
+     "Idéal Investisseur",
+     "Paris Match",
+     "Marie Claire",
+     "Hypebeast",
+     "FashionUnited"
+    ],
+    "examples": [
+     {
+      "title": "Arnault family to offer €426 per share for remaining Christian Dior stake - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW9SYXFyRlRidnU0VkhBeG1ILUtSRGtXMENMZnNhdm5oWHMwMWU0djB5VHhPakhSZldvNE9GMy1Gb3VxaFhxY1p2ZWNhdEZtalNWLXlVLVpwUjdMcDVJVDlxRl9sYXhrUDBlSlFveTRRMURQdE9xZWVQMVlpWGRHbGF3YWNYSF9lZFF3Mk1wWUJ6bzUxR1cwS0QtV2pOUnBZbjhTQTE5LU9IY2VDNmtLN043U3lzUFA4V2VxSFBoVjRLNUdn?oc=5"
+     },
+     {
+      "title": "I've Tested Over $1000 of Dior Makeup—If I Could Buy Only One Product, It Would Be This - Who What Wear",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0lNVy1lSVdyaTBDWm93M2RYNmpTM0JZQnFSTUNJZ3Z2ZmdyYUU3dlp2TlU1NW1Oei1mRm5RTmQ2NnJMdnV0MVMxV2NxWlFmdWZKZ3loMllscVExemhLR08wdjlPSEszVFhTdnpiMEEwSmVMOHBPWmljSS1lUGJDMWJrdmZMSVRIOENyalM0eE0xdw?oc=5"
+     }
+    ]
+   },
+   "Chanel": {
+    "outlets": [
+     "Cavalierenews",
+     "NewsBreak: Local News & Alerts",
+     "AOL.co.uk",
+     "Yahoo",
+     "IMDb",
+     "Il Mattino"
+    ],
+    "examples": [
+     {
+      "title": "The It-Bags Vogue Editors Are Carrying Into 2027 - British Vogue",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTVF2eDRvUW45TU8tSkVsbG5Vb3BPTEZ2M0QxbDNGQURYNmoxelBNT2UteXlNN3hwVDNmUjhxSEo5aWpMRWRkbmtDRTJzR0dCZUpNSzVya2xWY0Vwcldr?oc=5"
+     },
+     {
+      "title": "Chanel 2025 Results: $19.3 Billion Revenue, Growth with Blazy and New Price Increases - nss magazine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSldxNDNnX1pjRkxRUlpsd0ozR1ZCVVMtbEdBY0xJM0Z3anVZVU5tYzJhOXYwTDk4RnEtU3BaQTdwYVlLMnJ0ZV82WGxPMTg5OWtRam9fMmhlaUN1ODRhVlhxMzFyNlluUXlnUGI4bnZOQnpabTBxb0Y5ME9ZZmVxQzZsUGZUSnBtNzNEWklVVS1LQQ?oc=5"
+     }
+    ]
+   },
+   "Prada": {
+    "outlets": [
+     "Hypebeast",
+     "NewsBreak: Local News & Alerts",
+     "SNKRDUNK",
+     "Vietnam.vn",
+     "FashionNetwork France",
+     "Il Giornale dell'Arte"
+    ],
+    "examples": [
+     {
+      "title": "Where was The Devil Wears Prada 2 filmed? - The Worldwide Guide To Movie Locations",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xSWxNQXR4dFpDZnlxU1RWNWpKNFlwbkVkUHRtLV9CS3Z3WTYzb1RvdmRKRmJlLUg1NUdXVjMxaHFCQzZZYmszTVZnQ3ZzbFg2MnM0Z2tTTG5DaU9NZmtRSEItMDRBNWV6WDkxaw?oc=5"
+     },
+     {
+      "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces - Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTZxdU84T0xfYjJRalNXdE5jVG5oMHp2SGVBMXJKWkZzd1ZDek9vbTJHSWs0SVRoN21uVUIxRFE4MGpIelFibXg1ODN5QWpKdEZ1a3ZtMFNDT1B2Ykc0dTZSdVpWbWlEeEllUUxqS1luMEFYVGJ2Q2Y0RHQ1Y0RsTzFyOXI2WHV6M3dLRG42eTRhTTdh?oc=5"
+     }
+    ]
+   },
+   "Bottega Veneta": {
+    "outlets": [
+     "FashionNetwork France",
+     "Red Carpet Fashion Awards",
+     "Real Simple",
+     "Man of Many",
+     "People.com",
+     "Coveteur"
+    ],
+    "examples": [
+     {
+      "title": "Jacob Elordi Bottega Veneta - Red Carpet Fashion Awards",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVWUzY1MxS29UNks3WHVHV21qbmdVT090R2hBRU1NbG9OQVN5Ny10UEM5NW1VR05GVXNqMFF5cC1Way1hcWFOeHhZLVlNQkJBZndKQzN4MktjTjNUQUczUjN4YlRFOFZSbnFDSmR0ODdjZ01pTEpjbWJUVTA?oc=5"
+     },
+     {
+      "title": "Buoyant US market drives new retail openings by Schiaparelli, Bottega Veneta, Loro Piana, Salomon, Snipes - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZFVKRjVTRmM2UzhvYW1Wamc5YklINUxfbXQ1akJWVjRNNzZyM1ZQelh6dXZpUGI0WWFKbW9sem92RHZuUG55ZWZnZVlHZERhXzZRNlRLMnNQMXlfbjhPWldma3NFLTE3VlRUS1BiRHFiMG1uckVUMXI2bmlVREwzdkw4clJ0RWNnaXh6TEczZHFfelREWU9oMUhWVWxLeGd4N0FXMklRSDlzazFwamxtRnEzOXZJclk4RnZqVVgyN0NWOFI5ck02cE5Qb1ZJZ3Qwd2dNcUZhdzVsV1prLVpGNDlBOA?oc=5"
+     }
+    ]
+   },
+   "Saint Laurent": {
+    "outlets": [
+     "L'Indépendant",
+     "Ouest-France",
+     "Outre-mer La 1ère",
+     "Le Dauphiné Libéré",
+     "mesinfos",
+     "Le Progrès"
+    ],
+    "examples": [
+     {
+      "title": "Dua Lipa’s ‘90s Saint Laurent Dress Bares a Cheeky Hint of Bum - Harper's BAZAAR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzR0c3EyZm14akZqc0ppUEd6MzdKVFR5UUhiSWJrY19TSDRHbk1ZTHFKVWpaMUxOOS12YmhyM0c5TkRQNmpGdEM3Tkw5MzM2a2E5aGE4TG54ZnZwQm1VU1FJYm9MODVaTTM0VGNBOVYyTVdvM2gxMWNxUUlPaFZTbDJTN3pFZkJCVzROX3NtWkVDaDFrdV9vZXpvQXp6UUQ1SG8wSHZiQzBTNXBYODlxekg1alVrdzFOU2Y2Q0ktVUxNZw?oc=5"
+     },
+     {
+      "title": "Yves Saint Laurent Auction at Christie’s Paris 2027 - Haute Living",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnNXOXB0S1RFOWc3X3hmY2ljUmoxOTBXdlhHLVhvTEc5cjAwaFh0VE5jOWdfSEExU2JBNERzYnFJWThjNlRpV1dPTFZ0X2tkdkctbWRhejYySXg1bV82MVhpZlhwYlFSa2FwZUR5eGgtSzh5SHFVeTZiTlFMMjJmRVVZelhlVnlHTWV5NWc2enk?oc=5"
+     }
+    ]
+   },
+   "Balenciaga": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "SNKRDUNK",
+     "d la Repubblica",
+     "Alderney Journal",
+     "InStyle",
+     "The Ritz Herald"
+    ],
+    "examples": [
+     {
+      "title": "Balenciaga Track Trail Laces WMNS Pink - Alderney Journal",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHRlSk1NX3AtV2JXTXN1VnBJbmNEUlRISktHLXVjOXp5cmtrU2JVbTAyRmVvd1BHYVdUQzhYejVoQ3lMMlEySzFZNHQwZUpZVGxnLXpScU1oQ1hXUmJNNm5XWHg0V004SUpoUDVSWUI2WmtGWm0ydTdQanE2ZWZQOVowUWthY184OHhUTkRNenBVenZEbEZ0YlB5UHRQeTlFTDZEVGtSYVR5WnlqNXhNRA?oc=5"
+     },
+     {
+      "title": "I Coveted Nicole Kidman’s and Sarah Pidgeon’s $4,590 It Bag All Year—My Quince Doppelgänger Costs 96% Less - InStyle",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUlZQTFxTTItSnJ4SF80amFybVFRVGlPdzZkUjJ5V3pqUTZtMzB0SlVZT19oME55WTZlY2pMYWpQNGhCSWlIcUZuQXJlcUVBd0hHNjA0cnFfZmY5cDJUbFE0bEJVSlVueUhVRm9Uc1o4S0EtUzVZU3dTTWkxdDVDbm9jMjVud3Q4NF9ybm1kUmdPRXplMmg4b3ZB?oc=5"
+     }
+    ]
+   },
+   "Burberry": {
+    "outlets": [
+     "TradingView",
+     "Hypebeast",
+     "RETAILBOSS | Substack",
+     "FashionNetwork France",
+     "Montenapo Daily",
+     "WWD"
+    ],
+    "examples": [
+     {
+      "title": "EXCLUSIVE: Burberry Names Buzzy Chinese Actress Sun Qian Global Brand Ambassador - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2xUWmVmM0s0amszdklTdXdCUVNVR0R1LXNZUlcwa09Xa0JQTGdjNFMwOXBUeXJFUVB1a2w1R1pPQUVOQ3U4YkRTNVRzOUFjbUFpbmRscm5mZmVzZEx0cndNWGQ0bXZIcGZnRW9PdDNvT3M0WFJKMTgtQ0RIMzdxal9XNXQyTDhfVjA2NlFwQk1tdWREOFktMkVMWHhtLWV3NlFRc2RmT3dLUQ?oc=5"
+     },
+     {
+      "title": "Frasers Group lifts Burberry exposure to 8.10% through put options as luxury ambitions gather pace - TheIndustry.fashion",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFk4a0hVdEJJS1FZVVRBTllRTzVkVkJ5SVV1MUp5bFE1cjVYdUp5S0lQUWtSUU84OGFuc3lVQXhxenA1bG05YVV1U2lycEdnVlhqa3RMZnFuc21TNlhrMXhCOTZ0Z3VxMl9HcGtWVkZULTZwZWJVdk1KR2RlVFZEYlJNNjBLVng3ZFJmeHo2N0syOFNjc2UwWTdEQ09vVlU?oc=5"
+     }
+    ]
+   },
+   "Hermès": {
+    "outlets": [
+     "KarloBag.eu",
+     "Idéal Investisseur",
+     "Auparfum",
+     "Zonebourse",
+     "Purepeople",
+     "Haute Living"
+    ],
+    "examples": [
+     {
+      "title": "California Dreamin’ At Hermès’ AW26 Second Chapter - 10 Magazine",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54QVJLYk1IcVRRNTNpUzFaTy15ZHlxME5TYjZULU02eWFiQVNtLUtkRE5Xd1VDMExQMWxfNUpnbjA3d0V3dUNHZmxIbVVZeE5BT0pUNDRyMDJsNS1XQThyMHpoOGh2QVNNbC1Xd2JJdw?oc=5"
+     },
+     {
+      "title": "Christmas combat | Hermès' top clients succumb to Chanel's charms - Glitz",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWl9sb2J2b0xXSVFFdl9rUUxfNFBlRVJIVHZjTlllM1QxTG1lR0tIQ3hfdU1DdlpLU0diaDZ3eUpuN05BYTRXRXE5YUxJVEZZemM1T1RRcjlsUlhLRU5PNzhfSERRMDhHVmd1V2t2NXdrTDVkUkp1RGFBbURXcEV1WUE3ai1XZnhPWDhIdVdDSkFPVUc4a3BVUnhqY3hOWjVBenozQU9uYmc?oc=5"
+     }
+    ]
+   },
+   "Loewe": {
+    "outlets": [
+     "SNKRDUNK",
+     "Vogue Adria",
+     "KarloBag.eu",
+     "Alpha Audio",
+     "Hashtag Legend",
+     "RETAILBOSS | Substack"
+    ],
+    "examples": [
+     {
+      "title": "Loewe Atelier TV with Dolby Atmos - Alpha Audio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXd2bm5WcjJDVzE2andLMmJtaGlTaGpiMmw5SkdXcnhPcUpwX0ZQYzR5V05rNW1nX1RyYmNwcW82ZlhOQTllQ3hSS1JBVVlnN0hnbnpwS0NBOXdrUlBWd3BLNGJraXg3VGVFdEZTRnBTZlJzUEg4ZExmX1ZaMjVqVzdPempTSHBJWjVIUmJlSjhZZnhMY2xCODREc1NlZw?oc=5"
+     },
+     {
+      "title": "#obsessed: Top picks from Audemars Piguet, Dom Pérignon, Loewe and more - Hashtag Legend",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTW1uUnVGQTMzRXJGbjMtZlpSZGljd0NPbnA5OXBEcHdBeWEwV3hsaWZub0Q0MmNfTURtM0tkbGZPY19BQ1F3M21OSTluS1p2VHJDYzFJOUVYaEVJLXVlb09CRlNySnV4MzBQbnJhcTdLVk1wU3k1cjVSbHhvZDhGOXdRQ2ZkZ0w4S25YRnhPY3lvUVFOYUFpMGI3MmlwRkE?oc=5"
+     }
+    ]
+   },
+   "Miu Miu": {
+    "outlets": [
+     "AOL.co.uk",
+     "Daily Beirut",
+     "Harper's BAZAAR France",
+     "Highsnobiety",
+     "Jing Daily",
+     "www.hellomagazine.com"
+    ],
+    "examples": [
+     {
+      "title": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sUnRxVjBna3FfTUFsLUxTNmJNMDRiV2xZY0lraGJqelZBSFNtbXMxUkp3UDl1VFY3eWxpbEo1VjBCTUJpeU5tTXZaZW5UYkNqTTBKY0FBYTF2VlFoUjNUeG5yZ1EwRGlINnpsX3RFTUF3cFcyckE?oc=5"
+     },
+     {
+      "title": "Nike’s Slim Retro Sneaker Has Gone “Miu Miu” (Again) - Highsnobiety",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96YW02YzlEeXNwMUs4WDNra21vSFZXRHJtM0o2UjVRWmxOMXZiZm84SGJrSE44U3Mxa0NpOFhHbldwMEZkOFYxeGNYSWROZm1lQXVrc3prcUNFSktGOHpvR3M0YlN5NmdOaHRkN014aHQ0RlJ4UFE?oc=5"
+     }
+    ]
+   },
+   "Celine": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "Limapagi",
+     "Tatler Asia",
+     "bsinews.id",
+     "Demokratis.co.id",
+     "TF1+"
+    ],
+    "examples": [
+     {
+      "title": "The Celine Experience - Starring January Butler • Events - Visit Cardiff",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMXcwNHh4dHljbU8xWWttVENtbEd0ejE1dko3UjM3NUhYYWtCZjZ6VFpvS1psbHJmV3lKanNUbFVteXdhRjZQNGQtbTJsd0NlTFdORm92ZFdoSkdPZzhXekdMbGgwdjY3ZV9IU1BXcjRpbW9oZ1BKVEhiQU5RdmlnQVljdEVIQmlRUXc?oc=5"
+     },
+     {
+      "title": "Jack Black pitches \"full-on heavy metal rock opera\" to Celine Dion: \"Who wouldn’t want tickets to that?” - NME",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUx0akQ1UHplNzk2VUlRVHQ0NkxTQUZiWDJmR2pGTnlQMnhkZ3A1MmxXTnUzZkwyZDhpOVpmanRVSWhVTnY3YlhicWNLSmV2b1NrZVNSZnBzbWNiY1pmTGl6cVFGSm5fbXo5WHpLQlRZeUlINHhoUERnRlJuTFpicGJoTkgtN2Y3QmdfZDhScjkxeHh3bThPT2VDOXhkRm94b0xLaVJpOGRkNl9YeXBSaE8talYzckZCYnZWZ3NUVFk2YTdNYkxJemRzZWtNWTVHMGc?oc=5"
+     }
+    ]
+   },
+   "Fendi": {
+    "outlets": [
+     "FashionNetwork France",
+     "Cultured Mag",
+     "Welwyn Hatfield Times",
+     "SussexWorld",
+     "NewsBreak: Local News & Alerts",
+     "Lampoon Magazine"
+    ],
+    "examples": [
+     {
+      "title": "Because she loves Fendi, and she’s sure to love this delicate accessory too… - Cultured Mag",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUxPY2ZHbjRqS3Y0emZiU0xuMUlHVC15WmlYTnN2MDZGQkJuY0hTMVdvSG56b3FMYjNSV0ZqZ053c3BJSFR0Q0VkSDNINlY4TFJ3Q1RieHNHTkphMlVhampYaTlpQk5oY1otOVU2c1k5NlMxVDVKZF9EdmRWSmRubklSLUlsNzd4ZkYtTG5PZzY1ZlZlWFdjNHpqUWJyb3hqek9ZZ3o3ZkxLVUJBMG5PLU5wOF9KbDA?oc=5"
+     },
+     {
+      "title": "RSPCA warns of difficult winter after 229 abandonment reports in Hertfordshire - Welwyn Hatfield Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0xBaWlKanFTOFJqT0NYREQzeWs5TWN2YnYxTTZJUkx1dFlId3Rwa0NMWi1rQ1duT09VLVZWaUVXa3lMM09MUGl5Z1VpMlZoSF9LQ0pSQ2ZBaDYyNHFjREQ1bDZMeGpiUjBpcldwMHB0Q3BWczN2YTFfWG4weDgtYS1wZXk3eUhnVFFlVldfcDBYTXNkTk1veA?oc=5"
+     }
+    ]
+   },
+   "Valentino": {
+    "outlets": [
+     "Motorcycle Sports",
+     "MotoGP News",
+     "Paddock GP",
+     "Moto.it",
+     "Fanpage",
+     "Tuttocampo"
+    ],
+    "examples": [
+     {
+      "title": "Valentino - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wRXh0TlZCSXdON3ZFNVlleFZONXJlNnJDbDFpVGQ1dzZHVF9oeFBRUVZTOGJIb3loa0haY1UzQmlfQ0pTX2RBZGdEQlhTY29aZUlQRXpQLTZJdw?oc=5"
+     },
+     {
+      "title": "MotoGP's Valentino Rossi Is Bitter, And It Extends to Motorcycle Royalty Now - RideApart.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVdEb1JiXzZEbGpsY052X1FuMno4SUNzUmdSSWVMM2NlUmJCSGdfejBlSVRkMnJoRkthalhfYUdkdGo4Q2dIM1lWd29wODlqMDZTOW1TNlJlVE9haG9yZzhFZFR2UVZOaGt4elRMODZSYlpUWVBEcEI3Rkw5T0xkcFhRendlQjVnZElGRUQ1QlVZcFBxVktGb2hvTGRib0tCUEE?oc=5"
+     }
+    ]
+   },
+   "Givenchy": {
+    "outlets": [
+     "Vogue",
+     "Telerama",
+     "Dao Insights",
+     "Complex",
+     "Cosmopolitan",
+     "AOL.co.uk"
+    ],
+    "examples": [
+     {
+      "title": "Givenchy Beauty turns Yun Qi’s appointment into JD-exclusive drop - Dao Insights",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRlNIZTJaUXF1eU1GMWFKcG9iN05yQmRVWDZQMFg4dlNpQ1YwQkktbVdSenJseEhmd0x4T2pxcTJVVF9GQWFTd1RYZHVZZnJQRnpka3FvUm9pNURKOUNIV1ZkM2Nvcjlt?oc=5"
+     },
+     {
+      "title": "Yunah and Iroha for Givenchy Beauty. : illit - Complex",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fTFFQbU1xNEswd1BYenZwcG83a21fNGN1XzlQQjN5NnF1VVU1MXVDZWF4X1QweF8xZE5DSTFLMUplYllRMlc2UDVBQTMwMW9rOFNQaVE0TFF4a1ozendtbEM0U254V3ZHRUE?oc=5"
+     }
+    ]
+   },
+   "Versace": {
+    "outlets": [
+     "NewsBreak: Local News & Alerts",
+     "FashionNetwork France",
+     "ABP Live English",
+     "Vogue",
+     "UkrMedia News",
+     "dscene magazine"
+    ],
+    "examples": [
+     {
+      "title": "Atelier Versace Fall 1995 Couture Collection - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5"
+     },
+     {
+      "title": "Donatella Versace shares festive photo shoot with her dog in red monochromatic outfit - UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUk8xV1d2eWN0YmdqbWRDazV5V2g4cnROdGtEcklkczZsQUJRbE5XaXpnZXN1T2hDV0JiRW0tTmxDTC05RGp0WWpmVHgxTWdCM0FrQzNyOG1URGtKTUxyMjVxNURfOUNNa0dHeUotNV9HRnA0VmtXdzRTb2xnODRRVWl4NzNvQQ?oc=5"
+     }
+    ]
+   },
+   "Armani": {
+    "outlets": [
+     "Lega Basket Serie A",
+     "FashionNetwork France",
+     "EuroLeague Basketball",
+     "TradingView",
+     "Olimpia Milano",
+     "FloWrestling"
+    ],
+    "examples": [
+     {
+      "title": "Giorgio Armani: 30 Memorable Red Carpet Looks - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHFkc2pBcTBFTVpmcUw3cUxPbVpyaUJlOEE2WXYtZkhsbWo3YUdhNmhyeWkxWUxnOXhVcHNRdEcxTTV6X2dUWDBXU2paQ2tIU2l3UEloQ3Fiam1CM2JJQUIycXYwT3VaZ05mSDBFLXFyaHY0Rzg3X0VFbDJTNXNIVjhtRlFGcGF6a2lEZ2RZU0FoNlUyZmtRdFNnbjc0dDZjUDc2LUlYYjY?oc=5"
+     },
+     {
+      "title": "Armani Olimpia Milan v Paris Basketball – Round 19, 2026–27 - EuroLeague Basketball",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUNyOFNINjRiWVlaSm5WM0RqZHdoRmxhLWVOMEdQaHdJU2NtdFlVVjFNaXdXaXZaNVJZYWFMeWZLOUJVcjRyRVBlcDZZa3Y5QlY1YTVwZ3poQy1MTm9oVmJEcVVfOVdsYVU0ZVgxVFhqaVh0WHFLVTJRMWtwR0ZQR1YybUlrTS1oVlpjQ2p5UFMxSlBJTVBVNGRyb1FNbVhrMlo0?oc=5"
+     }
+    ]
+   },
+   "Dolce & Gabbana": {
+    "outlets": [
+     "Vietnam.vn",
+     "FashionNetwork France",
+     "Nacionale",
+     "nss g-club",
+     "The Kit",
+     "KarloBag.eu"
+    ],
+    "examples": [
+     {
+      "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5"
+     },
+     {
+      "title": "Dolce & Gabbana The Secret Show - Fashion Week - atmosphere - Womenswear - Spring-Summer 2018 - Milan - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlZNQmRJcGhsZF9qa1VUMTFaYkFvTC1DZFRoNjhhUXh3bk01M01RN1BveVZwUXlLcHpBczJOcjFIYXFFekVRNG1GeGVpOUk5ODY1aUxBSWJiMDh6Y0VpbkNZNlVRZm9zV0hDZjdFdWlDWk5Sc2x0bVNxM2VRV3FwOUY4UzNpcVlETTd2cGpwdFdkVy1J?oc=5"
+     }
+    ]
+   }
+  }
+ },
+ "audit_notes": [
+  "NEA, SEA, NA come from the second run; EU block comes from the first run of the same day (second run had 6 EU queries fail with HTTP 429).",
+  "EU/Bottega Veneta (IT-it) failed in the run used, so that cell is an undercount.",
+  "Homonym noise (e.g. Valentino Rossi, Celine Dion) likely inflates Valentino and Celine counts by an unknown amount."
+ ]
+}
