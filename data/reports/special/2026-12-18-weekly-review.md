@@ -16,6 +16,8 @@
 
 이번 주의 결론은 새 소식이 없는 한 주를 12월 11일자 로이터 분석 한 건이 정했다는 것이다. 이 기사는 구찌 매장 약 20곳의 방문객이 올해 17.3% 줄었고 같은 표본의 디올은 10.9% 늘었다는 추정을 네 권역에 퍼뜨렸는데, 한 주 동안 이를 반박한 소비자 신호는 하나도 잡히지 않았다[1][2]. 글로벌 GMAI는 전주 금요일 39.26에서 이번 금요일 36.21로 내려왔고 7일 내내 '주의' 구간에 머물렀지만, 하루 10~28점씩 흔들린 권역 점수의 상당 부분은 기사 0~2건짜리 표본이 만든 진폭이었다. 그래서 이번 주 판정은 '급락'이 아니라 '반박되지 않은 약세'이며, 다음 시험대는 홀리데이 판매와 2월로 추정되는 케링 연간 실적이다.
 
+![도이체방크 목표가 295→195유로, 구찌 매장 방문 2025년 -21.9%·2026년 -17.3%, 디올 +10.9%](https://www.globalbankingandfinance.com/i/cloud-59aa6d8e-a7af-4525-a442-db42eed3f95b/width=1200,height=630,quality=80,format=auto,fit=cover/ "Global Banking & Finance (Reuters 분석 전재)|https://www.globalbankingandfinance.com/analysis-more-year-kerings-de-meo-struggles-gain-traction/")
+
 ## 1. 이번 주의 판정
 
 이번 주의 판정은 '반박되지 않은 약세'다 — 12월 11일 로이터는 드 메오 취임 1년이 넘도록 구찌 회복이 힘을 받지 못한다고 분석했고, 이 기사는 재배포본과 전재본을 타고 네 권역 표본에 모두 들어갔다[1][3][4]. 기사가 다시 꺼낸 숫자는 10월 실적에서 이미 확인된 3분기 비교매출 -6%와 직영점 -9%다[7]. 여기에 새 숫자 둘이 얹혔다. 하나는 콜리어스와 Placer.ai가 추적한 구찌 매장 약 20곳의 방문객이 2025년 21.9%, 2026년 17.3% 줄었다는 추정이고, 다른 하나는 도이체방크가 케링 목표가를 295유로에서 195유로로 내렸다는 사실이다[2]. 이번 주를 증명하는 숫자를 하나만 고르면 -17.3%다. 같은 기사에서 디올 방문은 10.9% 늘었다[2]. 업황이 모두에게 나빴다는 설명만으로는 구찌의 발길 감소를 덮을 수 없다는 뜻이다.
@@ -229,6 +231,8 @@ A quiet week for Gucci news was decided by a single Reuters analysis from Decemb
 ## Key Summary
 
 The conclusion of the week is that a single Reuters analysis dated December 11 decided a week with almost no new Gucci news. That piece spread an estimate across all four regions that visits to about 20 tracked Gucci stores fell 17.3% this year while Dior's rose 10.9% in the same sample, and no consumer signal rebutted it all week [1][2]. Global GMAI moved from 39.26 last Friday to 36.21 this Friday and sat in the Caution band for all seven days, though much of the 10–28 point daily regional swing came from samples of zero to two items. The verdict is therefore an unrebutted weakness rather than a collapse, and the next tests are holiday trade and Kering's full-year results, estimated for February.
+
+![Deutsche Bank target 295 to 195 euros, Gucci visits -21.9% in 2025 and -17.3% in 2026, Dior +10.9%](https://www.globalbankingandfinance.com/i/cloud-59aa6d8e-a7af-4525-a442-db42eed3f95b/width=1200,height=630,quality=80,format=auto,fit=cover/ "Global Banking & Finance (Reuters analysis)|https://www.globalbankingandfinance.com/analysis-more-year-kerings-de-meo-struggles-gain-traction/")
 
 ## 1. Verdict of the Week
 
