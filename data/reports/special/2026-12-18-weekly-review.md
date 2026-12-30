@@ -108,6 +108,8 @@ LVMH 진영은 매장 투자를 멈추지 않았다. 루이 비통은 중국 매
 
 이번 주 권고의 공통 원칙은 하나다 — 증명할 수 있는 것만 말하고, 할인처럼 들리는 말은 하지 않는다. 첫째, 한국 CRM에서는 가격 인하 이후 메르카토를 정가로 산 기존 구매자에게 각인·케어 서비스를 1:1로 안내한다. 시점은 12월 24일 이전, 대상은 인하 전 구매 고객이다(가설)[9][12]. 다만 안내 자체가 인하 논란을 다시 불러낼 수 있으므로, 가격 언급은 빼고 서비스만 전한다.
 
+![구찌 메르카토 스몰 토트 445만→350만 원(페이지 접근 불가, 검색 요약 기준)](https://cdn.bizwatch.co.kr/news/photo/2026/12/04/89b8ee7cc1d97ca1fa4b829bb01cba54.png "비즈워치|https://news.bizwatch.co.kr/article/consumer/2026/12/04/0029")
+
 둘째, 한국·일본 디지털과 매장에서는 향수·소형 가죽 소품·주얼리 입문 품목으로 연말 선물 큐레이션을 운영하고, 할인 표현을 배제한다. 시점은 12월 19~31일, 대상은 선물 구매자다[36][37][23]. 입문 가격대만 앞세우면 '싸진 구찌' 인상을 키울 수 있어, 장인 공정과 각인 같은 보유가치 요소를 함께 묶는 편이 낫다.
 
 
@@ -323,6 +325,8 @@ Beyond the calendar, four things matter. First, whether Southeast Asia stays in 
 ## 7. Recommendations
 
 One principle runs through this week's recommendations — say only what can be proven, and say nothing that sounds like a discount. First, in Korean CRM, brief clients who bought the Mercato at full price before the cut, one to one, on engraving and care services. Timing: before December 24; target: pre-cut buyers (hypothesis) [9][12]. Because the outreach itself could revive the price-cut debate, mention the service only, not the price.
+
+![Gucci Mercato Small Tote 4.45M to 3.5M won (page not fetchable, snippet-based)](https://cdn.bizwatch.co.kr/news/photo/2026/12/04/89b8ee7cc1d97ca1fa4b829bb01cba54.png "Bizwatch|https://news.bizwatch.co.kr/article/consumer/2026/12/04/0029")
 
 Second, across Korean and Japanese digital and stores, run holiday gift curation around fragrance, small leather goods and entry jewelry, with no discount language. Timing: December 19–31; target: gift shoppers [36][37][23]. Leading only with entry prices risks a "cheaper Gucci" impression, so pair them with value-retention cues such as craftsmanship and engraving.
 

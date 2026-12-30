@@ -13,6 +13,8 @@
 
 12월 11일 이후 새 구찌 기사가 잡히지 않아, 데메오의 턴어라운드가 동력을 얻지 못했다는 로이터의 평가가 네 지역 모두에서 기조를 정하고 있다[1][5]. 반론 재료는 아말 클루니의 바티칸 착용(개별 기사 URL 미확인)과 신형 플로라를 비교하는 컬렉터 스레드뿐이고, 둘 다 수요 반등의 증거는 아니다[3][4]. 판단은 다음 시험대가 홀리데이 판매이며 그전까지는 회복을 확정할 수 없다는 것이다[10].
 
+![데메오 체제 구찌 회복 부진, 매출·방문객 감소와 스니커 생산 중국 이전 언급](https://newsimg.koreatimes.co.kr/2026/12/11/ce8e0f91-9988-44e6-8b90-29b7322b1d00.jpg "The Korea Times (Reuters 전재)|https://koreatimes.co.kr/world/20261211/more-than-a-year-in-kerings-de-meo-struggles-to-gain-traction-with-gucci")
+
 ## 1. 오늘의 판정
 
 수집 항목은 동북아 3건, 동남아 2건, 북미 4건, 유럽 13건(중복 포함)에 그쳤고 새 SNS 반응은 어느 지역에서도 잡히지 않았다. 로이터는 3분기 구찌 매출 6% 감소와 10년 내 최저권의 케링 주가를 짚었고, 한국에서는 코리아타임스가 이 분석을 전재했다[1][5]. 다만 11일 이후의 공백은 검색 도구의 한계일 수 있어 뉴스가 없었다고 단정하지 않는다(미확인).
@@ -26,6 +28,8 @@
 ## 3. 내일 볼 것
 
 판단 기준은 홀리데이 판매다 — 골드만삭스는 홀리데이 분기 구찌 유기적 매출을 4.3% 감소로 내다봤다(검색 요약 기준)[10]. 1월 실적 전에 매장 방문·가격 관련 보도가 나오는지부터 확인한다. 이번 주에는 이탈리아·미국 VIC 고객에게 뱀부와 플로라를 1:1로 제안하고, 동남아는 매장 판매 데이터로 신호 공백을 메우며, 고객 메시지는 5월 17일 상하이 크루즈 쇼 예고로 잇는다[11]. 다만 홀리데이 전망이 약하고 매장 방문객도 줄고 있어, 이 제안이 구매로 이어지지 않거나 할인에 기대게 될 위험이 있다[5][10].
+
+![구찌 중국 진출 30주년, 2028 크루즈 쇼 2027년 5월 17일 상하이 개최](https://r.fashionunited.com/45sQJ5EGIMDmATeE_NGKsCKUTUSq9JQ-wC_mlYChDE0/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTEvMTYvaWctcG9zdC1jcnVpc2UtMTA4MHgxNDQwLTByMGFlM2pzLTIwMjYtMTEtMTYuanhs.jpeg "FashionUnited|https://fashionunited.com/news/fashion/gucci-celebrates-30-years-in-china-with-2028-cruise-show-in-shanghai/2026111675780")
 
 ## 부록 — 오늘의 기타 신호
 
