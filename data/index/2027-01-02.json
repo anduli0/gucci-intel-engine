@@ -1,0 +1,350 @@
+{
+  "date": "2027-01-02",
+  "regions": {
+    "NEA": {
+      "GMAI": 36.87,
+      "band": "주의",
+      "NSS": -0.685,
+      "components": {
+        "sentiment": 0.1575,
+        "buzz": 0.9537,
+        "engagement": 0.5105,
+        "sov": 0.1527
+      },
+      "contrib": {
+        "sentiment": 7.09,
+        "buzz": 19.07,
+        "engagement": 7.66,
+        "sov": 3.05
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "bluesky": 96,
+        "youtube": 42
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 120.9,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 55.2,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "controversy",
+            -14.27
+          ],
+          [
+            "client_insult",
+            -10.4
+          ],
+          [
+            "price_backlash",
+            -3.09
+          ],
+          [
+            "client_backlash",
+            -2.73
+          ]
+        ],
+        "pos": []
+      },
+      "channel_mix": {
+        "news": 18,
+        "sns": 31,
+        "community": 12
+      },
+      "buzz_registry_share": 0.541,
+      "counts": {
+        "pos": 0,
+        "neu": 6,
+        "neg": 55
+      },
+      "n_items": 61,
+      "v_today_w": 204.9858,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 1000,
+      "sov_source": "objective",
+      "owned_engagement": 0.625,
+      "delta_attrib": {
+        "sentiment": 1.03,
+        "buzz": -0.81,
+        "engagement": -0.07,
+        "sov": -0.07
+      },
+      "delta": 0.08
+    },
+    "SEA": {
+      "GMAI": 36.6,
+      "band": "주의",
+      "NSS": -0.6522,
+      "components": {
+        "sentiment": 0.1739,
+        "buzz": 0.9695,
+        "engagement": 0.4891,
+        "sov": 0.1022
+      },
+      "contrib": {
+        "sentiment": 7.83,
+        "buzz": 19.39,
+        "engagement": 7.34,
+        "sov": 2.04
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "youtube": 37,
+        "bluesky": 1
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 26.1,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 46.1,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "controversy",
+            -14.19
+          ],
+          [
+            "share_price",
+            -5.51
+          ],
+          [
+            "ceo_remarks",
+            -5.06
+          ],
+          [
+            "vip_clients",
+            -4.09
+          ]
+        ],
+        "pos": []
+      },
+      "channel_mix": {
+        "news": 37,
+        "sns": 13,
+        "community": 2
+      },
+      "buzz_registry_share": 0.442,
+      "counts": {
+        "pos": 0,
+        "neu": 10,
+        "neg": 42
+      },
+      "n_items": 52,
+      "v_today_w": 139.5551,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 644,
+      "sov_source": "objective",
+      "owned_engagement": 0.625,
+      "delta_attrib": {
+        "sentiment": 1.29,
+        "buzz": -0.51,
+        "engagement": -0.76,
+        "sov": 0.03
+      },
+      "delta": 0.05
+    },
+    "NA": {
+      "GMAI": 36.56,
+      "band": "주의",
+      "NSS": -0.6019,
+      "components": {
+        "sentiment": 0.1991,
+        "buzz": 0.954,
+        "engagement": 0.4572,
+        "sov": 0.0831
+      },
+      "contrib": {
+        "sentiment": 8.96,
+        "buzz": 19.08,
+        "engagement": 6.86,
+        "sov": 1.66
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "bluesky": 91,
+        "mastodon": 44,
+        "youtube": 48
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 166.4,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 42.5,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "controversy",
+            -12.33
+          ],
+          [
+            "executive_remarks",
+            -8.1
+          ],
+          [
+            "sustainability",
+            -2.31
+          ],
+          [
+            "pricing",
+            -1.46
+          ]
+        ],
+        "pos": [
+          [
+            "handbags",
+            0.19
+          ],
+          [
+            "purchase",
+            0.19
+          ]
+        ]
+      },
+      "channel_mix": {
+        "news": 14,
+        "sns": 22,
+        "community": 11
+      },
+      "buzz_registry_share": 0.532,
+      "counts": {
+        "pos": 1,
+        "neu": 10,
+        "neg": 36
+      },
+      "n_items": 47,
+      "v_today_w": 227.8017,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 1088,
+      "sov_source": "objective",
+      "owned_engagement": 0.625,
+      "delta_attrib": {
+        "sentiment": 1.48,
+        "buzz": -0.87,
+        "engagement": -0.31,
+        "sov": -0.17
+      },
+      "delta": 0.13
+    },
+    "EU": {
+      "GMAI": 46.1,
+      "band": "중립",
+      "NSS": -0.2928,
+      "components": {
+        "sentiment": 0.3536,
+        "buzz": 0.9731,
+        "engagement": 0.5247,
+        "sov": 0.1427
+      },
+      "contrib": {
+        "sentiment": 15.91,
+        "buzz": 19.46,
+        "engagement": 7.87,
+        "sov": 2.85
+      },
+      "sov_known": true,
+      "engagement_known": true,
+      "engagement_sources": {
+        "bluesky": 387,
+        "mastodon": 68,
+        "youtube": 39
+      },
+      "engagement_method": "v2.3-eb-percentile",
+      "engagement_n_eff": 413.9,
+      "buzz_known": true,
+      "baseline_days": 30,
+      "sentiment_coverage": 1.0,
+      "eff_n": 38.5,
+      "low_evidence": false,
+      "drivers": {
+        "neg": [
+          [
+            "controversy",
+            -5.89
+          ],
+          [
+            "headline_only",
+            -4.57
+          ],
+          [
+            "executive_remarks",
+            -2.0
+          ],
+          [
+            "governance",
+            -1.09
+          ]
+        ],
+        "pos": [
+          [
+            "product_desirability",
+            0.38
+          ],
+          [
+            "celebrity",
+            0.38
+          ]
+        ]
+      },
+      "channel_mix": {
+        "news": 21,
+        "sns": 15,
+        "community": 10
+      },
+      "buzz_registry_share": 0.261,
+      "counts": {
+        "pos": 1,
+        "neu": 25,
+        "neg": 20
+      },
+      "n_items": 46,
+      "v_today_w": 406.3673,
+      "buzz_method": "v2.4-influence-weighted",
+      "buzz_weighted_baseline_days": 30,
+      "buzz_scan_items": 1758,
+      "sov_source": "objective",
+      "owned_engagement": 0.625,
+      "delta_attrib": {
+        "sentiment": 3.61,
+        "buzz": -0.51,
+        "engagement": -0.18,
+        "sov": 0.09
+      },
+      "delta": 3.02
+    }
+  },
+  "global": {
+    "GMAI": 39.34,
+    "band": "주의",
+    "delta": 0.91,
+    "delta_attrib": {
+      "sentiment": 1.9,
+      "buzz": -0.7,
+      "engagement": -0.24,
+      "sov": -0.04
+    },
+    "sentiment_weighted": 0.2248
+  },
+  "missing_blocks": [],
+  "triggers": [],
+  "triggers_v2": [],
+  "region_weights_used": {
+    "NEA": 0.35,
+    "SEA": 0.12,
+    "NA": 0.25,
+    "EU": 0.28
+  }
+}
