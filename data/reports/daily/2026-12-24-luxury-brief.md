@@ -20,7 +20,8 @@
 
 떠오르는 이름은 프라다 뷰티다 — 첫 블러셔 '프라다 터치'가 일본 백화점 부문 치크 신제품 2위에 올랐다[6]. 하지만 5~10월 판매를 바탕으로 한 순위로 판매액은 공개되지 않았고, 제프리스는 프라다의 2027년 주당순이익 추정치를 약 4% 낮췄다[7]. 다음 확인 지점은 넷이다. 12월 30일 크리스티앙 디올·아가슈 합병 표결[8], 1월 1일 루이 비통 새 CEO 취임[9], 1월 14일 리슈몽 3분기 매출[10], 1월 19~24일 파리 남성 패션위크[11]다.
 
-![2026 하반기 치크 신제품 순위(12월 22일)](https://media.wwdjapan.com/wp-content/uploads/2026/12/21144726/7_blush-4.jpg "WWD Japan|https://www.wwdjapan.com/articles/2570666")
+![크리스티앙 디올·아가슈 합병과 12월 30일 표결(12월 21일)](https://r.fashionunited.com/swQSTkngYbjCZLzLJBW3BcR25KYQYVr9mv8XztkG1Iw/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTYvYWZwLTIwMjYwNjE3LWI3Y3gzZDYtdjItaGlnaHJlcy10b3BzaG90ZnJhbmNldGVjaG5vbG9neWluZHVzdHJ5c2NpZW5jZWZhaXJ2aXZhdC0xc2t4czRmcS0yMDI2LTEyLTE2Lmp4bA.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-restructuring-arnault-family-exempted-from-mandatory-takeover-bid/2026122176404")
+
 
 ## 부록 — 오늘의 기타 신호
 
@@ -225,7 +226,8 @@ Shares and China were weak, year-end spending mixed — first, Kering has fallen
 
 Prada Beauty is rising — its first blush, Prada Touch, ranked second among new cheek products at Japanese department stores[6]. That May–October ranking gives no sales values, and Jefferies cut Prada's 2027 earnings estimate about 4%[7]. Watch Christian Dior–Agache's vote (Dec 30)[8], Louis Vuitton's new CEO (Jan 1)[9], Richemont Q3 (Jan 14)[10] and Paris men's (Jan 19–24)[11].
 
-![second-half 2026 new cheek product ranking (Dec 22)](https://media.wwdjapan.com/wp-content/uploads/2026/12/21144726/7_blush-4.jpg "WWD Japan|https://www.wwdjapan.com/articles/2570666")
+![Christian Dior–Agache merger and the Dec 30 vote (Dec 21)](https://r.fashionunited.com/swQSTkngYbjCZLzLJBW3BcR25KYQYVr9mv8XztkG1Iw/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTYvYWZwLTIwMjYwNjE3LWI3Y3gzZDYtdjItaGlnaHJlcy10b3BzaG90ZnJhbmNldGVjaG5vbG9neWluZHVzdHJ5c2NpZW5jZWZhaXJ2aXZhdC0xc2t4czRmcS0yMDI2LTEyLTE2Lmp4bA.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-restructuring-arnault-family-exempted-from-mandatory-takeover-bid/2026122176404")
+
 
 ## Appendix — other signals today
 

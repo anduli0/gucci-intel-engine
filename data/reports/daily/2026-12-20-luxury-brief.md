@@ -10,6 +10,8 @@
 
 할인은 이제 개별 브랜드가 아니라 업종 전체의 문제다 — 골드만삭스 명품 바스켓이 연초 대비 23% 내렸다는 보도가 있고(T3, 2차 인용)[4], 번스타인은 LVMH와 에르메스를 함께 내렸다(T3)[2][1]. 물론 주가는 매출이 아니다. 에르메스는 같은 주에 제네바 매장을 넓혀 다시 열었다(검색 요약 기준)[7].
 
+![에르메스 제네바 매장 확장 재개장(12월 15일, 검색 요약 기준, 본문 미열람)](https://cache.luxurydaily.com/wp-content/uploads/2026/12/untitled.jpg "Luxury Daily|https://luxurydaily.com/hermes-reopens-geneva-store-with-alpine-inspired-palette")
+
 ## 2. 핵심 3건
 
 세 건 모두 할인이 최상위 하우스와 매장 입지까지 번졌다는 쪽을 가리킨다 — 첫째, 번스타인은 17일 LVMH 목표가를 480유로에서 390유로로, 에르메스는 1,325유로에서 1,235유로로 낮췄다(T3)[2][1]. 14일 바클레이즈의 에르메스 하향[3]에 이은 조치라 '최상위는 예외'라는 전제가 약해진다. 둘째, 블룸버그 인용 보도로는 인디텍스 시가총액이 2017년 4월 이후 처음 LVMH를 앞섰다(T3)[5]. 차이가 5억 유로뿐이니 순위보다는 하향 소비 흐름과 맞물린 신호로 읽는 편이 정확하다(가설). 셋째, 로이터 전재 기사는 상하이 고급 몰에서 중국 브랜드가 우대받는 임차인이 됐다고 전했다(T3)[6]. 유럽 하우스의 입지 협상력이 약해진다는 뜻이지만, 입점 수와 임대 조건은 미확인이다.
@@ -214,6 +216,8 @@ Investors are repricing luxury as a sector, and the discount now reaches Hermès
 ## 1. Today's line
 
 The discount is sector-wide — Goldman's luxury basket is reportedly down 23% this year (T3)[4], and Bernstein cut LVMH and Hermès together (T3)[2][1]. Still, share prices are not sales: Hermès just reopened an enlarged Geneva store[7].
+
+![Hermès reopens enlarged Geneva store (Dec 15, search summary only, body not read)](https://cache.luxurydaily.com/wp-content/uploads/2026/12/untitled.jpg "Luxury Daily|https://luxurydaily.com/hermes-reopens-geneva-store-with-alpine-inspired-palette")
 
 ## 2. Three stories
 

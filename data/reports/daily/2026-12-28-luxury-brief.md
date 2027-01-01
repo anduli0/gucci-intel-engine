@@ -22,7 +22,8 @@ LVMH의 몸값은 24일에도 자라 모회사보다 낮았다 — 인디텍스�
 
 떠오르는 쪽은 중국 가방 브랜드다 — 번스타인에 따르면 그로토(Grotto) 등 5개 사의 티몰 합산 매출은 2025년까지 5년간 연 51%씩 늘었다[3]. 다만 온라인몰 한 곳의 과거 수치라 올해도 같은 속도인지는 미확인이다. 일정은 어제 전한 대로 12월 30일 크리스티앙 디올 주주총회[8], 1월 1일 루이 비통 새 CEO 취임[9], 1월 14일 리슈몽 3분기 매출[10]이 이어진다. 리슈몽 발표에서는 주얼리 성장률이 직전 분기의 14%를 지켰는지 확인한다[11].
 
-![루이 비통 신임 CEO 다미앵 베르트랑(11월 30일, 배경)](https://www.retaildetail.eu/wp-content/uploads/sites/2/2026/12/Louis-Vuitton-management.jpg "RetailDetail EU|https://www.retaildetail.eu/news/fashion/lvmh-appoints-new-ceo-for-louis-vuitton/")
+![리슈몽 주얼리 성장률과 시장 예상(11월 13일, 배경)](https://img.biggo.com/5GL6dNMa1ONdiqhJinw7YrnwxJZh5zTlVPBR3BfcomM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzRkNjczY2Y0LWU1YTctNDdkNy04ZjA1LTQ4ODU4MmY4MGViOV8xNzk0NTg1NTA1X2RlZmF1bHQuanBn.jpg "BigGo Finance / Reuters|https://finance.biggo.com/news/4d673cf4-e5a7-47d7-8f05-488582f80eb9")
+
 
 ## 부록 — 오늘의 기타 신호
 
@@ -217,7 +218,8 @@ Stores, launches, security led. First, two Bloomberg columnists (December 25) ur
 
 Chinese bagmakers are rising — five, including Grotto, grew combined Tmall sales 51% annually over five years to 2025, per Bernstein[3], but one platform's past data. Previously flagged: Christian Dior shareholders December 30[8], Louis Vuitton's new CEO January 1[9], Richemont Q3 sales January 14[10] (testing jewelry's prior 14%[11]).
 
-![New Louis Vuitton CEO Damien Bertrand (November 30, background)](https://www.retaildetail.eu/wp-content/uploads/sites/2/2026/12/Louis-Vuitton-management.jpg "RetailDetail EU|https://www.retaildetail.eu/news/fashion/lvmh-appoints-new-ceo-for-louis-vuitton/")
+![Richemont jewelry growth and market expectations (November 13, background)](https://img.biggo.com/5GL6dNMa1ONdiqhJinw7YrnwxJZh5zTlVPBR3BfcomM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzRkNjczY2Y0LWU1YTctNDdkNy04ZjA1LTQ4ODU4MmY4MGViOV8xNzk0NTg1NTA1X2RlZmF1bHQuanBn.jpg "BigGo Finance / Reuters|https://finance.biggo.com/news/4d673cf4-e5a7-47d7-8f05-488582f80eb9")
+
 
 ## Appendix — Other signals today
 

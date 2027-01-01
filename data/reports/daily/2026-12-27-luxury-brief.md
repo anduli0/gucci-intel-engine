@@ -28,7 +28,8 @@
 
 오늘 새로 떠오른 브랜드나 제품은 확인하지 못했다 — 다음 확인 지점은 어제와 같다. 12월 30일 크리스티앙 디올 주주총회[7], 1월 1일 루이 비통 새 CEO 취임[8], 1월 11일 브루넬로 쿠치넬리 잠정 매출[9], 1월 14일 리슈몽 3분기 매출[10]이다. 리슈몽 발표에서는 주얼리가 두 자릿수 성장을 지켰는지 확인한다.
 
-![크리스티앙 디올 12월 30일 주주총회(12월 21일)](https://r.fashionunited.com/swQSTkngYbjCZLzLJBW3BcR25KYQYVr9mv8XztkG1Iw/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTYvYWZwLTIwMjYwNjE3LWI3Y3gzZDYtdjItaGlnaHJlcy10b3BzaG90ZnJhbmNldGVjaG5vbG9neWluZHVzdHJ5c2NpZW5jZWZhaXJ2aXZhdC0xc2t4czRmcS0yMDI2LTEyLTE2Lmp4bA.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-restructuring-arnault-family-exempted-from-mandatory-takeover-bid/2026122176404")
+![루이 비통 신임 CEO 다미앵 베르트랑(11월 30일, 배경)](https://www.retaildetail.eu/wp-content/uploads/sites/2/2026/12/Louis-Vuitton-management.jpg "RetailDetail EU|https://www.retaildetail.eu/news/fashion/lvmh-appoints-new-ceo-for-louis-vuitton/")
+
 
 ## 부록 — 오늘의 기타 신호
 
@@ -208,7 +209,8 @@ Strain hit rough stones, UK spending and Chinese travel — first, lab-grown dia
 
 No new riser was confirmed today — unchanged checkpoints: Christian Dior's shareholder meeting December 30[7], Louis Vuitton's new CEO January 1[8], Brunello Cucinelli's preliminary sales January 11[9], Richemont's third-quarter sales January 14[10]. The last tests whether jewelry kept double-digit growth.
 
-![Christian Dior December 30 shareholder meeting (December 21)](https://r.fashionunited.com/swQSTkngYbjCZLzLJBW3BcR25KYQYVr9mv8XztkG1Iw/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTYvYWZwLTIwMjYwNjE3LWI3Y3gzZDYtdjItaGlnaHJlcy10b3BzaG90ZnJhbmNldGVjaG5vbG9neWluZHVzdHJ5c2NpZW5jZWZhaXJ2aXZhdC0xc2t4czRmcS0yMDI2LTEyLTE2Lmp4bA.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-restructuring-arnault-family-exempted-from-mandatory-takeover-bid/2026122176404")
+![new Louis Vuitton CEO Damien Bertrand (November 30, background)](https://www.retaildetail.eu/wp-content/uploads/sites/2/2026/12/Louis-Vuitton-management.jpg "RetailDetail EU|https://www.retaildetail.eu/news/fashion/lvmh-appoints-new-ceo-for-louis-vuitton/")
+
 
 ## Appendix — Other Signals Today
 
