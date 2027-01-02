@@ -120,7 +120,7 @@ def main():
     # 4. UI shell + icons + manifest
     ui = ROOT / "app" / "ui"
     shutil.copy2(ui / "index.html", OUT / "index.html")
-    for name in ("icon-180.png", "icon-192.png", "icon-512.png", "share-card.jpg", "manifest.webmanifest"):
+    for name in ("icon-180.png", "icon-192.png", "icon-512.png", "share-card.jpg", "bgm.mp3", "manifest.webmanifest"):
         shutil.copy2(ui / name, OUT / name)
     # Christmas edition bundle (inert when the switch in index.html is off)
     if (ui / "xmas").exists():

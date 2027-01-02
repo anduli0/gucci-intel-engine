@@ -11,6 +11,8 @@ DATE = $1 or today (YYYY-MM-DD). Execute strictly in order; every stage persists
 
 1.6 ENGAGEMENT (parallel with step 2): if data/engagement/{DATE}/ does not exist yet (cloud-daily.sh normally collects it before this command), run `python scripts/collect_engagement.py {DATE}` (Bash, no subagent). It writes interaction metrics to data/engagement/{DATE}/{REGION}.json for the Engagement component (§3.2c). It never fails the pipeline; just note its one-line-per-region output.
 
+1.7 VIEWER COMMENTS: after step 1 and before step 2, run `python scripts/collect_comments.py {DATE} --merge` (Bash). It adds the YouTube comments already collected by the pipeline to the raw pools as T3 community items. If it fails, go on without it.
+
 2. SENTIMENT (parallel ×4): after step 1 completes, use the sentiment-classifier subagent per block in parallel (NEA, SEA, NA, EU), passing REGION and DATE. Each writes data/sentiment/{DATE}/{REGION}.json.
 
 2.5 LABEL CHECK: run `python scripts/label_check.py {DATE}` (Bash), then use the sentiment-classifier subagent once with MODE=label-check and DATE. It labels the sample again without seeing the first labels → data/label_check/{DATE}.json. The index script turns the disagreement into the error margin. If this step fails, go on without it.
