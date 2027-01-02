@@ -261,6 +261,7 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .repview td,.repview th{border:1px solid var(--line);padding:5px 9px;font-size:13.5px;text-align:left}
 .repview th{background:var(--panel2);color:var(--gold)}
 .repview a{color:var(--blue);word-break:break-all}
+.repview h1m small{display:block;font-size:14px;font-weight:450;line-height:1.5;margin-top:3px}
 .repview .l0{display:block}
 .repview .notes{margin:14px 0}
 .repview .notes summary{cursor:pointer;color:var(--gold);font-size:14px;padding:10px 0}
@@ -1483,11 +1484,26 @@ function setVh(){ if(innerWidth!==vhW){ vhW=innerWidth; document.documentElement
 setVh(); addEventListener('resize',setVh);
 // Refit when the column width changes (phone rotation, window resize) or web fonts arrive.
 const fitRO=new ResizeObserver(es=>es.forEach(e=>{ if(e.target.clientWidth && e.target.clientWidth!==e.target._fitW) watchFit(e.target); }));
+// Section headings stay on one line: slightly smaller if that is enough, otherwise the part after
+// the dash moves to a small line below. The report title (the first h1m) keeps its size.
+function fitHeads(root){
+  const hs=[...root.querySelectorAll('h1m')].slice(1).filter(h=>!h.querySelector('a'));
+  hs.forEach(h=>{ h.textContent=h._text??=h.textContent; h.style.cssText='white-space:nowrap'; });
+  const m=hs.map(h=>{ const r=document.createRange(); r.selectNodeContents(h); return r.getBoundingClientRect().width/h.clientWidth; });
+  hs.forEach((h,i)=>{
+    h.style.cssText='';
+    if(m[i]<=1) return;
+    const px=parseFloat(getComputedStyle(h).fontSize)/m[i]-.1, cut=h._text.indexOf(' — ');
+    if(px>=15) h.style.cssText=`font-size:${px.toFixed(1)}px;white-space:nowrap`;
+    else if(cut>0) h.innerHTML=esc(h._text.slice(0,cut))+`<small>${esc(h._text.slice(cut+3))}</small>`;
+  });
+}
 function watchFit(root){
   const width=root._fitW=root.clientWidth;
   fitRO.observe(root);
   root._fitIO?.disconnect();
   if(!width){ root._fitW=0; return; }
+  fitHeads(root);
   const box=getComputedStyle(root).maxHeight==='none' ? null : root; // special/CD reports scroll with the page, not in a box
   const io=root._fitIO=new IntersectionObserver(es=>{
     const near=es.filter(e=>e.isIntersecting).map(e=>e.target);
