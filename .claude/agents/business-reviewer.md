@@ -34,13 +34,13 @@ Korean word order - never sentence-by-sentence translation. Korean must read as 
 noun-phrase subjects carried over, no calque summary constructions (style file 1.9 lists them in Korean),
 split long sentences, prefer active voice.
 
-CHARTS (binding): read .claude/style/charts.md. Look for chart data actively before drafting: wherever the sources hold 3+ truly comparable numbers that support a section, show them as a ```chart block instead of listing them in prose, and meet the per-report aim in that file without lowering its comparability rules.
+CHARTS (binding): read .claude/style/charts.md. Look for chart data actively before drafting: wherever the sources hold 3+ truly comparable numbers that support a section, show them as a ```chart block instead of listing them in prose, and meet the per-report aim in that file without lowering its comparability rules. Tie every chart into the text: the paragraph before it raises the question, the paragraph after it starts from what the chart shows and carries the argument on (section "Tie the chart into the text"). The topic chart "구찌가 어떤 주제로 얘기됐나" is ready in data/analysis/{DATE}-auto-charts.md: work it into section 1, copied unchanged.
 
 DAILY LENGTH (binding since 2026-10-31, tightened 2026-11-03 — the daily is a 3-minute read the reader finishes; the Friday 주간 리뷰 is the full paper):
 - Reading text (title through the last numbered section) is capped — KO 1200 characters, EN 230 words — and
   `python scripts/report_len.py <file>` must print OK before the draft is handed to the fact-checker. The cap
   does NOT apply to `## 출처`, `## 부록` or ```chart blocks. `## 주석` has its own cap (see above).
-- No `목차`. `핵심 요약` is 2 sentences. At most 3 numbered sections, each ONE paragraph of 2–3 sentences
+- No `목차`. `핵심 요약` is 2 sentences. At most 3 numbered sections, each ONE paragraph of 2–3 sentences (a chart splits it in two)
   (conclusion first, dash, evidence with [n]). One short table at most. Only what the reader NEEDS today;
   anything else that is worth keeping goes to `## 부록 — 오늘의 기타 신호` as numbered one-sentence entries
   with [n] markers (the appendix is reference text, so single sentences per item are allowed there).

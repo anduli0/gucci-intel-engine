@@ -18,6 +18,8 @@
 | 북미 | 36.43 | -2.87 | 주의 | 47(42.0) |
 | 유럽 | 43.08 | +7.51 | 주의 | 31(28.6) |
 
+하루 변화만 보면 반등 같지만, 지난 30일 속에 놓으면 위치가 달라 보인다. 점수는 12월 25일 44.27점에서 30일 33.23점까지 내려온 뒤 이틀째 오르는 중이다.
+
 ```chart
 type: line
 title: 글로벌 GMAI, 최근 30일
@@ -53,13 +55,14 @@ ref: 50 보통
 2026-12-30 | 33.23
 2026-12-31 | 36.71
 2027-01-01 | 38.43
-read: 이날 점수는 38.43점으로 기간 첫날보다 13.50점 높다. 가장 높았던 날은 12월 19일(45.35점), 가장 낮았던 날은 12월 3일(24.93점)이다. 30일 내내 보통 수준인 50점을 밑돌았다. 점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.
 note: 자료: 자체 계산한 GMAI
 ```
 
+이틀을 올랐어도 내려온 폭의 절반을 되찾지 못했고, 30일 내내 보통 수준인 50점을 밑돌았다. 점수는 논란으로 화제가 늘 때도 오르므로, 올랐다는 사실보다 무엇이 올렸는지가 중요하다.
+
 ## 2. 왜 움직였나, 그리고 주의점
 
-상승분은 주로 감성(0.73점)과 반응(0.63점)에서 나왔다 — 유럽은 감성에서만 6.62점을 얻었다. 논란은 유출된 고객 비하 발언과 마몽 가격에 관한 시인에서 시작됐다[18]. 유럽의 부정은 63건 중 56건에서 31건 중 22건으로 바뀌었고, 나머지 9건은 중립이다. 다만 어제는 사과와 주가 하락 보도를 부정으로, 오늘은 비슷한 자료 4건을 중립으로 보아 판정 기준 차이(가설)가 섞였을 수 있다. 겹치는 자료도 없어 표본 교체의 영향도 배제할 수 없다. 일부 단골이 구찌를 떠난다는 보도가 나왔고[1], 한 최상위 고객은 구매를 멈췄다고 밝혔다[2]. 화제는 네 권역 모두 한계치에 가깝다. 즉, 논란이 널리 퍼졌다는 뜻이지 구찌가 더 매력적이라는 뜻이 아니다. 동남아의 반응 상승은 유효 25.1건에 기댄 값이라 근거가 얇다. 점유 변화도 어제 집계에 빈칸이 있어 비교하기 어렵다. 155건 중 78건은 12월 30일 이전 자료이고, 적어도 19건은 본문을 읽지 못했다.
+상승분은 주로 감성(0.73점)과 반응(0.63점)에서 나왔다 — 유럽은 감성에서만 6.62점을 얻었다. 논란은 유출된 고객 비하 발언과 마몽 가격에 관한 시인에서 시작됐다[18]. 그 논란 속에서도 유럽만 크게 오른 까닭은 권역마다 모인 자료의 구성에서 찾을 수 있다.
 
 ```chart
 type: stack
@@ -70,9 +73,10 @@ series: 긍정 | 중립 | 부정
 동남아 | 0 | 7 | 29
 북미 | 4 | 6 | 37
 유럽 | 0 | 9 | 22
-read: 부정 비율은 동북아가 95%로 가장 높고 유럽이 71%로 가장 낮다. 긍정 자료는 모든 권역을 합쳐 4건이다. 모은 자료가 적은 권역은 하루 사이에도 비율이 크게 바뀔 수 있다.
 note: 자료: GMAI 계산에 쓴 수집 자료
 ```
+
+부정의 비중은 네 권역 가운데 유럽이 가장 낮다. 그렇다고 칭찬이 나온 것은 아니어서, 유럽의 긍정 자료는 한 건도 없다. 유럽의 부정은 63건 중 56건에서 31건 중 22건으로 바뀌었고, 나머지 9건은 중립이다. 다만 어제는 사과와 주가 하락 보도를 부정으로, 오늘은 비슷한 자료 4건을 중립으로 보아 판정 기준 차이(가설)가 섞였을 수 있다. 겹치는 자료도 없어 표본 교체의 영향도 배제할 수 없다. 일부 단골이 구찌를 떠난다는 보도가 나왔고[1], 한 최상위 고객은 구매를 멈췄다고 밝혔다[2]. 화제는 네 권역 모두 한계치에 가깝다. 즉, 논란이 널리 퍼졌다는 뜻이지 구찌가 더 매력적이라는 뜻이 아니다. 동남아의 반응 상승은 유효 25.1건에 기댄 값이라 근거가 얇다. 점유 변화도 어제 집계에 빈칸이 있어 비교하기 어렵다. 155건 중 78건은 12월 30일 이전 자료이고, 적어도 19건은 본문을 읽지 못했다.
 
 ## 3. 내일 볼 것
 
@@ -166,7 +170,7 @@ Today's rise does not prove opinion has turned — global GMAI gained 1.72 to 38
 
 ## 1. Numbers
 
-Only NA fell; all are in caution — Northeast Asia (NEA) 36.79 (+0.32), Southeast Asia (SEA) 36.55 (+1.89), NA 36.43 (-2.87), Europe 43.08 (+7.51).
+Only NA fell; all are in caution — Northeast Asia (NEA) 36.79 (+0.32), Southeast Asia (SEA) 36.55 (+1.89), NA 36.43 (-2.87), Europe 43.08 (+7.51). A one-day gain looks like a rebound, but the last 30 days put it in its place: the score slid from 44.27 on 25 December to 33.23 on the 30th.
 
 ```chart
 type: line
@@ -203,13 +207,14 @@ ref: 50 average
 2026-12-30 | 33.23
 2026-12-31 | 36.71
 2027-01-01 | 38.43
-read: The score that day was 38.43, 13.50 points above the start of the period. The high was 45.35 (12-19) and the low 24.93 (12-03). It was under the average of 50 on every day shown. The score also rises when a controversy gets people talking, so read a rise together with the mood.
 note: Source: our GMAI calculation
 ```
 
+Two days of gains have won back less than half of that slide, and the score has stayed under the average of 50 throughout. It also rises when a controversy gets people talking, so what lifted it matters more than the rise.
+
 ## 2. Drivers
 
-Sentiment added 0.73 points and engagement 0.63 — Europe gained 6.62 on sentiment alone. The controversy concerns leaked remarks disparaging clients and a Marmont pricing admission[18]. European negatives went from 56 of 63 to 22 of 31, the rest neutral. Four apology or share-fall items are neutral today; similar ones were negative yesterday: a possible rating difference (hypothesis). Samples also do not overlap. Some loyal customers are reportedly leaving[1]; one top client paused buying[2]. Buzz is near its ceiling: widely discussed, not better liked. SEA's engagement gain is thin evidence (25.1 effective items). Yesterday's share-of-voice gaps limit comparison. Of 155 items, 78 predate 31 December; at least 19 were partly unread.
+Sentiment added 0.73 points and engagement 0.63 — Europe gained 6.62 on sentiment alone. The controversy concerns leaked remarks disparaging clients and a Marmont pricing admission[18]. Why Europe alone rose sharply shows in the make-up of each region's items.
 
 ```chart
 type: stack
@@ -220,9 +225,10 @@ NEA | 0 | 2 | 39
 SEA | 0 | 7 | 29
 North America | 4 | 6 | 37
 Europe | 0 | 9 | 22
-read: Negative items make up the largest share in NEA (95%) and the smallest in Europe (71%). There are 4 positive items across all regions. A region with few items can swing a lot from day to day.
 note: Source: items collected for the GMAI
 ```
+
+Europe has the smallest share of negative items, yet not one positive item. European negatives went from 56 of 63 to 22 of 31, the rest neutral. Four apology or share-fall items are neutral today; similar ones were negative yesterday: a possible rating difference (hypothesis). Samples also do not overlap. Some loyal customers are reportedly leaving[1]; one top client paused buying[2]. Buzz is near its ceiling: widely discussed, not better liked. SEA's engagement gain is thin evidence (25.1 effective items). Yesterday's share-of-voice gaps limit comparison. Of 155 items, 78 predate 31 December; at least 19 were partly unread.
 
 ## 3. Tomorrow
 

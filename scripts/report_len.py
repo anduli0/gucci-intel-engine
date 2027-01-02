@@ -21,6 +21,7 @@ BUDGET = {
     "index-interpretation": (1200, 230),
     "luxury-brief": (1300, 250),
 }
+PER_CHART = (130, 40)   # extra room for the sentences that tie a chart into the text
 
 
 # (KO characters, EN words, lines) for 주석 / Notes: daily kinds, then every other report.
@@ -61,7 +62,8 @@ def main():
         if not kind:
             print(f"{path}: KO {ko_n} chars / EN {en_n} words (no budget for this kind)")
             continue
-        ko_max, en_max = BUDGET[kind]
+        charts = len(re.findall(r"^```chart", open(path, encoding="utf-8").read().split(MARK)[0], re.M))
+        ko_max, en_max = (b + c * charts for b, c in zip(BUDGET[kind], PER_CHART))
         ok = ko_n <= ko_max and en_n <= en_max
         bad += not ok
         print(f"{path}: KO {ko_n}/{ko_max} chars, EN {en_n}/{en_max} words -> {'OK' if ok else 'OVER'}")

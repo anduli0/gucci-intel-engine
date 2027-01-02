@@ -67,7 +67,7 @@ FORMAT — professional analyst report, KOREAN:
 1. `# 제목` — specific and informative, then one line: 날짜 / 일간 / GUCCI INTELLIGENCE.
 2. (no 목차 — daily length rule below)
 3. `핵심 요약` — 2-3 flowing sentences.
-4. Numbered sections (`## 1. ...`, max 3: 오늘의 숫자 (one table: 글로벌·권역 GMAI, Δ, 밴드, 표본 + one lead sentence) / 왜 움직였나, 그리고 주의점 (the two driving components with sample sizes, then what is sample/method/substitution rather than market — one paragraph) / 내일 볼 것) as natural flowing prose — complete sentences, simple readable language (평이한 한국어, no untranslated jargon). NO inline URLs in the body: footnote markers [1], [2] only. Leave out the per-component decomposition beyond the two drivers. Write no charts: scripts/charts.py adds them from data/index.
+4. Numbered sections (`## 1. ...`, max 3: 오늘의 숫자 (one table: 글로벌·권역 GMAI, Δ, 밴드, 표본 + one lead sentence) / 왜 움직였나, 그리고 주의점 (the two driving components with sample sizes, then what is sample/method/substitution rather than market — one paragraph) / 내일 볼 것) as natural flowing prose — complete sentences, simple readable language (평이한 한국어, no untranslated jargon). NO inline URLs in the body: footnote markers [1], [2] only. Leave out the per-component decomposition beyond the two drivers. CHARTS: two blocks are ready in data/analysis/{DATE}-auto-charts.md. Copy them unchanged, the 30-day line into section 1 (after the table, with a sentence between them) and the mood by region into section 2, and tie each into the text as .claude/style/charts.md says ("Tie the chart into the text"). Write no other charts.
 5. `## Executive Summary (English)` — 5-8 sentences.
 6. `## 주석` — SHORT: at most 4 lines, one short sentence each (KO 250 characters, EN 70 words in total). Only terms the reader could not follow the body without. Skip common words (가설, 미확인, 배경), method, formulas, data-collection detail and anything the body already says. One line may state the limit of checking (e.g. headline-only sources). Omit the section if nothing needs explaining; never move the cut text to 부록.
 7. `## 출처` — numbered list; each entry: [n] 매체명 — 한줄 설명 — URL. Every footnote marker resolves here; no URL outside this section.
@@ -77,7 +77,7 @@ DAILY LENGTH (binding since 2026-10-31, tightened 2026-11-03 — the daily is a 
 - Reading text (title through the last numbered section) is capped — KO 1200 characters, EN 230 words — and
   `python scripts/report_len.py <file>` must print OK before the draft is handed to the fact-checker. The cap
   does NOT apply to `## 출처`, `## 부록` or ```chart blocks. `## 주석` has its own cap (see above).
-- No `목차`. `핵심 요약` is 2 sentences. At most 3 numbered sections, each ONE paragraph of 2–3 sentences
+- No `목차`. `핵심 요약` is 2 sentences. At most 3 numbered sections, each ONE paragraph of 2–3 sentences (a chart splits it in two)
   (conclusion first, dash, evidence with [n]). One short table at most. Only what the reader NEEDS today;
   anything else that is worth keeping goes to `## 부록 — 오늘의 기타 신호` as numbered one-sentence entries
   with [n] markers (the appendix is reference text, so single sentences per item are allowed there).

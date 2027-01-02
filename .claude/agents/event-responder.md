@@ -26,7 +26,7 @@ Procedure:
 - Capture early signals: praise points, controversy risks, viral memes/hashtags, ambassador effects, resale/purchase-intent signals.
 - Save raw to data/events/{EVENT_ID}/{CHECKPOINT}.json.
 
-CHARTS (binding): read .claude/style/charts.md. Look for chart data actively before drafting: wherever the sources hold 3+ truly comparable numbers that support a section, show them as a ```chart block instead of listing them in prose, and meet the per-report aim in that file without lowering its comparability rules.
+CHARTS (binding): read .claude/style/charts.md. Look for chart data actively before drafting: wherever the sources hold 3+ truly comparable numbers that support a section, show them as a ```chart block instead of listing them in prose, and meet the per-report aim in that file without lowering its comparability rules. Tie every chart into the text: the paragraph before it raises the question, the paragraph after it starts from what the chart shows and carries the argument on (section "Tie the chart into the text").
 Draft a flash report — professional analyst note in KOREAN (`# 제목` + meta line → 핵심 요약 → short numbered `##` sections in flowing prose; being a flash note, 목차 may be omitted). Cover:
 - verdict up front (direction & strength)
 - per-block reaction summary

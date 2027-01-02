@@ -8,7 +8,7 @@
 
 ## 1. 오늘의 판정
 
-비판이 네 권역에서 모두 우세하다 — 약 40년 된 고객이 루카 데 메오 케링 CEO가 있는 동안 구찌를 사지 않겠다고 했고[2][3], 서울과 상하이에서 인터뷰한 소비자 한 명씩도 명품업계에 실망이나 불만을 나타냈다[2]. 북미와 유럽에서는 미판매 제품 처분을 향한 비판도 나왔다[4][5]. 다만 처분된 15만 7,000점은 케링 그룹 전체 수치이고, 브랜드별 내역은 나오지 않았다[6].
+비판이 네 권역에서 모두 우세하다 — 그 중심에는 제품보다 경영진의 말이 있다. 이날 모은 자료를 주제별로 나눠 보면 쏠림이 뚜렷하다.
 
 ```chart
 type: bar
@@ -22,9 +22,10 @@ unit: 건
 법과 규제 | 9
 품질 | 6
 디자인과 컬렉션 | 3
-read: '경영진 발언' 얘기가 90건으로 가장 많았다. 주제가 뚜렷한 자료의 60%다. 그다음은 '가격과 값어치' 28건, '실적과 주가' 25건이다. 얼마나 많이 얘기됐는지를 보여 줄 뿐, 좋은 얘기인지 나쁜 얘기인지는 나타내지 않는다.
 note: 자료: 자체 집계, 이날 자료 206건 중 주제가 뚜렷한 150건 기준. 한 건이 여러 주제에 들어갈 수 있다
 ```
+
+주제가 뚜렷한 자료 열 건 가운데 여섯 건이 경영진 발언을 다뤘다. 발언의 여파는 구매 의사로도 이어졌다. 약 40년 된 고객이 루카 데 메오 케링 CEO가 있는 동안 구찌를 사지 않겠다고 했고[2][3], 서울과 상하이에서 인터뷰한 소비자 한 명씩도 명품업계에 실망이나 불만을 나타냈다[2]. 발언보다 얘기된 양은 훨씬 적지만, 북미와 유럽에서는 미판매 제품 처분을 향한 비판도 나왔다[4][5]. 다만 처분된 15만 7,000점은 케링 그룹 전체 수치이고, 브랜드별 내역은 나오지 않았다[6].
 
 ![40년 고객의 구매 거부, 서울·상하이 소비자 한 명씩의 인터뷰, 구찌의 답변(1/1)](https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2027010113391003323fda4f5ab7439122247205.jpg "글로벌이코노믹|https://www.g-enews.com/article/World/2027/01/202701011333581962fda4f5ab74_1")
 
@@ -118,7 +119,7 @@ Apology did not end it: a 1 January Financial Times headline cites experts sayin
 
 ## 1. Verdict
 
-Criticism dominates all four regions: a roughly 40-year client will not buy Gucci while Luca de Meo leads Kering[2][3]; one Seoul and one Shanghai shopper voiced disappointment or discontent with luxury[2]. North America and Europe criticised unsold-goods disposal[4][5], though the 157,000 items are Kering-wide, unsplit by brand[6].
+Criticism dominates all four regions, and it centres on what executives said rather than on the products. Sorting the day's items by topic shows how lopsided the talk is.
 
 ```chart
 type: bar
@@ -132,9 +133,10 @@ Ambassadors and events | 11
 Law and regulation | 9
 Quality | 6
 Design and collections | 3
-read: The topic that came up most was 'Executives' remarks': 90 items, or 60% of those with a clear topic. 'Price and value' (28) and 'Results and shares' (25) follow. It shows how much a topic was discussed, not whether the talk was good or bad.
 note: Source: our own count of the day's items with a clear topic (150 of 206); one item can fall under several
 ```
+
+Six in ten items with a clear topic were about the executives' remarks, and the damage has reached buying intent. A roughly 40-year client will not buy Gucci while Luca de Meo leads Kering[2][3]; one Seoul and one Shanghai shopper voiced disappointment or discontent with luxury[2]. North America and Europe criticised unsold-goods disposal[4][5], though the 157,000 items are Kering-wide, unsplit by brand[6].
 
 ![a 40-year client's refusal to buy, interviews with one shopper each in Seoul and Shanghai, and Gucci's response (1/1)](https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2027010113391003323fda4f5ab7439122247205.jpg "Global Economic (g-enews)|https://www.g-enews.com/article/World/2027/01/202701011333581962fda4f5ab74_1")
 

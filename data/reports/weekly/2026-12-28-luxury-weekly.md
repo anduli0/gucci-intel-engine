@@ -62,7 +62,7 @@ LVMH 진영에서는 1위 브랜드가 중국에서 문턱을 낮출지 논의�
 
 ## 4. 권역 변화
 
-한국은 지난주 '판단 불가'에서 이번 주 '급랭, 단일 출처'로 바뀌었다 — 8개 브랜드 카드결제 추정치는 '10월까지' 19.7% 늘었다가 11월에 1.3%, 12월 둘째 주에 26.8% 줄었다[4]. 둘째 주 결제 건수는 9.3%, 건당 금액은 19.3% 감소했다[4]. 다시 말해 발길이 끊긴 것보다 더 싼 물건을 고른 영향이 컸다. 구찌의 백화점 결제는 이보다 앞서 9월 5.6%, 10월 26.3%, 11월 32.6% 줄어든 것으로 추정된다[5]. 하지만 구찌 수치는 백화점만, 8개 브랜드 합계는 카드결제 전반을 다루고 기사에 구찌는 나오지 않는다. 두 계열을 빼거나 이어 붙여 '구찌가 시장보다 몇 포인트 더 빠졌다'고 말할 수는 없다. 확실한 것은 구찌의 감소가 12월 급락 이전에 시작됐고, 새해 한국 수요의 출발점이 낮다는 점이다.
+한국은 지난주 '판단 불가'에서 이번 주 '급랭, 단일 출처'로 바뀌었다 — 8개 브랜드 카드결제 추정치는 '10월까지' 19.7% 늘었다가 11월에 1.3%, 12월 둘째 주에 26.8% 줄었다[4]. 둘째 주 결제 건수는 9.3%, 건당 금액은 19.3% 감소했다[4]. 다시 말해 발길이 끊긴 것보다 더 싼 물건을 고른 영향이 컸다. 다만 그 타격이 모든 브랜드에 고르게 간 것은 아니다.
 
 ```chart
 type: bar
@@ -76,9 +76,10 @@ unit: %
 까르띠에 | -20.1
 반클리프 | -17.2
 샤넬 | -10.9
-read: 여덟 브랜드가 모두 줄었다. 패딩으로 알려진 캐나다구스와 몽클레르의 낙폭이 가장 컸고, 샤넬이 가장 작았다. 같은 명품이라도 브랜드마다 타격이 크게 달랐다는 뜻이다.
 note: 한경에이셀 추정, 전년 대비. 브랜드별 비교 기간은 기사에 분명하지 않다 [4]
 ```
+
+여덟 브랜드가 모두 줄었지만, 패딩으로 알려진 캐나다구스와 몽클레르는 40% 넘게 줄고 샤넬은 10%대 감소에 그쳤다[4]. 구찌는 이 여덟 곳에 들지 않아 따로 추정한 값을 보아야 한다. 구찌의 백화점 결제는 이보다 앞서 9월 5.6%, 10월 26.3%, 11월 32.6% 줄어든 것으로 추정된다[5]. 하지만 구찌 수치는 백화점만, 8개 브랜드 합계는 카드결제 전반을 다룬다. 두 계열을 빼거나 이어 붙여 '구찌가 시장보다 몇 포인트 더 빠졌다'고 말할 수는 없다. 확실한 것은 구찌의 감소가 12월 급락 이전에 시작됐고, 새해 한국 수요의 출발점이 낮다는 점이다.
 
 ![한경에이셀 8개 명품 브랜드 카드결제 추정(12월 23일)](https://img.hankyung.com/photo/202612/02.46663681.1.jpg "한국경제|https://www.hankyung.com/article/202612225533i")
 
@@ -276,7 +277,7 @@ Leather goods and ready-to-wear are the heaviest calls because they are Gucci's 
 
 ## 4. Regional shifts
 
-Korea moves from "cannot be judged" last week to "cooling sharply, single source" — estimated card spending on eight brands was up 19.7% "through October", then down 1.3% in November and down 26.8% in the second week of December [4]. In that week transactions fell 9.3% and the average ticket fell 19.3% [4]. Put differently, trading down did more damage than lost traffic. Gucci's department-store card spend had already been falling, by an estimated 5.6% in September, 26.3% in October and 32.6% in November [5]. But the Gucci figures cover department stores only, the eight-brand total covers card payments more broadly, and the article does not mention Gucci. The two series cannot be subtracted or joined to say that Gucci fell so many points more than the market. What is certain is that Gucci's decline began before December's drop and that Korean demand starts the new year from a low base.
+Korea moves from "cannot be judged" last week to "cooling sharply, single source" — estimated card spending on eight brands was up 19.7% "through October", then down 1.3% in November and down 26.8% in the second week of December [4]. In that week transactions fell 9.3% and the average ticket fell 19.3% [4]. Put differently, trading down did more damage than lost traffic. The damage was not spread evenly, though.
 
 ```chart
 type: bar
@@ -290,9 +291,10 @@ Tiffany | -25.9
 Cartier | -20.1
 Van Cleef | -17.2
 Chanel | -10.9
-read: All eight brands fell. Canada Goose and Moncler, best known for down jackets, fell the most and Chanel the least. The hit varied widely from brand to brand.
 note: Hankyung Aicel estimates, year on year. The article does not make the comparison period for each brand clear [4]
 ```
+
+All eight brands fell, but Canada Goose and Moncler, best known for down jackets, lost more than 40% while Chanel lost about 11% [4]. Gucci is not among the eight, so it has to be read from a separate estimate. Gucci's department-store card spend had already been falling, by an estimated 5.6% in September, 26.3% in October and 32.6% in November [5]. But the Gucci figures cover department stores only, the eight-brand total covers card payments more broadly. The two series cannot be subtracted or joined to say that Gucci fell so many points more than the market. What is certain is that Gucci's decline began before December's drop and that Korean demand starts the new year from a low base.
 
 ![Hankyung Aicel card-spend estimates for eight luxury brands (Dec 23)](https://img.hankyung.com/photo/202612/02.46663681.1.jpg "Hankyung|https://www.hankyung.com/article/202612225533i")
 
