@@ -231,6 +231,8 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .repview .l1{display:block;padding-left:1.2em}
 .repview .l2{display:block;padding-left:2.4em;color:#cfc8b8}
 .repview p{margin:8px 0}
+.sharebtn{float:right;width:40px;height:40px;margin:0 0 8px 12px;display:flex;align-items:center;justify-content:center;background:var(--panel2);border:1px solid var(--gold-dim);border-radius:50%;color:var(--gold);cursor:pointer}
+.sharebtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 /* run tab */
 .runbtns{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
 .authbar{background:#33200f;border:1px solid #7a5a2a;border-radius:10px;padding:13px 16px;margin-bottom:14px;font-size:13px;line-height:1.9;color:#e0b878}
@@ -409,7 +411,7 @@ body.ro .robadge{display:inline-block}
   if(!p.endsWith('/') && !p.split('/').pop().includes('.')) location.replace(p+'/'+location.search+location.hash);
 })();
 const $ = id => document.getElementById(id);
-let LANG = localStorage.getItem('gi-lang') || 'ko';
+let LANG = new URLSearchParams(location.search).get('lang')==='en' ? 'en' : localStorage.getItem('gi-lang') || 'ko';
 const LINE_COLORS = {GLOBAL:'#c9a24b', NEA:'#7fa8d6', SEA:'#3ba272', NA:'#d05555', EU:'#b58fd6'};
 const BAND_COLORS = {'강한 매력':'#3ba272','우호':'#5f9c7a','중립':'#c9a24b','주의':'#d0a04a','경고':'#d05555'};
 let curTab='dash', pollTimer=null, curReport=null, luxData=null, luxSel=null, uiMtime=null;
@@ -455,7 +457,7 @@ const STR = {
       '주의_down':'부정 신호 누적 — 원인 점검 전 대형 집행은 보류 권장.',
       '경고_up':'경고 구간 — 반등 신호가 있어도 평판 리스크 대응이 최우선.',
       '경고_down':'평판 리스크 구간 — 즉시 이벤트 대응 실행 권장.'},
-    back:'← 목록으로',
+    back:'← 목록으로', share:'공유', shareCopied:'링크 복사됨',
     footOwner:'본 시스템과 모든 리포트·지수·데이터·분석물의 소유권은 MINKYU AN과 MIRU KIM에게 있음.<br>ⓒ 2026 MINKYU AN &amp; MIRU KIM. All Rights Reserved. 무단 복제·전재·재배포 금지.',
     upd:'업데이트',
     sovEvBtn:'집계 근거 보기', sovEvHide:'집계 근거 닫기',
@@ -540,7 +542,7 @@ const STR = {
       '주의_down':'Negative signals accumulating — hold major spend until causes are checked.',
       '경고_up':'Alert band — reputation-risk response still comes first despite the bounce.',
       '경고_down':'Reputation-risk zone — run Event Response immediately.'},
-    back:'← Back to list',
+    back:'← Back to list', share:'Share', shareCopied:'Link copied',
     footOwner:'This system and all reports, indices, data and analysis herein are the property of MINKYU AN and MIRU KIM.<br>ⓒ 2026 MINKYU AN &amp; MIRU KIM. All Rights Reserved. Unauthorized reproduction or redistribution prohibited.',
     upd:'UPDATED',
     sovEvBtn:'Show counting evidence', sovEvHide:'Hide counting evidence',
@@ -907,7 +909,7 @@ async function openDoc(path, bodyId, backFn){
   DOC_LOCK[bodyId]=true; // set synchronously, before any await
   const d=await getReport(path);
   const back=`<button class="ghost" style="margin-bottom:12px" id="docBack">${t().back}</button>`;
-  $(bodyId).innerHTML = back + `<div class="repview" style="max-height:none">${d.error?`<div class="empty">${esc(d.error)}</div>`:renderMd(d.content)}</div>`;
+  $(bodyId).innerHTML = back + `<div class="repview" style="max-height:none">${d.error?`<div class="empty">${esc(d.error)}</div>`:shareBtn(path)+renderMd(d.content)}</div>`;
   $('docBack').onclick=()=>{ DOC_LOCK[bodyId]=false; backFn(); };
   window.scrollTo(0,0);
 }
@@ -1346,13 +1348,41 @@ async function openReport(p){
   if(mobile && repOpen){ repOpen.clear(); renderRepList(); }
   const d=await getReport(p);
   const rv=$('repview');
-  rv.innerHTML = d.error ? `<div class="empty">${esc(d.error)}</div>` : renderMd(d.content);
+  rv.innerHTML = d.error ? `<div class="empty">${esc(d.error)}</div>` : shareBtn(p)+renderMd(d.content);
   rv.scrollTop=0;
   if(mobile){
     const box = rv.closest('.xm-canewrap') || rv;
     requestAnimationFrame(()=>box.scrollIntoView({behavior:'smooth', block:'start'}));
   }
   loadReports();
+}
+/* ---------- share ---------- */
+const ICON_SHARE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M6 11H5v10h14V11h-1"/></svg>';
+const ICON_CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+function shareBtn(path){
+  return `<button class="sharebtn" aria-label="${t().share}" title="${t().share}" onclick="shareReport(this,'${path}')">${ICON_SHARE}</button>`;
+}
+// Opens the phone's own share sheet (KakaoTalk, mail, messages...). The link sits
+// inside the text because some apps keep only one of the two when both are passed.
+// Browsers without a share sheet copy the same text instead.
+async function shareReport(btn, path){
+  const title=btn.parentElement.querySelector('h1m')?.textContent || document.title;
+  const text=title+'\n'+location.origin+location.pathname+'?r='+path+(LANG==='en'?'&lang=en':'');
+  if(navigator.share){
+    try{ await navigator.share({title, text}); return; }
+    catch(e){ if(e.name==='AbortError') return; } // closed by the user
+  }
+  await navigator.clipboard.writeText(text);
+  btn.innerHTML=ICON_CHECK; btn.title=t().shareCopied; btn.setAttribute('aria-label', t().shareCopied);
+  setTimeout(()=>{ btn.innerHTML=ICON_SHARE; btn.title=t().share; btn.setAttribute('aria-label', t().share); }, 2000);
+}
+// A shared link (?r=daily/....md) opens that report directly.
+function openShared(){
+  const p=new URLSearchParams(location.search).get('r')||'';
+  if(!/^(daily|weekly|special|events|cd)\/[\w.-]+\.md$/.test(p)) return;
+  const day=p.match(/\d{4}-\d{2}-\d{2}/);
+  repOpen=new Set(day?[day[0]]:[]);
+  openFromDash(p);
 }
 function renderMd(text){
   const lines=text.split(/\r?\n/); let out=[],tbl=[],para=[];
@@ -1479,7 +1509,7 @@ async function pollRun(){
   pollTimer=setTimeout(pollRun, st.running?4000:(curTab==='run'?15000:60000));
 }
 function refreshAll(){ REP_CACHE.clear(); loadDash(); if(curTab==='rep')loadReports(); if(curTab==='sp')loadSpecial(); if(curTab==='news')loadNews(); if(curTab==='lux')loadLux(); if(curTab==='prod')loadProd(); if(curTab==='cal')loadCal(); if(curTab==='amb')loadAmb(); if(curTab==='cd')loadCd(); if(curTab==='guide')renderGuide(); pollRun(); }
-applyChrome(); renderGuide(); loadDash(); pollRun();
+applyChrome(); renderGuide(); loadDash(); pollRun(); openShared();
 
 </script>
 <script src="xmas/xmas.js"></script>
