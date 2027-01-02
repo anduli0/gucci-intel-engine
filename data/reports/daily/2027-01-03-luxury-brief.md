@@ -14,9 +14,7 @@
 
 ## 2. 핵심 3건
 
-연말연시에 나온 변수는 중고값과 중국 세금, 지배구조다 — 첫째, 디올은 중고값이 내렸는데도 거래는 늘었다[1]. 싼값에 수요가 붙었는지 매물이 늘었는지는 미확인이며, 중고값을 꾸준히 지킨 샤넬은 새 제품 가격을 납득시키기가 더 쉽다(가설). 둘째, 중국은 1월 1일부터 귀금속·보석 소비세를 소매 단계에서 걷고[2], 금·은·백금·다이아몬드를 뺀 기타 귀중 장신구의 세율을 10%에서 5%로 낮췄다[2][3]. 유색석 주얼리에는 유리할 수 있지만(가설), 이미 과세된 재고도 3월 1일부터는 팔 때 세금을 내야 해[2] 재고가 많은 업체는 부담이 커진다(가설). 셋째, LVMH와 에르메스 상속인 니콜라 퓌에슈가 주식 분쟁을 끝내기로 합의했다[4]. LVMH는 140억 유로가 넘는 청구 부담을 덜었지만[4], 금액 조건은 공개되지 않았고 프랑스 형사 수사는 계속된다[5]. 한편 케링 주가는 12월 30일 약 10년 만에 가장 낮은 수준으로 마감했으나, 데 메오 CEO 발언 논란이 차지하는 몫은 알 수 없다[18].
-
-![LVMH와 에르메스 상속인 퓌에슈의 합의(12월 31일)](https://r.fashionunited.com/dmZ90mjya2kJEOT1kwrYXjhY99k8f4RxNeLKZ6cYd5Q/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTEvMTYvdXRjLWx1eHVyeS13aW5nLTMtOHZhajducTAtMjAyNi0xMS0xNi5qcGVn.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-and-hermes-heir-nicolas-puech-end-14-billion-euro-legal-dispute/2026123176507")
+연말연시에 나온 변수는 중고값과 중국 세금, 지배구조다 — 첫째, 디올은 중고값이 내렸는데도 거래는 늘었다[1]. 다른 브랜드와 견주어 보아도 늘어난 폭이 작지 않다.
 
 ```chart
 type: bar
@@ -28,9 +26,12 @@ unit: %
 에르메스 | 17
 샤넬 | 13
 루이 비통 | 10
-read: 중고값이 내린 디올의 거래 증가율은 값을 지킨 샤넬의 두 배다. 값이 내렸다고 해서 거래까지 줄지는 않았다는 뜻이다. 다만 파는 사람이 늘어난 결과일 수도 있다.
 note: 번개장터, 2026년 1~11월을 2024년 같은 기간과 비교. 기사는 '거래'가 건수인지 금액인지 밝히지 않았다 [1]
 ```
+
+중고값이 내린 디올의 거래 증가율(26%)은 값을 지킨 샤넬(13%)의 두 배다[1]. 싼값에 수요가 붙었는지 매물이 늘었는지는 미확인이며, 중고값을 꾸준히 지킨 샤넬은 새 제품 가격을 납득시키기가 더 쉽다(가설). 중고시장 밖에서는 세금과 지배구조가 움직였다. 둘째, 중국은 1월 1일부터 귀금속·보석 소비세를 소매 단계에서 걷고[2], 금·은·백금·다이아몬드를 뺀 기타 귀중 장신구의 세율을 10%에서 5%로 낮췄다[2][3]. 유색석 주얼리에는 유리할 수 있지만(가설), 이미 과세된 재고도 3월 1일부터는 팔 때 세금을 내야 해[2] 재고가 많은 업체는 부담이 커진다(가설). 셋째, LVMH와 에르메스 상속인 니콜라 퓌에슈가 주식 분쟁을 끝내기로 합의했다[4]. LVMH는 140억 유로가 넘는 청구 부담을 덜었지만[4], 금액 조건은 공개되지 않았고 프랑스 형사 수사는 계속된다[5]. 한편 케링 주가는 12월 30일 약 10년 만에 가장 낮은 수준으로 마감했으나, 데 메오 CEO 발언 논란이 차지하는 몫은 알 수 없다[18].
+
+![LVMH와 에르메스 상속인 퓌에슈의 합의(12월 31일)](https://r.fashionunited.com/dmZ90mjya2kJEOT1kwrYXjhY99k8f4RxNeLKZ6cYd5Q/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTEvMTYvdXRjLWx1eHVyeS13aW5nLTMtOHZhajducTAtMjAyNi0xMS0xNi5qcGVn.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-and-hermes-heir-nicolas-puech-end-14-billion-euro-legal-dispute/2026123176507")
 
 ## 3. 떠오르는 플레이어와 워치리스트
 
@@ -203,9 +204,7 @@ On Bunjang, the Lady Dior fell from KRW 3.5 million to 2.8 million, while Chanel
 
 ## 2. Three key items
 
-First, Dior transactions still rose[1]; Chanel's steadier resale may make new prices easier to justify (hypothesis). Second, China has taxed precious jewelry at retail since January 1[2], cutting the rate on other precious jewelry from 10% to 5%[2][3]. Already-taxed stock is taxed again at sale from March 1[2]. Coloured stones may gain; big inventories may suffer (hypotheses). Third, LVMH and Hermès heir Puech agreed to end a dispute, relieving LVMH of a claim above EUR 14 billion[4]; a French criminal investigation continues[5]. Kering shares hit a roughly ten-year closing low on December 30; the CEO remarks controversy's share is unknown[18].
-
-![Settlement between LVMH and Hermès heir Puech (December 31)](https://r.fashionunited.com/dmZ90mjya2kJEOT1kwrYXjhY99k8f4RxNeLKZ6cYd5Q/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTEvMTYvdXRjLWx1eHVyeS13aW5nLTMtOHZhajducTAtMjAyNi0xMS0xNi5qcGVn.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-and-hermes-heir-nicolas-puech-end-14-billion-euro-legal-dispute/2026123176507")
+First, Dior transactions rose even as its resale value fell[1], and not by little compared with other brands.
 
 ```chart
 type: bar
@@ -217,9 +216,12 @@ Saint Laurent | 33
 Hermès | 17
 Chanel | 13
 Louis Vuitton | 10
-read: Dior, whose resale value fell, grew transactions at twice the rate of Chanel, which held its value. A lower value did not mean fewer transactions. It may also reflect more people selling.
 note: Bunjang, January–November 2026 against the same period of 2024. The article does not say whether "transactions" means count or value [1]
 ```
+
+Dior's growth of 26% is twice that of Chanel (13%), which held its value[1]; whether cheaper bags drew buyers or more people sold is unverified. Chanel's steadier resale may make new prices easier to justify (hypothesis). Second, China has taxed precious jewelry at retail since January 1[2], cutting the rate on other precious jewelry from 10% to 5%[2][3]. Already-taxed stock is taxed again at sale from March 1[2]. Coloured stones may gain; big inventories may suffer (hypotheses). Third, LVMH and Hermès heir Puech agreed to end a dispute, relieving LVMH of a claim above EUR 14 billion[4]; a French criminal investigation continues[5]. Kering shares hit a roughly ten-year closing low on December 30; the CEO remarks controversy's share is unknown[18].
+
+![Settlement between LVMH and Hermès heir Puech (December 31)](https://r.fashionunited.com/dmZ90mjya2kJEOT1kwrYXjhY99k8f4RxNeLKZ6cYd5Q/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTEvMTYvdXRjLWx1eHVyeS13aW5nLTMtOHZhajducTAtMjAyNi0xMS0xNi5qcGVn.jpeg "FashionUnited (AFP)|https://fashionunited.com/news/business/lvmh-and-hermes-heir-nicolas-puech-end-14-billion-euro-legal-dispute/2026123176507")
 
 ## 3. Rising players and watchlist
 

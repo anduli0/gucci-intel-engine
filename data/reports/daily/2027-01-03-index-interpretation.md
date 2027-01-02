@@ -8,7 +8,7 @@
 
 ## 1. 오늘의 숫자
 
-뚜렷하게 움직인 권역도, 확실히 앞선 권역도 없다 — 유럽의 -7.86점도 이틀치 오차를 합치면 그 안이고, 권역 간 격차도 오차보다 작다. 다만 글로벌 점수는 12월 30일(43.66점)보다 아직 9.20점 낮다.
+뚜렷하게 움직인 권역도, 확실히 앞선 권역도 없다 — 유럽의 -7.86점도 이틀치 오차를 합치면 그 안이고, 권역 간 격차도 오차보다 작다.
 
 | 권역 | GMAI(오차) | 변화 폭 | 긍정·중립·부정(건) |
 |---|---|---|---|
@@ -17,6 +17,8 @@
 | 동남아 | 32.78(±4.66) | +2.33 | 0·6·36 |
 | 북미 | 34.97(±4.39) | +3.27 | 2·14·34 |
 | 유럽 | 35.90(±6.10) | -7.86 | 1·12·28 |
+
+어제와 같다고 해서 안심할 자리는 아니다. 글로벌 점수는 12월 30일(43.66점)보다 아직 9.20점 낮고, 한 달로 넓혀 보면 얼마나 낮은 자리인지 드러난다.
 
 ```chart
 type: line
@@ -53,13 +55,14 @@ ref: 50 보통
 2027-01-01 | 31.98
 2027-01-02 | 34.51
 2027-01-03 | 34.46
-read: 이날 점수는 34.46점으로 기간 첫날보다 9.92점 낮다. 가장 높았던 날은 12월 14일(50.38점), 가장 낮았던 날은 12월 31일(30.21점)이다. 30일 가운데 29일은 보통 수준인 50점을 밑돌았다. 하루 점수의 오차가 ±2.5점쯤이므로 그보다 작은 움직임은 의미를 두기 어렵다.
 note: 자료: 자체 계산한 GMAI
 ```
 
+12월 14일 50.38점으로 보통 수준을 한 번 넘었던 점수는 12월 31일 30.21점까지 떨어졌다. 그 뒤 조금 올랐을 뿐 떨어지기 전 수준에는 못 미친다. 그렇다면 무엇이 점수를 누르고 있는지 보아야 한다.
+
 ## 2. 왜 제자리인가, 그리고 주의점
 
-점수를 누르는 것은 감성과 화제다 — 0.5가 균형인데 감성은 0.19~0.24, 화제는 0.21~0.29다. 즉, 말은 많은데 대부분 나쁜 말이라는 뜻이다. 케링 최고경영자가 고객을 젖소에 빗댄 뒤[1] 비판은 제품 품질로도 번졌다[2]. 다만 유출 영상 속 벨레티니 구찌 최고경영자의 가격 발언은 관행을 비판한 것이라는 이용자 반론도 있다[3]. 유럽은 부정이 20건에서 28건으로 늘었지만, 41건 중 22건이 제목만 본 기사·포럼 글이다. 기사 점유는 19개 브랜드 중 세 권역에서 1위, 북미에서 5위다. 하지만 이를 호감으로 읽으면 안 된다. 부정 기사도 함께 세며, 발렌티노와 셀린느에는 이름만 같은 기사가 섞여 순위도 정확하지 않다. 어제 보고서의 39.34점은 옛 방식의 값이고, 새 방식으로 다시 계산하면 34.51점이다.
+점수를 누르는 것은 감성과 화제다 — 0.5가 균형인데 감성은 0.19~0.24, 화제는 0.21~0.29다. 즉, 말은 많은데 대부분 나쁜 말이라는 뜻이다. 이날 모은 자료를 권역별로 나눠 보아도 사정은 어디나 비슷하다.
 
 ```chart
 type: stack
@@ -70,9 +73,10 @@ series: 긍정 | 중립 | 부정
 동남아 | 0 | 6 | 36
 북미 | 2 | 14 | 34
 유럽 | 1 | 12 | 28
-read: 부정 비율은 동북아가 87%로 가장 높고 북미가 68%로 가장 낮다. 긍정 자료는 모든 권역을 합쳐 4건이다. 모은 자료가 적은 권역은 하루 사이에도 비율이 크게 바뀔 수 있다.
 note: 자료: GMAI 계산에 쓴 수집 자료
 ```
+
+네 권역 모두 부정이 절반을 훌쩍 넘고, 긍정은 다 합쳐 4건뿐이다. 이렇게 부정이 많은 배경에는 경영진의 발언이 있다. 케링 최고경영자가 고객을 젖소에 빗댄 뒤[1] 비판은 제품 품질로도 번졌다[2]. 다만 유출 영상 속 벨레티니 구찌 최고경영자의 가격 발언은 관행을 비판한 것이라는 이용자 반론도 있다[3]. 유럽은 부정이 20건에서 28건으로 늘었지만, 41건 중 22건이 제목만 본 기사·포럼 글이다. 기사 점유는 19개 브랜드 중 세 권역에서 1위, 북미에서 5위다. 하지만 이를 호감으로 읽으면 안 된다. 부정 기사도 함께 세며, 발렌티노와 셀린느에는 이름만 같은 기사가 섞여 순위도 정확하지 않다. 어제 보고서의 39.34점은 옛 방식의 값이고, 새 방식으로 다시 계산하면 34.51점이다.
 
 ## 3. 내일 볼 것
 
@@ -124,7 +128,7 @@ Gucci's grade stays poor and is effectively unchanged — global GMAI is 34.46 (
 
 ## 1. Numbers
 
-No region clearly moved or leads — changes sit inside two days' combined error, gaps inside today's (margins: Appendix): Northeast Asia (NEA) 33.53 (+3.02), Southeast Asia (SEA) 32.78 (+2.33), North America (NA) 34.97 (+3.27), Europe 35.90 (-7.86). Global is still 9.20 below 30 December (43.66).
+No region clearly moved or leads — changes sit inside two days' combined error, gaps inside today's (margins: Appendix): Northeast Asia (NEA) 33.53 (+3.02), Southeast Asia (SEA) 32.78 (+2.33), North America (NA) 34.97 (+3.27), Europe 35.90 (-7.86). Flat is not reassuring, though: global is still 9.20 below 30 December (43.66), and a month's view shows how low that is.
 
 ```chart
 type: line
@@ -161,13 +165,14 @@ ref: 50 average
 2027-01-01 | 31.98
 2027-01-02 | 34.51
 2027-01-03 | 34.46
-read: The score that day was 34.46, 9.92 points below the start of the period. The high was 50.38 (12-14) and the low 30.21 (12-31). It was under the average of 50 on 29 of 30 days. The daily error is about ±2.5 points, so smaller moves mean little.
 note: Source: our GMAI calculation
 ```
 
+The score passed the average of 50 once, at 50.38 on 14 December, then fell to 30.21 on the 31st and has recovered only a little since. The question is what holds it down.
+
 ## 2. Drivers
 
-Sentiment (0.19-0.24) and buzz (0.21-0.29) depress the score; 0.5 is balanced, so talk is plentiful but mostly bad. After Kering's CEO likened clients to cows[1], criticism reached product quality[2], though one user says Gucci CEO Bellettini's leaked pricing remark criticised the practice[3]. Europe's negatives rose from 20 to 28, but 22 of 41 items were headline-only articles or threads. Gucci's news share ranks first of 19 houses in three regions, fifth in NA; this is not goodwill: negative articles count, and namesakes in Valentino and Celine make ranks inexact. Yesterday's 39.34 was the old method; re-scored, it is 34.51.
+Sentiment (0.19-0.24) and buzz (0.21-0.29) depress the score; 0.5 is balanced, so talk is plentiful but mostly bad. Split by region, the day's items look much the same everywhere.
 
 ```chart
 type: stack
@@ -178,9 +183,10 @@ NEA | 1 | 11 | 83
 SEA | 0 | 6 | 36
 North America | 2 | 14 | 34
 Europe | 1 | 12 | 28
-read: Negative items make up the largest share in NEA (87%) and the smallest in North America (68%). There are 4 positive items across all regions. A region with few items can swing a lot from day to day.
 note: Source: items collected for the GMAI
 ```
+
+Negatives are well over half in every region, and only 4 items in all are positive. Behind them are the executives' remarks. After Kering's CEO likened clients to cows[1], criticism reached product quality[2], though one user says Gucci CEO Bellettini's leaked pricing remark criticised the practice[3]. Europe's negatives rose from 20 to 28, but 22 of 41 items were headline-only articles or threads. Gucci's news share ranks first of 19 houses in three regions, fifth in NA; this is not goodwill: negative articles count, and namesakes in Valentino and Celine make ranks inexact. Yesterday's 39.34 was the old method; re-scored, it is 34.51.
 
 ## 3. Tomorrow
 
