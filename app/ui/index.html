@@ -209,6 +209,7 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .sechead{font-size:14px;color:var(--gold);letter-spacing:.08em;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:7px;margin-bottom:4px}
 .secnote{font-size:12px;color:var(--ink-dim);margin-bottom:12px}
 .replist .item{padding:9px 10px 9px 16px;border-radius:7px;cursor:pointer;margin-bottom:2px;text-align:left}
+.replist .repbar{display:none}
 .replist .item:hover{background:var(--panel2)}
 .replist .item.on{background:var(--panel2);border-left:2px solid var(--gold)}
 .replist .cat{font-size:10px;color:var(--gold-dim);letter-spacing:.1em}
@@ -267,8 +268,11 @@ body.ro .robadge{display:inline-block}
   .cards,.gcards,.prevs,.runbtns,.pgrid{grid-template-columns:1fr}
   .card .big{font-size:36px}
   .replist{max-height:300px;scroll-margin-top:8px}
-  .repview{max-height:80vh;scroll-margin-top:8px}
-  .xm-canewrap{scroll-margin-top:8px}
+  .replist .repbar{display:flex;width:100%;min-height:40px;align-items:center;gap:8px;padding:6px 10px;background:none;border:0;color:var(--gold);font:inherit;font-size:13px;text-align:left;cursor:pointer}
+  .replist .repbar .now{flex:1;min-width:0;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .replist .repbar .arr{color:var(--gold-dim);font-size:11px}
+  .replist.folded>:not(.repbar){display:none}
+  .repview{max-height:80vh}
   .repview{padding:16px 14px;font-size:13px;overflow-x:auto}
   .repview figure.mdfig img{max-height:60vh}
   table.gt td,table.gt th{padding:5px 7px;font-size:11px}
@@ -459,7 +463,7 @@ const STR = {
       '주의_down':'부정 신호 누적 — 원인 점검 전 대형 집행은 보류 권장.',
       '경고_up':'경고 구간 — 반등 신호가 있어도 평판 리스크 대응이 최우선.',
       '경고_down':'평판 리스크 구간 — 즉시 이벤트 대응 실행 권장.'},
-    back:'← 목록으로', share:'공유', shareCopied:'링크 복사됨',
+    back:'← 목록으로', share:'공유', repList:'목록', shareCopied:'링크 복사됨',
     footOwner:'본 시스템과 모든 리포트·지수·데이터·분석물의 소유권은 MINKYU AN과 MIRU KIM에게 있음.<br>ⓒ 2026 MINKYU AN &amp; MIRU KIM. All Rights Reserved. 무단 복제·전재·재배포 금지.',
     upd:'업데이트',
     sovEvBtn:'집계 근거 보기', sovEvHide:'집계 근거 닫기',
@@ -544,7 +548,7 @@ const STR = {
       '주의_down':'Negative signals accumulating — hold major spend until causes are checked.',
       '경고_up':'Alert band — reputation-risk response still comes first despite the bounce.',
       '경고_down':'Reputation-risk zone — run Event Response immediately.'},
-    back:'← Back to list', share:'Share', shareCopied:'Link copied',
+    back:'← Back to list', share:'Share', repList:'List', shareCopied:'Link copied',
     footOwner:'This system and all reports, indices, data and analysis herein are the property of MINKYU AN and MIRU KIM.<br>ⓒ 2026 MINKYU AN &amp; MIRU KIM. All Rights Reserved. Unauthorized reproduction or redistribution prohibited.',
     upd:'UPDATED',
     sovEvBtn:'Show counting evidence', sovEvHide:'Hide counting evidence',
@@ -1299,7 +1303,16 @@ const GUIDE_EN = `
 
 /* ---------- reports ---------- */
 const REP_KIND_ORDER=['gucci-business-review','index-interpretation','luxury-brief'];
-let repCache=null, repOpen=null;
+let repCache=null, repOpen=null, repFold=false;
+function toggleRepFold(){ repFold=!repFold; renderRepList(); }
+// Phones: while a report is open the list folds into this one bar; tap to unfold.
+function repBar(reps){
+  const r=reps.find(x=>x.path===curReport);
+  if(!r) return '';
+  const kind=repKindOf(r.name), day=(r.name.match(/^\d{4}-\d{2}-\d{2}/)||[''])[0];
+  return `<button class="repbar" aria-expanded="${!repFold}" onclick="toggleRepFold()"><span>${t().repList}</span>`+
+    `<span class="now">${day} ${kind?t().repKinds[kind]:esc(r.name)}</span><span class="arr">${repFold?'▼':'▲'}</span></button>`;
+}
 function repKindOf(name){
   const rest=name.replace(/^\d{4}-\d{2}-\d{2}-?/,'');
   for(const k of Object.keys(t().repKinds)) if(rest===k||rest.endsWith(k)) return k;
@@ -1322,7 +1335,9 @@ function renderRepList(){
   }
   const dates=Object.keys(groups).sort().reverse();
   if(!repOpen) repOpen=new Set(dates.slice(0,1)); // latest date open by default
-  $('replist').innerHTML=dates.map(date=>{
+  const bar=repBar(reps);
+  $('replist').classList.toggle('folded', !!bar && repFold);
+  $('replist').innerHTML=bar+dates.map(date=>{
     const open=repOpen.has(date);
     const items=groups[date].slice().sort((a,b)=>{
       const ka=REP_KIND_ORDER.indexOf(repKindOf(a.name)), kb=REP_KIND_ORDER.indexOf(repKindOf(b.name));
@@ -1347,17 +1362,15 @@ async function loadReports(){
 async function openReport(p){
   curReport=p;
   const mobile = window.matchMedia('(max-width:640px)').matches;
-  // Mobile: collapse the accordion to date rows so the report gets the screen;
-  // the compact list stays above it, so scrolling back up never overlaps.
-  if(mobile && repOpen){ repOpen.clear(); renderRepList(); }
+  repFold=true;
+  if(repCache) renderRepList();
   const d=await getReport(p);
   const rv=$('repview');
   rv.innerHTML = d.error ? `<div class="empty">${esc(d.error)}</div>` : shareBtn(p)+renderMd(d.content);
   watchFit(rv);
   rv.scrollTop=0;
   if(mobile){
-    const box = rv.closest('.xm-canewrap') || rv;
-    requestAnimationFrame(()=>box.scrollIntoView({behavior:'smooth', block:'start'}));
+    requestAnimationFrame(()=>$('replist').scrollIntoView({behavior:'smooth', block:'start'}));
   }
   loadReports();
 }
