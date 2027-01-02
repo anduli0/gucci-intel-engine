@@ -8,7 +8,8 @@ edition gave 83 Gucci articles where day-sized queries found 328. One rule for e
     and split a full pair into single days.
 (Date queries alone are no substitute for step 1: for small brands they miss articles that step 1 returns.)
 Titles accumulate in data/sov_articles/store.json; the count is the number of distinct titles dated inside
-the 7 days per brand per block, so an article seen on an earlier run still counts.
+the 7 days per brand per block, so an article seen on an earlier run still counts. Titles about a
+namesake (Celine Dion, Valentino Rossi, towns called Saint-Laurent, ...) are left out: see NOT_BRAND.
 
 Usage: python scripts/collect_sov.py [YYYY-MM-DD]  -> data/sov/<date>.json
 """
@@ -50,6 +51,25 @@ def local_alias(aliases, hl):
         if rx.search(a) and not (hl == "zh-HK" and SCRIPT["ja"].search(a)):
             return a
     return None
+
+
+# Same name, not the house: people, places, teams, films. Checked against the title, seen in the feeds of 2027-01-02.
+NOT_BRAND = {b: re.compile(rx, re.I) for b, rx in {
+    "Gucci": r"gucci mane|구찌 ?메인|グッチ・メイン",
+    "Celine": r"dion\b|디옹|디온|ディオン|迪翁|迪昂|ดิออน|marcoux|star academy",
+    "Valentino": r"rossi\b|로시|ロッシ|羅西|罗西|รอสซี|moto ?gp|vr46|marquez|márquez|lorenzo|yamaha|rudolph|rodolfo|"
+                 r"san valentino|(castello|parco) del valentino| vs ",
+    "Saint Laurent": r"^(?!.*yves).*saint-laurent|fleuve|(boulevard|ville|rue) saint laurent",
+    "Armani": r"olimpia|euroleague|eurolega|basket|virtus|openjobmetis|올림피아|オリンピア",
+    "Prada": r"wears prada|악마는 프라다|プラダを着た悪魔|habille en prada|veste prada|穿(著|着)?\s*prada|惡魔|恶魔|นางมาร",
+    "Chanel": r"slayyyter|chanel (anthony|rogers|west)\b",
+    "Dior": r"dior johnson", "Versace": r"chris versace", "Burberry": r"ceechynaa",
+}.items()}
+ANY = re.compile(r"\bobituar", re.I)
+
+
+def is_house(brand, title):
+    return not (ANY.search(title) or (brand in NOT_BRAND and NOT_BRAND[brand].search(title)))
 
 
 def norm_title(t):
@@ -144,7 +164,7 @@ def run(date_str, root):
                     have.setdefault(d.isoformat(), {"ids": []})["final"] = d < end   # today is still being written
                 for it in items:
                     key = norm_title(it["title"])
-                    if not key or it["day"] is None or not start <= it["day"] <= end:
+                    if not key or not is_house(brand, it["title"]) or it["day"] is None or not start <= it["day"] <= end:
                         continue
                     h = hashlib.sha1(key.encode("utf-8")).hexdigest()[:10]
                     slot = have.setdefault(it["day"].isoformat(), {"ids": []})

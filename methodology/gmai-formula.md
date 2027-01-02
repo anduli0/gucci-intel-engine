@@ -212,7 +212,8 @@ w_i = tier_weight × recency_weight
   COUNTING BEYOND 100 (since 2027-01-04): one RSS answer holds at most 100 articles, which cut every large house at
   the same height (2027-01-02, US edition: 83 Gucci articles counted, 328 found by day-sized queries). Where the 7-day
   answer is full, the same query is repeated by date; titles accumulate in data/sov_articles/store.json. Same rule
-  for every brand. SERIES BREAK: shares before and after 2027-01-04 are not comparable.
+  for every brand. Titles about a namesake (Celine Dion, Valentino Rossi, towns called Saint-Laurent, the Armani
+  basketball team, The Devil Wears Prada) are left out by a fixed list in the script. SERIES BREAK: shares before and after 2027-01-04 are not comparable.
 - SOV_r = Gucci_mentions / (Gucci + Σ peers)
 - If no counts available → neutral 1/(1 + |competitor_set|)
 - v2.2 (2026-10-29): small-sample shrinkage SOV_r = (Gucci + K·neutral) /
