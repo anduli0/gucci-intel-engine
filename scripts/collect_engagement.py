@@ -412,7 +412,7 @@ def collect_reddit(ref_day, errors):
 
 
 ARCTIC = "https://arctic-shift.photon-reddit.com/api"
-ARCTIC_UA = {"User-Agent": "gucci-intel/1.0 (non-commercial research index; contact: minkyu494@gmail.com)"}
+ARCTIC_UA = {"User-Agent": "gucci-intel/1.0 (non-commercial research index)"}
 ARCTIC_MATURITY = "36h"   # the archive's own caveat: score/num_comments are unreliable for ~36 h after posting
 ARCTIC_PAGES = 3          # 100 posts per page per subreddit, newest first
 REDDIT_PAT = re.compile(r"gucci|구찌|グッチ|古驰|古馳|กุชชี่", re.I)
