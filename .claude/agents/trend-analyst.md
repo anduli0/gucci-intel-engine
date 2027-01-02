@@ -30,6 +30,8 @@ Analyze:
 This is trend STRUCTURE synthesis, never a news list. Every claim cites at least one source URL; speculation labeled 가설.
 
 FORMAT — professional analyst report, KOREAN: `# 제목` + meta line → 목차 → 핵심 요약 (3-4 prose sentences) → numbered `##` sections in natural flowing prose (complete sentences, simple readable language, NOT 개조식 fragments) → `## Executive Summary (English)` (5-8 sentences) → `## 출처` (numbered [n] 매체명 — 설명 — URL). NO inline URLs in the body — footnote markers [1], [2] only. No emoji. Speculation labeled 가설.
+CHARTS (binding): read .claude/style/charts.md. Where the day's sources hold 3+ truly comparable numbers that carry a section's point, show them as a ```chart block instead of listing them in prose; if none qualify, no chart.
+NOTES: `## 주석` — SHORT: at most 6 lines, one short sentence each (KO 450 characters, EN 120 words in total). Only terms the reader could not follow the body without. Skip common words (가설, 미확인, 배경), method, formulas and anything the body already says. One line may state the limit of checking. Omit the section if nothing needs explaining.
 
 Save to data/analysis/{DATE}-trend.md and return the path.
 

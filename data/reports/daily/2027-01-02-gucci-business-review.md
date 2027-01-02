@@ -51,14 +51,9 @@
 
 ## 주석
 
-- 네 권역: 동북아(NEA)[2], 동남아(SEA)[3], 북미(NA)[4], 유럽(EU)[5]이다. 번호는 권역별 대표 기사다.
-- 최상위 고객(VIC, very important client): 구매액이 가장 큰 고객층이다.
-- 윤리강령: 회사가 임직원에게 지키도록 정한 행동 기준이다. 어긋날 수 있다는 것은 전문가 의견이며, 케링이 위반을 인정했거나 조사를 시작했다는 뜻이 아니다.
-- 미판매 제품 공시: 유럽연합 규정에 따라 팔리지 않고 처분한 제품의 양을 공개한 것이다.
-- 조회수·좋아요: 수집 시점의 누적값이며 전체 소비자 여론을 대표하지 않는다. 기사나 게시물의 개수도 브랜드 점유율로 해석하지 않았다.
-- 확인 범위: 이 리뷰는 수집된 기사 요약을 바탕으로 썼다. [1][5][7][10][11][15][26][27][31][32]는 제목 중심으로 확인했고, [20]은 게시글 제목만 읽었다. [16]은 검색 목록으로만 확인한 원고 측 보도자료다.
-- 자료의 한계: 인스타그램, 틱톡, 레딧, 웨이보, 샤오훙수에서는 쓸 만한 자료를 얻지 못했다. 이용자들이 반응하지 않았다는 뜻은 아니다.
-- 지수 관련 수치는 같은 날짜의 지수 해석 리포트 참조.
+- 최상위 고객(VIC): 구매액이 가장 큰 고객층이다.
+- 윤리강령 위반 가능성은 전문가 의견이며, 케링이 인정한 사실이 아니다.
+- 확인 범위: 일부 기사는 제목만 읽었다([1][5][7][10][11][15][20][26][27][31][32]).
 
 ## 출처
 
@@ -150,14 +145,9 @@ Expect flat to slightly worse for 1–2 weeks (hypothesis): top clients returnin
 
 ## Notes
 
-- Four regions: Northeast Asia (NEA)[2], Southeast Asia (SEA)[3], North America (NA)[4] and Europe (EU)[5]. The numbers point to one representative article per region.
-- Top clients (VIC, very important client): the customer tier with the largest spending.
-- Code of ethics: the conduct standard a company requires its staff to follow. That the remarks could breach it is expert opinion; it does not mean Kering admitted a violation or opened an investigation.
-- Unsold-product disclosure: a report, required by EU rules, on the volume of unsold products a company disposed of.
-- Views and likes: cumulative at collection; they do not represent overall consumer opinion. Counts of articles or posts were not read as brand share either.
-- Scope of checking: this review is based on collected article summaries. [1][5][7][10][11][15][26][27][31][32] were checked mainly by headline, and only the post title was read for [20]. [16] is a plaintiff-side press release confirmed only through a search listing.
-- Data limits: Instagram, TikTok, Reddit, Weibo and Xiaohongshu yielded no usable material. This does not mean users there did not react.
-- For quantitative scores, see the separate interpretation report of the same date.
+- Top clients (VIC): the customers who spend the most.
+- That the remarks may breach the code of ethics is expert opinion, not something Kering has admitted.
+- Limit: some articles were read by headline only ([1][5][7][10][11][15][20][26][27][31][32]).
 
 ## Sources
 

@@ -64,6 +64,21 @@ LVMH 진영에서는 1위 브랜드가 중국에서 문턱을 낮출지 논의�
 
 한국은 지난주 '판단 불가'에서 이번 주 '급랭, 단일 출처'로 바뀌었다 — 8개 브랜드 카드결제 추정치는 '10월까지' 19.7% 늘었다가 11월에 1.3%, 12월 둘째 주에 26.8% 줄었다[4]. 둘째 주 결제 건수는 9.3%, 건당 금액은 19.3% 감소했다[4]. 다시 말해 발길이 끊긴 것보다 더 싼 물건을 고른 영향이 컸다. 구찌의 백화점 결제는 이보다 앞서 9월 5.6%, 10월 26.3%, 11월 32.6% 줄어든 것으로 추정된다[5]. 하지만 구찌 수치는 백화점만, 8개 브랜드 합계는 카드결제 전반을 다루고 기사에 구찌는 나오지 않는다. 두 계열을 빼거나 이어 붙여 '구찌가 시장보다 몇 포인트 더 빠졌다'고 말할 수는 없다. 확실한 것은 구찌의 감소가 12월 급락 이전에 시작됐고, 새해 한국 수요의 출발점이 낮다는 점이다.
 
+```chart
+type: bar
+title: 한국 카드결제 추정, 8개 브랜드가 모두 줄었다
+unit: %
+캐나다구스 | -54.5
+몽클레르 | -42.6
+루이 비통 | -37.9
+에르메스 | -29.9
+티파니 | -25.9
+까르띠에 | -20.1
+반클리프 | -17.2
+샤넬 | -10.9
+note: 한경에이셀 추정, 전년 대비. 브랜드별 비교 기간은 기사에 분명하지 않다 [4]
+```
+
 ![한경에이셀 8개 명품 브랜드 카드결제 추정(12월 23일)](https://img.hankyung.com/photo/202612/02.46663681.1.jpg "한국경제|https://www.hankyung.com/article/202612225533i")
 
 중국 본토에서는 가격에 더해 브랜드의 태도까지 시험받는다 — 루이 비통은 차 브랜드 몰리티와의 상표 소송 1심에서 이겼지만 불매 여론을 만났다[47]. 여기에 품질검사 불합격이 판매 중단으로 이어진 몽클레르 사례가 겹친다[32]. 지난주에는 상하이 쇼핑몰의 입지 협상력을 짚었는데, 이번 주에는 소비자의 협상력이 드러났다는 점이 다르다. 루이 비통 소송을 전한 기사는 지난 분기 루이 비통의 중국 매출이 23% 줄었다는 추정을 전하며 불매를 원인 가운데 하나로 꼽았다. 다만 추정 주체는 밝히지 않았고 불매만의 영향은 따로 측정되지 않았다[47]. 자국 브랜드가 수요를 모두 가져간다는 설명도 라오푸골드의 전망 하향을 보면 충분하지 않다[41]. 마몽 논란이 중국으로 번지면 구찌는 가격, 품질, 태도를 한꺼번에 질문받을 수 있다(가설).
@@ -116,21 +131,12 @@ LVMH 진영에서는 1위 브랜드가 중국에서 문턱을 낮출지 논의�
 
 ## 주석
 
-- 카드결제 추정치(한경에이셀): 카드 결제 데이터로 브랜드별 지출을 추정한 값과 전년 대비 증감률(%). 회사 공시가 아니며 기간이 짧을수록 변동이 크다.
-- 건당 금액: 결제액을 결제 건수로 나눈 값. 건수보다 더 많이 줄면 고객이 더 싼 물건을 샀다는 뜻에 가깝다.
-- 리세일 배수: 중고 거래가를 정가로 나눈 값. 1.0배보다 크면 정가보다 비싸게 팔린다는 뜻이며 산식은 기관마다 다르다.
-- 이익 추정치·목표주가: 증권사가 예상하는 미래 이익과 적정 주가. 실적이 아니라 기대치로 읽는다.
-- 예상 주가수익비율(PER): 주가를 앞으로 예상되는 주당순이익으로 나눈 배수. 낮을수록 시장의 성장 기대가 작다.
-- 유기적 매출·비교매출: 환율, 인수합병, 매장 변동 등의 효과를 뺀 매출 증감률(%). 본업의 움직임에 가깝다.
-- 손상차손: 보유 자산의 가치가 장부보다 낮아졌을 때 인식하는 비용. 현금이 나가지는 않는다.
-- 풋옵션: 정해진 조건으로 상대에게 지분을 팔 수 있는 권리. 발렌티노의 경우 행사되면 케링이 사야 한다.
-- 정가 소진율: 할인 없이 팔린 물량의 비율(%). 높을수록 가격이 받아들여졌다는 뜻이다.
-- 리스트 수요 증가율·리세일 검색 증가율: 플랫폼이 집계한 관심의 변화(%). 정가 판매액이 아니다.
-- WWD 재팬 신제품 순위: 일본의 5~10월 실판매를 바탕으로 매긴 신제품 순위. 판매액은 공개하지 않는다.
-- 미국 소비자신뢰지수: 콘퍼런스보드가 매월 내는 소비 심리 지수. 1985년을 100으로 삼으며 높을수록 낙관적이다.
-- 활성화(activation): 브랜드가 직접 만든 캠페인·매장·행사·앰배서더 보도. 여론이나 수요의 증거로 쓰지 않는다.
-- 배경 자료: 이번 관측 창 이전에 나온 자료. 이번 주의 새 변화로 세지 않는다.
-- 지수 관련 수치는 같은 날짜의 지수 해석 리포트 참조.
+- 카드결제 추정치: 카드 자료로 추산한 전년 대비 증감률이며 회사 발표가 아니다.
+- 건당 금액: 한 번 결제할 때의 평균 금액이다.
+- 리세일 배수: 중고가를 정가로 나눈 값으로, 1.0배보다 크면 정가보다 비싸게 팔린다.
+- 유기적 매출·비교매출: 환율과 인수합병, 매장 변동의 영향을 뺀 증감률이다.
+- 손상차손: 자산 가치가 떨어졌을 때 잡는 비용으로 현금은 나가지 않는다.
+- 풋옵션: 정해진 조건으로 상대에게 지분을 팔 수 있는 권리다.
 
 ## 출처
 
@@ -271,6 +277,21 @@ Leather goods and ready-to-wear are the heaviest calls because they are Gucci's 
 
 Korea moves from "cannot be judged" last week to "cooling sharply, single source" — estimated card spending on eight brands was up 19.7% "through October", then down 1.3% in November and down 26.8% in the second week of December [4]. In that week transactions fell 9.3% and the average ticket fell 19.3% [4]. Put differently, trading down did more damage than lost traffic. Gucci's department-store card spend had already been falling, by an estimated 5.6% in September, 26.3% in October and 32.6% in November [5]. But the Gucci figures cover department stores only, the eight-brand total covers card payments more broadly, and the article does not mention Gucci. The two series cannot be subtracted or joined to say that Gucci fell so many points more than the market. What is certain is that Gucci's decline began before December's drop and that Korean demand starts the new year from a low base.
 
+```chart
+type: bar
+title: Estimated card spending in Korea fell at all eight brands
+unit: %
+Canada Goose | -54.5
+Moncler | -42.6
+Louis Vuitton | -37.9
+Hermès | -29.9
+Tiffany | -25.9
+Cartier | -20.1
+Van Cleef | -17.2
+Chanel | -10.9
+note: Hankyung Aicel estimates, year on year. The article does not make the comparison period for each brand clear [4]
+```
+
 ![Hankyung Aicel card-spend estimates for eight luxury brands (Dec 23)](https://img.hankyung.com/photo/202612/02.46663681.1.jpg "Hankyung|https://www.hankyung.com/article/202612225533i")
 
 In mainland China, a brand's conduct is being tested alongside its price — Louis Vuitton won its first-instance trademark case against tea chain Molly Tea but met boycott calls [47]. The Moncler case, in which a failed quality test led to a product being pulled, points the same way [32]. Last week we flagged the bargaining power of Shanghai's malls; the difference this week is the bargaining power of consumers. The article on the Louis Vuitton case reports an estimate that Louis Vuitton's China sales fell 23% last quarter and names the boycott as one cause, but it does not say who made the estimate, and the boycott's separate effect has not been measured [47]. The lower outlook for Laopu Gold also shows that domestic brands simply taking all the demand is not a sufficient explanation [41]. If the Marmont dispute spreads to China, Gucci could face questions on price, quality and conduct all at once (hypothesis).
@@ -323,21 +344,12 @@ The next checkpoints are fixed by date — the Christian Dior holding-company vo
 
 ## Notes
 
-- Card-spend estimate (Hankyung Aicel): brand spending estimated from card payment data, with year-on-year change (%). Not a company disclosure; the shorter the period, the more volatile.
-- Average ticket: payment value divided by number of transactions. If it falls more than transactions, customers are mostly buying cheaper items.
-- Resale multiple: secondary-market price divided by retail price. Above 1.0x means items resell above retail; formulas differ by institution.
-- Earnings estimate and target price: a broker's view of future earnings and fair share price. Read as expectations, not results.
-- Forward price-to-earnings (P/E) multiple: share price divided by expected earnings per share. The lower it is, the less growth the market expects.
-- Organic and comparable sales: sales change (%) excluding effects such as currency, M&A or store changes. Closer to the underlying business.
-- Impairment: a charge taken when an asset is worth less than its book value. No cash leaves the company.
-- Put option: a right to sell a stake to the other party on set terms. In Valentino's case, Kering would have to buy if it is exercised.
-- Full-price sell-through: the share of stock sold without a discount (%). The higher it is, the better the price has been accepted.
-- Lyst demand growth and resale search growth: change in interest recorded by a platform (%). Not full-price sales.
-- WWD Japan new-product ranking: a ranking of new products based on actual sales in Japan from May to October. Sales values are not disclosed.
-- US consumer confidence index: a monthly sentiment index from The Conference Board, with 1985 set at 100. Higher means more optimistic.
-- Activation: coverage of a brand's own campaigns, stores, events and ambassadors. Not used as evidence of sentiment or demand.
-- Background: material published before this week's window. Not counted as a new change this week.
-- For index figures, see the same-day index interpretation report.
+- Card-spend estimate: year-on-year change estimated from card data, not a company figure.
+- Average ticket: the average amount per payment.
+- Resale multiple: resale price divided by retail price; above 1.0x means it sells for more than retail.
+- Organic and comparable sales: change excluding currency, acquisitions and store changes.
+- Impairment: a charge for an asset that lost value; no cash leaves the company.
+- Put option: a right to sell a stake to the other party on set terms.
 
 ## Sources
 
