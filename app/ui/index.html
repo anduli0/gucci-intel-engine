@@ -707,7 +707,7 @@ const JCACHE=new Map();
 function jget(u){
   const c=JCACHE.get(u);
   if(c && Date.now()-c.at<300000) return c.data;
-  const data=fetch(u.replace(/^\//,'')).then(r=>r.json());
+  const data=fetch(u.replace(/^\//,''),{cache:'no-cache'}).then(r=>r.json()); // ask if it changed: the host lets phones keep old copies 10 minutes
   JCACHE.set(u,{at:Date.now(), data}); data.catch(()=>JCACHE.delete(u));
   return data;
 }
@@ -1708,13 +1708,31 @@ function runEvent(cmd){
   if(!v){ notify(t().evNeed); return; }
   runCmd(cmd, v);
 }
+// A newer site is out: reload, or while music plays (a reload would stop it) renew only the open report.
+let renewed=null;
+function newVersion(m){
+  if(!bgmOn){ location.reload(); return true; }
+  if(renewed!==m){ renewed=m; renewReport(); }
+  return false;
+}
+async function renewReport(){
+  REP_CACHE.clear(); JCACHE.clear();
+  if(curTab!=='rep') return;
+  const p=curReport, rv=$('repview');
+  await loadReports();
+  const d=p && await getReport(p);
+  if(!d || d.error || curReport!==p) return;
+  const y=rv.scrollTop;
+  rv.innerHTML=shareBtn(p)+renderMd(d.content); watchFit(rv); rv.scrollTop=y;
+}
+document.addEventListener('visibilitychange',()=>{ if(!document.hidden) pollRun(); }); // back from another app
 async function pollRun(){
   clearTimeout(pollTimer);
   // static build-stamp self-heal: on the baked site, re-read the same-origin
   // status each poll; a changed ui_mtime means a newer export shipped → reload.
   if(RB!==''){
     try{ const s0=await (await fetch('api/status?v='+Date.now())).json();
-      if(s0 && s0.static && s0.ui_mtime){ if(uiMtime===null) uiMtime=s0.ui_mtime; else if(s0.ui_mtime!==uiMtime && !bgmOn){ location.reload(); return; } }
+      if(s0 && s0.static && s0.ui_mtime){ if(uiMtime===null) uiMtime=s0.ui_mtime; else if(s0.ui_mtime!==uiMtime && newVersion(s0.ui_mtime)) return; }
     }catch(e){}
   }
   let st=null;
@@ -1733,7 +1751,7 @@ async function pollRun(){
     return;
   }
   $('engineOff').classList.add('hidden');
-  if(RB==='' && st.ui_mtime){ if(uiMtime===null) uiMtime=st.ui_mtime; else if(st.ui_mtime!==uiMtime && !bgmOn) location.reload(); }
+  if(RB==='' && st.ui_mtime){ if(uiMtime===null) uiMtime=st.ui_mtime; else if(st.ui_mtime!==uiMtime) newVersion(st.ui_mtime); }
   document.body.classList.toggle('ro', !!st.readonly);
   $('keyRow').classList.toggle('hidden', !(st.key_required && !localStorage.getItem('gi-key')));
   const el=$('runstate');
