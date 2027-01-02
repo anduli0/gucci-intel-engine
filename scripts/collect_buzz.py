@@ -218,7 +218,7 @@ def run(date_str, root):
     comm_errors = []
     comm, alloc_info = allocate(community_scan(comm_errors))
     for region, sources in reg["regions"].items():
-        items, errors, scanned = {}, [], 0
+        items, errors, scanned, blocked = {}, [], 0, []
         for e in reg["global"] + sources:
             if e["channel"] not in ("news", "community"):
                 continue   # sns platforms have no site-search surface via RSS
@@ -230,7 +230,7 @@ def run(date_str, root):
                         it["source"] = e["name"] if e["channel"] == "community" else it["source"]
                         items[(it["title"], it["source"])] = it
                 except Exception as ex:  # noqa: BLE001 - fail-soft by design
-                    errors.append(f"{domain}: {ex}")
+                    blocked.append((domain, e, ex))
                 if domain in BING_EXTRA:
                     try:
                         for it in scan_bing(domain, region):
@@ -239,6 +239,17 @@ def run(date_str, root):
                     except Exception as ex:  # noqa: BLE001
                         errors.append(f"bing {domain}: {ex}")
                 time.sleep(PAUSE)
+        if blocked:
+            time.sleep(60)     # usually HTTP 429: let the limit pass, then try each source once more
+        for domain, e, ex in blocked:
+            try:
+                for it in scan(domain, region):
+                    it["source_type"] = e["channel"]
+                    it["source"] = e["name"] if e["channel"] == "community" else it["source"]
+                    items[(it["title"], it["source"])] = it
+            except Exception:  # noqa: BLE001
+                errors.append(f"{domain}: {ex}")
+            time.sleep(PAUSE * 2)
         doc = {"date": date_str, "region": region,
                "collected_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                "domains_scanned": scanned, "community_allocation": alloc_info,

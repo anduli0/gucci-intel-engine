@@ -1,9 +1,18 @@
-# GMAI Index Contract — Gucci Market Attractiveness Index (v2.1)
+# GMAI Index Contract — Gucci Market Attractiveness Index (v3.0)
 
 GMAI is a 0–100 index, computed per region block plus a global composite.
 Region blocks: NEA (Northeast Asia), SEA (Southeast Asia), NA (North America), EU (Europe).
 DETERMINISTIC: same inputs must always yield same outputs. All math is done by
 `scripts/compute_gmai.py` — never by LLM arithmetic.
+
+CHANGELOG v3.0 (2027-01-03, requested by the owner): Buzz and SOV were blind to direction, so the Kering CEO
+scandal of 2026-12-31 RAISED the index from 33 to 39 while negative items rose to 90%. Changes: directed Buzz,
+SOV scaled to the fair share and discounted when the talk is negative (§3.2e), shrinkage of thin sentiment samples,
+unlabelled items left out, blocked outlets filled from the previous scan, and an error margin on every score
+(§3.2f). Weights and bands are unchanged. The whole series was re-scored with `compute_gmai.py --rebuild`; the old
+series is kept in data/index/gmai_timeseries_v2.csv. Checks: on 12 region-days with full access, hiding the 17
+outlets blocked on 2026-12-30 misstates volume by 43% on average, and by 8% after filling; shrinkage (K=3, 7-day
+mean) cuts the error in predicting next day's NSS from 0.153 to 0.142 (56 region-days).
 
 CHANGELOG v2.1 (2026-07-05, same-day patch): recency half-life relaxed from
 0.6^d (~1.4 days) to 0.5^(d/3) (3 days). The v2 curve collapsed all weights to
@@ -214,11 +223,36 @@ w_i = tier_weight × recency_weight
   inflated toward Gucci and are NOT used, not even as a fallback: a region
   without data/sov/{DATE}.json gets the neutral value (sov_source=missing-neutral).
 
+## 3.2e Components that enter the score (v3)
+
+- NSS' = (eff_n·NSS + 3·T) / (eff_n + 3), T = the region's mean NSS over its previous 7 days (≥ 3 needed, else NSS' = NSS).
+  Items without a label are left out of NSS.
+- Sentiment = (NSS' + 1) / 2
+- Buzz = 0.5 + 0.5·V·NSS', V = Buzz_r of §3.2b (direction-blind volume, snapshot field `volume`). Loud and bad
+  lowers, loud and good raises, quiet or balanced talk is neutral.
+- Engagement = Engagement_r of §3.2c
+- SOV: rel = SOV_r / (SOV_r + v0), v0 = 1/(number of houses), so a fair share is 0.5. Above 0.5:
+  0.5 + (rel − 0.5)·min(1, 1 + NSS'). Snapshot field `sov_share` keeps SOV_r.
+- A brand with balanced talk, a typical reaction and a fair share scores exactly 50 (v2: 41).
+- Blocked outlets: a source the scan could not reach (HTTP 429 etc.) after one retry is filled with what the latest
+  of the 3 previous days' scans saw there; recency weights use today's date (buzz_blocked_sources, buzz_filled_items).
+
+## 3.2f Error margin (v3)
+
+margin = 1.96·sqrt(variance of the score), per region; global = the region-weighted root of squares. Sources:
+1. sentiment sampling: variance of the weighted mean with items of one outlet treated as one cluster;
+2. labelling: the share of items a second blind labelling scored differently (`label_disagreement`, 40 items a day,
+   scripts/label_check.py); without it, 1 − the classifier's own confidence. Both readings come from the same kind of model,
+   so this measures consistency, not truth;
+3. engagement sample size; 4. SOV counting error.
+Not covered: outlets and platforms we do not see at all. `delta_clear` is true when |Δ| exceeds the combined margin
+of both days; a smaller move must not be presented as a change. Rows before 2026-12-19 have no margin (raw data not kept).
+
 ## 3.3 Region sub-index and global composite
 
 GMAI_r = 100 × (0.45·Sentiment + 0.20·Buzz + 0.15·Engagement + 0.20·SOV)
 
-Sentiment carries the top weight so toxic buzz cannot inflate the index.
+with the four components of §3.2e.
 
 Global: region_weight = {NEA: 0.35, EU: 0.28, NA: 0.25, SEA: 0.12},
 renormalized over available blocks.
@@ -263,8 +297,9 @@ Engagement: only i2 is metric-bearing.
 ratio_i2 = min(1, (300 + 2·20 + 3·10)/50,000 × 50) = min(1, 0.37) = 0.37
 Engagement = 0.37
 
-With Buzz = 0.62 (given), SOV = 0.18 → GMAI_NEA
-= 100 × (0.45·0.7085 + 0.20·0.62 + 0.15·0.37 + 0.20·0.18) ≈ 53.43 (중립)
+With V = 0.62 (given), SOV_r = 0.18, v0 = 1/9 and no history: Buzz = 0.5 + 0.5·0.62·0.4170 = 0.6293,
+SOV = 0.18/(0.18 + 0.1111) = 0.6183 → GMAI_NEA
+= 100 × (0.45·0.7085 + 0.20·0.6293 + 0.15·0.37 + 0.20·0.6183) ≈ 62.38 (우호)
 
 `python scripts/compute_gmai.py --selftest` must reproduce NSS ≈ 0.4170 (±0.005),
-V_today ≈ 2.4762 (±0.01), Engagement = 0.37 (±0.005), GMAI_NEA ≈ 53.43 (±0.2).
+V_today ≈ 2.4762 (±0.01), Engagement = 0.37 (±0.005), GMAI_NEA ≈ 62.38 (±0.2).

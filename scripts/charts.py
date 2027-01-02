@@ -22,7 +22,7 @@ BLOCK = re.compile(r"^```chart\r?\n(.*?)^```[ \t]*\r?\n?", re.M | re.S)
 KEY = re.compile(r"^(type|title|unit|series|ref|read|note):\s*(.*)$")
 NUM = re.compile(r"^[+-]?\d[\d,]*(\.\d+)?$")
 ROWS = {"bar": (3, 10), "line": (4, 60), "stack": (2, 8)}
-START = "2027-01-01"  # reports from this date get the automatic charts
+START = "2027-01-03"   # earlier reports keep the charts of their own day (older scoring method)  # reports from this date get the automatic charts
 OWN = ("자료: 자체 집계", "Source: our own count")  # note of the topic chart; analysts never use it
 # signal_tags are free words, so they are grouped by pattern. An item counts once per topic.
 TOPICS = [("경영진 발언", "Executives' remarks", r"remark|insult|apolog|leak|executive|leadership|^ceo"),
@@ -106,17 +106,18 @@ def block(*lines):
 def gmai_line(date, en):
     since = (dt.date.fromisoformat(date) - dt.timedelta(days=29)).isoformat()
     with open(ROOT / "data/index/gmai_timeseries.csv", encoding="utf-8") as f:
-        trend = [(r["date"], r["GMAI"]) for r in csv.DictReader(f) if r["region"] == "GLOBAL" and since <= r["date"] <= date]
+        rows = [r for r in csv.DictReader(f) if r["region"] == "GLOBAL" and since <= r["date"] <= date]
+    trend, err = [(r["date"], r["GMAI"]) for r in rows], float(rows[-1]["margin"])
     vals = [(float(v), d) for d, v in trend]
     (hi, hd), (lo, ld), now, gap = max(vals), min(vals), vals[-1][0], vals[-1][0] - vals[0][0]
     below = sum(v < 50 for v, _ in vals)
     day = lambda d: f"{int(d[5:7])}월 {int(d[8:])}일"
     read = (f"The score that day was {now:.2f}, {abs(gap):.2f} points {'above' if gap >= 0 else 'below'} the start of the period. "
             f"The high was {hi:.2f} ({hd[5:]}) and the low {lo:.2f} ({ld[5:]}). It was under the average of 50 on {'every day shown' if below == len(vals) else f'{below} of {len(vals)} days'}. "
-            "The score also rises when a controversy gets people talking, so read a rise together with the mood." if en else
+            f"The daily error is about ±{err:.1f} points, so smaller moves mean little." if en else
             f"이날 점수는 {now:.2f}점으로 기간 첫날보다 {abs(gap):.2f}점 {'높다' if gap >= 0 else '낮다'}. 가장 높았던 날은 {day(hd)}({hi:.2f}점), "
             f"가장 낮았던 날은 {day(ld)}({lo:.2f}점)이다. {f'{len(vals)}일 내내' if below == len(vals) else f'{len(vals)}일 가운데 {below}일은'} 보통 수준인 50점을 밑돌았다. "
-            "점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.")
+            f"하루 점수의 오차가 ±{err:.1f}점쯤이므로 그보다 작은 움직임은 의미를 두기 어렵다.")
     return block("type: line", "title: " + ("Global GMAI, last 30 days" if en else "글로벌 GMAI, 최근 30일"),
                  "unit: " + ("points" if en else "점"), "ref: 50 " + ("average" if en else "보통"),
                  *(f"{d} | {v}" for d, v in trend), "read: " + read, "note: " + ("Source: our GMAI calculation" if en else "자료: 자체 계산한 GMAI"))

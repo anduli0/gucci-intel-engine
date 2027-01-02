@@ -91,7 +91,13 @@ def run(date_str, root):
                 alias = local_alias(aliases.get(brand, []), hl)
                 q = (f'("{brand}" OR "{alias}")' if alias else f'"{brand}"') + " when:7d"
                 try:
-                    items = rss(q, gl, hl)
+                    try:
+                        items = rss(q, gl, hl)
+                    except Exception:  # noqa: BLE001 - usually HTTP 429; a lost edition would undercount this brand
+                        if len(errors) >= 5:
+                            raise          # blocked for good: do not wait on every query
+                        time.sleep(30)
+                        items = rss(q, gl, hl)
                     queries += 1
                 except Exception as e:  # noqa: BLE001
                     errors.append(f"{region}/{brand}/{gl}-{hl}: {e}")

@@ -8,6 +8,21 @@ model: opus
 SOV SERIES BREAK (binding): the competitor set widened from 8 to 18 houses on 2026-10-31 (pool.json competitor_set_note), so neutral SOV moved from 1/9 to 1/19 and Gucci's share falls mechanically from that date. Never present the 10-31 SOV/GMAI drop as a market move; state the break once, compare SOV across the break only by Gucci's rank among the 19 brands or by share/v0.
 
 
+METHOD v3 (binding, methodology/gmai-formula.md §3.2e–f; in force since 2027-01-03, past scores re-scored):
+- components.buzz is how much the talk HELPED, not how much there was: above 0.5 = loud and favourable, below
+  0.5 = loud and unfavourable, 0.5 = quiet or balanced. The amount itself is `volume` (1 = far above the last
+  30 days). Never write that buzz "raised" the score on a day when the talk was mainly negative.
+- components.sov: 0.5 = exactly the fair share among the houses; `sov_share` is the raw share.
+- 50 is a true "보통": a brand with balanced talk, usual volume, typical reaction and a fair share scores 50.
+- ALWAYS give the error with the global score once ("32.0점, 오차 ±3.6점"). `delta_clear: false` means the move is
+  inside the error: say so plainly ("오차 안의 움직임이라 올랐다고 말하기 어렵다") and do not explain it as a market
+  move. Compare regions only when the gap is larger than both margins.
+- `label_disagreement` (if not null): share of items the second blind reading judged differently; mention it in
+  one clause when above 0.25. `buzz_blocked_sources` > 0: that many outlets were unreachable and yesterday's
+  articles were used for them; mention only when 5 or more.
+- Reports dated before 2027-01-03 carry scores of the old method. Take earlier values from the CSV, never from
+  an old report.
+
 PROSE VOICE (BINDING — read .claude/style/an-minkyu-report-style.md FIRST, every run): write in the author's voice defined
 there. Non-negotiables: (1) every paragraph opens with its conclusion, evidence follows after
 a dash (—) with [n] markers; (2) sentences open with connectives (이에/이때/즉/다만/물론/하지만/
@@ -30,7 +45,7 @@ You own ALL index talk. The three daily reports divide strictly:
 
 READABILITY FIRST — this report must be understandable by someone who has NEVER seen an index before:
 - Open with a 3-4 line "오늘의 결론" in everyday language BEFORE any numbers: 오늘 구찌의 성적표를 한 문장으로, 어제보다 나은지, 어디가 좋고 어디가 나쁜지.
-- Include an early "지수를 읽는 법" section: explain GMAI like a 성적표/체온계 (0~100, 50이 보통, 높을수록 좋음), and each ingredient in one everyday sentence (감성=사람들이 좋게 말하는가, 화제=뉴스·SNS·커뮤니티를 합쳐 얼마나 많이 이야기되는가[건수만], 참여=게시물 한 건당 반응이 얼마나 뜨거운가[좋아요·공유 등 보고된 수치만], 점유=경쟁자 대비 얼마나 이야기되는가). 화제와 참여는 서로 절대 섞이지 않는다(양 vs 강도)는 구분을 독자에게 한 번 짚어줄 것.
+- Include an early "지수를 읽는 법" section: explain GMAI like a 성적표/체온계 (0~100, 50이 보통, 높을수록 좋음), and each ingredient in one everyday sentence (감성=사람들이 좋게 말하는가, 화제=이야기가 많을수록 좋은 쪽이면 오르고 나쁜 쪽이면 내린다[양×방향], 참여=게시물 한 건당 반응이 얼마나 뜨거운가[좋아요·공유 등 보고된 수치만], 점유=경쟁자 대비 얼마나 이야기되는가). 화제와 참여는 서로 절대 섞이지 않는다(양 vs 강도)는 구분을 독자에게 한 번 짚어줄 것.
 - EVERY number must be paired with its plain meaning in the same sentence ("58.69점, 100점 만점에 중간을 조금 넘는 수준").
 - Short sentences. One idea per sentence. No untranslated jargon in the display text (아티팩트→착시/허수, 컴포넌트→재료, 델타→변화 폭, 밴드→구간 등; the English term may follow once in parentheses).
 - Prefer concrete comparisons ("이틀치 변화가 하루치처럼 보이는 착시") over statistical phrasing.

@@ -29,7 +29,40 @@ W_SENT, W_BUZZ, W_ENG, W_SOV = 0.45, 0.20, 0.15, 0.20
 EPS = 1e-9
 BASELINE_MIN_DAYS = 5
 BASELINE_WINDOW = 30
-CSV_HEADER = ["date", "region", "GMAI", "NSS", "Buzz", "Engagement", "SOV", "delta", "band"]
+# NSS, Buzz and SOV keep the measured values (one unbroken series); Sentiment, BuzzEff
+# and SOVEff are the v3 components that enter the score; margin = ± points (95%).
+CSV_HEADER = ["date", "region", "GMAI", "NSS", "Buzz", "Engagement", "SOV", "delta", "band",
+              "Sentiment", "BuzzEff", "SOVEff", "margin"]
+
+# v3 (§3.2e)
+NSS_SHRINK_K = 3.0       # pseudo-items at the region's own trailing mean (thin samples)
+NSS_TREND_DAYS = 7
+SOV_COMPARABLE_FROM = "2026-10-31"   # symmetric counts start; older shares are not usable
+
+
+def shrink_nss(nss, eff_n, trend):
+    """Pull a thin day toward the region's trailing mean; no history -> unchanged."""
+    return nss if trend is None else (eff_n * nss + NSS_SHRINK_K * trend) / (eff_n + NSS_SHRINK_K)
+
+
+def buzz_effect(volume, nss):
+    """Volume amplifies the direction of the talk: loud + bad lowers, loud + good raises,
+    quiet or balanced talk stays at the neutral 0.5."""
+    return 0.5 + 0.5 * volume * nss
+
+
+def sov_effect(share, neutral, nss):
+    """Share relative to the fair share (equal share = 0.5). The part above fair share
+    counts less the more negative the talk is, so a scandal cannot buy share points."""
+    rel = share / (share + neutral)
+    return rel if rel <= 0.5 else 0.5 + (rel - 0.5) * min(1.0, 1.0 + nss)
+
+
+def score(nss, volume, engagement, share, neutral):
+    """The four 0-1 components and the 0-100 score."""
+    c = {"sentiment": (nss + 1.0) / 2.0, "buzz": buzz_effect(volume, nss),
+         "engagement": engagement, "sov": sov_effect(share, neutral, nss)}
+    return c, 100.0 * (W_SENT * c["sentiment"] + W_BUZZ * c["buzz"] + W_ENG * c["engagement"] + W_SOV * c["sov"])
 
 
 def band_of(score):
@@ -469,11 +502,14 @@ def compute_sov(mention_counts, neutral=0.125):
 
 
 def compute_region(items, sent_by_id, mention_counts, ref_day, baseline_v, neutral=0.125,
-                   eng_items=None, buzz_sources=None, baseline_w=None, buzz_items=None):
+                   eng_items=None, buzz_sources=None, baseline_w=None, buzz_items=None,
+                   trend=None, disagree=None):
     """Return the full component breakdown for one region (§3.1-3.3 v2).
     eng_items: metric-only items (collect_engagement.py) that feed Engagement
-    and nothing else."""
+    and nothing else. trend: trailing mean NSS of the region; disagree: measured
+    share of items a second blind labelling scored differently (§3.2f)."""
     weights, wsm = [], 0.0
+    scored_items = []                        # (weight, value, outlet, label confidence)
     weng_num, weng_den = 0.0, 0.0            # metric-bearing items only
     v_today = 0.0                            # multi-channel volume (Buzz input)
     v_today_w = 0.0                          # same, source-influence weighted (§3.2b v2.4)
@@ -491,7 +527,9 @@ def compute_region(items, sent_by_id, mention_counts, ref_day, baseline_v, neutr
         mag = rec.get("magnitude", 0.5) or 0.5
         s = 1 if s > 0 else (-1 if s < 0 else 0)
         counts["pos" if s > 0 else ("neg" if s < 0 else "neu")] += 1
-        weights.append(w)
+        if rec:                              # an unlabelled item says nothing about mood
+            weights.append(w)
+            scored_items.append((w, s * mag, str(it.get("source") or it.get("id")), rec.get("confidence")))
         wsm += w * s * mag
         if s != 0:
             for tag in rec.get("signal_tags") or []:
@@ -546,10 +584,9 @@ def compute_region(items, sent_by_id, mention_counts, ref_day, baseline_v, neutr
 
     total_w = sum(weights)
     if total_w <= EPS:
-        nss, sentiment = 0.0, 0.5
+        nss = 0.0
     else:
         nss = wsm / total_w
-        sentiment = (nss + 1.0) / 2.0
     # Effective sample size: how many items REALLY carry today's sentiment
     # once recency/tier weighting is applied ((Σw)²/Σw²). eff_n≈1 means one
     # item decides the region — the UI must say so instead of implying breadth.
@@ -573,7 +610,32 @@ def compute_region(items, sent_by_id, mention_counts, ref_day, baseline_v, neutr
         buzz = sigmoid((v_cmp - mu) / (sigma + EPS))
 
     sov, sov_known = compute_sov(mention_counts, neutral)
-    gmai = 100.0 * (W_SENT * sentiment + W_BUZZ * buzz + W_ENG * engagement + W_SOV * sov)
+    nss_adj = shrink_nss(nss, eff_n, trend)
+    comp, gmai = score(nss_adj, buzz, engagement, sov, neutral)
+
+    # §3.2f error margin: how far the score could move with an equally good sample.
+    var = 0.0
+    if total_w > EPS:
+        groups = {}
+        for w, y, outlet, _ in scored_items:    # items of one outlet are not independent
+            groups[outlet] = groups.get(outlet, 0.0) + w * (y - nss)
+        m = len(groups)
+        v_nss = sum(g * g for g in groups.values()) / total_w ** 2 * (m / (m - 1)) if m > 1 else 1.0
+        v_nss += sum(w * w * (disagree if disagree is not None else 1.0 - float(c if c is not None else 0.5))
+                     for w, _, _, c in scored_items) / total_w ** 2   # labelling error
+        if trend is not None:
+            v_nss *= (eff_n / (eff_n + NSS_SHRINK_K)) ** 2
+        h = 0.01
+        slope = (score(nss_adj + h, buzz, engagement, sov, neutral)[1]
+                 - score(nss_adj - h, buzz, engagement, sov, neutral)[1]) / (2 * h)
+        var += slope ** 2 * min(v_nss, 1.0)
+    else:
+        var += (100.0 * W_SENT / 2.0) ** 2
+    var += (100.0 * W_ENG) ** 2 / 12.0 / ((eng_n_eff or 0.0) + ENG_SHRINK_K)
+    n_sov = sum((mention_counts or {}).values()) + SOV_PRIOR
+    d_sov = math.sqrt(sov * (1 - sov) / n_sov)
+    var += ((score(nss_adj, buzz, engagement, sov + d_sov, neutral)[1] - gmai)) ** 2
+    margin = 1.96 * math.sqrt(var)
 
     # Marketer-facing driver attribution: each signal tag's contribution to the
     # sentiment component, expressed in index POINTS (Σ over tags of one item's
@@ -592,20 +654,19 @@ def compute_region(items, sent_by_id, mention_counts, ref_day, baseline_v, neutr
     return {
         "GMAI": round(gmai, 2),
         "band": band_of(gmai),
+        "margin": round(margin, 2),           # ± points, 95%
         "NSS": round(nss, 4),
-        "components": {
-            "sentiment": round(sentiment, 4),
-            "buzz": round(buzz, 4),
-            "engagement": round(engagement, 4),
-            "sov": round(sov, 4),
-        },
+        "NSS_adj": round(nss_adj, 4),
+        "components": {k: round(v, 4) for k, v in comp.items()},
+        "volume": round(buzz, 4),             # how much talk vs the last 30 days, direction-blind
+        "sov_share": round(sov, 4),
         # point contribution of each component to the 0-100 index
         # (sums to GMAI; the deterministic basis for regional-gap decomposition)
         "contrib": {
-            "sentiment": round(100.0 * W_SENT * sentiment, 2),
-            "buzz": round(100.0 * W_BUZZ * buzz, 2),
-            "engagement": round(100.0 * W_ENG * engagement, 2),
-            "sov": round(100.0 * W_SOV * sov, 2),
+            "sentiment": round(100.0 * W_SENT * comp["sentiment"], 2),
+            "buzz": round(100.0 * W_BUZZ * comp["buzz"], 2),
+            "engagement": round(100.0 * W_ENG * comp["engagement"], 2),
+            "sov": round(100.0 * W_SOV * comp["sov"], 2),
         },
         "sov_known": sov_known,
         "engagement_known": engagement_known,
@@ -672,12 +733,73 @@ def prior_components(csv_path, region, ref_date_str):
     if not best:
         return None
     try:
-        return {"sentiment": (float(best["NSS"]) + 1.0) / 2.0,
-                "buzz": float(best["Buzz"]),
-                "engagement": float(best["Engagement"]),
-                "sov": float(best["SOV"])}
+        return {"sentiment": float(best["Sentiment"]), "buzz": float(best["BuzzEff"]),
+                "engagement": float(best["Engagement"]), "sov": float(best["SOVEff"])}
     except (KeyError, TypeError, ValueError):
         return None
+
+
+def prior_rows(csv_path, region, ref_date_str, n):
+    """The region's last n rows strictly before ref_date_str, oldest first."""
+    if not csv_path.exists():
+        return []
+    with open(csv_path, "r", encoding="utf-8", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r.get("region") == region and "" < (r.get("date") or "") < ref_date_str]
+    return sorted(rows, key=lambda r: r["date"])[-n:]
+
+
+def nss_trend(csv_path, region, date_str):
+    vals = [float(r["NSS"]) for r in prior_rows(csv_path, region, date_str, NSS_TREND_DAYS) if r["NSS"]]
+    return sum(vals) / len(vals) if len(vals) >= 3 else None
+
+
+def label_disagreement(root, date_str):
+    """Share of a blind second labelling that differs from the first (§3.2f), or None."""
+    path = root / "data" / "label_check" / f"{date_str}.json"
+    if not path.exists():
+        return None
+    first = {}
+    for region in REGIONS:
+        p = root / "data" / "sentiment" / date_str / f"{region}.json"
+        if p.exists():
+            first.update(load_sentiment(p))
+    try:
+        second = load_sentiment(path)
+    except (ValueError, AttributeError, TypeError):
+        return None
+    both = [i for i in second if i in first and second[i].get("sentiment") in (-1, 0, 1)]
+    if len(both) < 20:
+        return None
+    return sum(first[i].get("sentiment") != second[i]["sentiment"] for i in both) / len(both)
+
+
+def fill_blocked_sources(root, date_str, region):
+    """A source the scan could not reach today (e.g. HTTP 429) is not silence: reuse what the
+    latest of the 3 previous days' 7-day scans saw there. Recency weights still use today's date."""
+    def doc(day):
+        p = root / "data" / "buzz" / day / f"{region}.json"
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+    def blocked(d):
+        return {e.split(":")[0].strip() for e in d.get("errors", []) if re.match(r"[\w.-]+\.\w+:", e)}
+
+    def host(it):
+        h = urllib.parse.urlparse(it.get("url") or "").netloc.lower()
+        return h[4:] if h.startswith("www.") else h
+
+    today = doc(date_str)
+    todo, filled = blocked(today), []
+    n_blocked = len(todo)
+    for back in range(1, 4):
+        if not todo:
+            break
+        prev = doc((date.fromisoformat(date_str) - timedelta(days=back)).isoformat())
+        if not prev:
+            continue
+        ok = todo - blocked(prev)
+        filled += [it for it in prev.get("items", []) if any(host(it) == d or host(it).endswith("." + d) for d in ok)]
+        todo -= ok
+    return filled, n_blocked, len(todo)
 
 
 def run(date_str, root):
@@ -702,6 +824,7 @@ def run(date_str, root):
     eng_ref = build_eng_reference(root, date_str)
     buzz_reg = load_buzz_registry(root)
     ig = ig_heat(root, date_str) if IG_ENABLED else None
+    disagree = label_disagreement(root, date_str)
     results, missing = {}, []
     for region in REGIONS:
         raw_path = raw_dir / f"{region}.json"
@@ -720,6 +843,8 @@ def run(date_str, root):
         eng_items = load_raw(eng_path)[0] if eng_path.exists() else []
         buzz_path = root / "data" / "buzz" / date_str / f"{region}.json"
         buzz_items = load_raw(buzz_path)[0] if buzz_path.exists() else []
+        filled, n_blocked, n_open = fill_blocked_sources(root, date_str, region)
+        buzz_items += filled
         buzz_items += [it for it in eng_items if it.get("media", "earned") == "earned"]
         owned_u = []
         for it in eng_items:
@@ -733,7 +858,11 @@ def run(date_str, root):
                                          buzz_sources=buzz_reg.get(region),
                                          baseline_w=[(d, v) for d, v in baseline.get(region + "@w", [])
                                                      if d < date_str][-BASELINE_WINDOW:],
-                                         buzz_items=buzz_items)
+                                         buzz_items=buzz_items,
+                                         trend=nss_trend(csv_path, region, date_str), disagree=disagree)
+        results[region]["buzz_blocked_sources"] = n_blocked
+        results[region]["buzz_filled_items"] = len(filled)
+        results[region]["buzz_unfilled_sources"] = n_open
         results[region]["sov_source"] = "objective" if mention_counts else "missing-neutral"
         results[region]["owned_engagement"] = round(sum(owned_u) / len(owned_u), 4) if owned_u else None
         if ig and region in ig:          # method 3: blend only where THIS block has an Instagram signal
@@ -754,6 +883,7 @@ def run(date_str, root):
     wsum = sum(REGION_WEIGHTS[r] for r in results)
     global_gmai = sum(REGION_WEIGHTS[r] / wsum * results[r]["GMAI"] for r in results)
     global_gmai = round(global_gmai, 2)
+    global_margin = round(math.sqrt(sum((REGION_WEIGHTS[r] / wsum * results[r]["margin"]) ** 2 for r in results)), 2)
 
     # Deltas vs most recent prior rows (before touching the CSV).
     deltas = {}
@@ -761,6 +891,14 @@ def run(date_str, root):
         cur = global_gmai if region == "GLOBAL" else results[region]["GMAI"]
         prev = prior_gmai(csv_path, region, date_str)
         deltas[region] = None if prev is None else round(cur - prev, 2)
+
+    # A move smaller than the combined error of both days is not a move the data can show.
+    clear = {}
+    for region in deltas:
+        prev = prior_rows(csv_path, region, date_str, 1)
+        pm = float(prev[0].get("margin") or 0) if prev else 0
+        m = global_margin if region == "GLOBAL" else results[region]["margin"]
+        clear[region] = abs(deltas[region]) > math.hypot(m, pm) if pm and deltas[region] is not None else None
 
     # Delta attribution: how many index points each component contributed to
     # today's move (exact per region; global = region-weighted aggregate,
@@ -802,18 +940,20 @@ def run(date_str, root):
         res = results[region]
         rows.append({
             "date": date_str, "region": region, "GMAI": f"{res['GMAI']:.2f}",
-            "NSS": f"{res['NSS']:.4f}", "Buzz": f"{res['components']['buzz']:.4f}",
+            "NSS": f"{res['NSS']:.4f}", "Buzz": f"{res['volume']:.4f}",
             "Engagement": f"{res['components']['engagement']:.4f}",
-            "SOV": f"{res['components']['sov']:.4f}",
+            "SOV": f"{res['sov_share']:.4f}",
             "delta": "" if deltas[region] is None else f"{deltas[region]:+.2f}",
             "band": res["band"],
+            "Sentiment": f"{res['components']['sentiment']:.4f}", "BuzzEff": f"{res['components']['buzz']:.4f}",
+            "SOVEff": f"{res['components']['sov']:.4f}", "margin": f"{res['margin']:.2f}",
         })
     global_sent = sum(REGION_WEIGHTS[r] / wsum * results[r]["components"]["sentiment"] for r in results)
     rows.append({
         "date": date_str, "region": "GLOBAL", "GMAI": f"{global_gmai:.2f}",
         "NSS": "", "Buzz": "", "Engagement": "", "SOV": "",
         "delta": "" if deltas["GLOBAL"] is None else f"{deltas['GLOBAL']:+.2f}",
-        "band": band_of(global_gmai),
+        "band": band_of(global_gmai), "margin": f"{global_margin:.2f}",
     })
     rows.sort(key=lambda r: (r["date"], r["region"] == "GLOBAL", r["region"]))
     with open(csv_path, "w", encoding="utf-8", newline="") as f:
@@ -837,14 +977,18 @@ def run(date_str, root):
     # Snapshot.
     snapshot = {
         "date": date_str,
+        "method": "v3.0",
+        "label_disagreement": None if disagree is None else round(disagree, 3),
         "regions": {
-            r: {**{k: v for k, v in res.items() if k != "v_today"}, "delta": deltas[r]}
+            r: {**{k: v for k, v in res.items() if k != "v_today"}, "delta": deltas[r], "delta_clear": clear[r]}
             for r, res in results.items()
         },
         "global": {
             "GMAI": global_gmai,
             "band": band_of(global_gmai),
+            "margin": global_margin,
             "delta": deltas["GLOBAL"],
+            "delta_clear": clear["GLOBAL"],
             "delta_attrib": global_attrib,
             "sentiment_weighted": round(global_sent, 4),
         },
@@ -859,16 +1003,16 @@ def run(date_str, root):
 
     # Compact results table.
     print(f"GMAI {date_str}")
-    print(f"{'region':<8}{'GMAI':>8}{'NSS':>9}{'Buzz':>7}{'Eng':>7}{'SOV':>7}{'delta':>8}  band")
+    print(f"{'region':<8}{'GMAI':>8}{'NSS':>9}{'Buzz':>7}{'Eng':>7}{'SOV':>7}{'delta':>8}{'±':>6}  band")
     for region in REGIONS:
         if region not in results:
             continue
         res, c = results[region], results[region]["components"]
         d = "-" if deltas[region] is None else f"{deltas[region]:+.2f}"
         print(f"{region:<8}{res['GMAI']:>8.2f}{res['NSS']:>9.4f}{c['buzz']:>7.3f}"
-              f"{c['engagement']:>7.3f}{c['sov']:>7.3f}{d:>8}  {res['band']}")
+              f"{c['engagement']:>7.3f}{c['sov']:>7.3f}{d:>8}{res['margin']:>6.1f}  {res['band']}")
     dg = "-" if deltas["GLOBAL"] is None else f"{deltas['GLOBAL']:+.2f}"
-    print(f"{'GLOBAL':<8}{global_gmai:>8.2f}{'':>9}{'':>7}{'':>7}{'':>7}{dg:>8}  {band_of(global_gmai)}")
+    print(f"{'GLOBAL':<8}{global_gmai:>8.2f}{'':>9}{'':>7}{'':>7}{'':>7}{dg:>8}{global_margin:>6.1f}  {band_of(global_gmai)}")
     if missing:
         print(f"missing blocks (weights renormalized): {', '.join(missing)}")
     if triggers:
@@ -881,8 +1025,46 @@ def run(date_str, root):
     return 0
 
 
+def rebuild(root):
+    """Re-score the whole series with the current formula. Rows older than the kept raw
+    data are converted from their measured columns; the rest is recomputed from the files."""
+    root = Path(root)
+    csv_path = root / "data" / "index" / "gmai_timeseries.csv"
+    with open(csv_path, "r", encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    full = sorted(d.name for d in (root / "data" / "raw").iterdir() if (root / "data" / "sentiment" / d.name).exists())
+    last, out = {}, []
+    for day in sorted({r["date"] for r in rows if r["date"] not in full}):
+        today = {r["region"]: r for r in rows if r["date"] == day and r["region"] != "GLOBAL"}
+        vals = {}
+        for region, r in today.items():
+            nss, vol, eng, share = (float(r[k]) for k in ("NSS", "Buzz", "Engagement", "SOV"))
+            neutral = 1.0 / 19
+            if day < SOV_COMPARABLE_FROM:
+                share = neutral                      # those counts were not comparable
+            comp, val = score(nss, vol, eng, share, neutral)   # sample size not kept: no shrinkage, no margin
+            vals[region] = round(val, 2)
+            r.update(GMAI=f"{val:.2f}", band=band_of(val), Sentiment=f"{comp['sentiment']:.4f}",
+                     BuzzEff=f"{comp['buzz']:.4f}", SOVEff=f"{comp['sov']:.4f}", margin="")
+        ws = sum(REGION_WEIGHTS[x] for x in vals)
+        g = sum(REGION_WEIGHTS[x] / ws * v for x, v in vals.items())
+        vals["GLOBAL"] = round(g, 2)
+        today["GLOBAL"] = {"date": day, "region": "GLOBAL", "GMAI": f"{g:.2f}", "band": band_of(g)}
+        for region, r in today.items():
+            r["delta"] = f"{vals[region] - last[region]:+.2f}" if region in last else ""
+            out.append(r)
+        last.update(vals)
+    with open(csv_path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CSV_HEADER, restval="", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(out)
+    for day in full:
+        run(day, root)
+    return 0
+
+
 def selftest():
-    """Reproduce methodology §3.6 (v2.1). PASS → exit 0, FAIL → exit 2."""
+    """Reproduce methodology §3.6 (v3). PASS → exit 0, FAIL → exit 2."""
     ref = date(2026, 1, 2)
     items = [
         {"id": "i1", "tier": "T1", "source_type": "news", "published_at": "2026-01-02"},
@@ -909,21 +1091,24 @@ def selftest():
             weng_den += w
         v_today += CHANNEL_WEIGHTS[source_channel(it)] * recency_weight(it.get("published_at"), ref)
     nss = wsm / total_w
-    sentiment = (nss + 1.0) / 2.0
     engagement = weng_num / weng_den
-    gmai = 100.0 * (W_SENT * sentiment + W_BUZZ * 0.62 + W_ENG * engagement + W_SOV * 0.18)
+    _, gmai = score(nss, 0.62, engagement, 0.18, 1.0 / 9)
 
     checks = [
         ("NSS", nss, 0.4170, 0.005),
         ("V_today", v_today, 2.4762, 0.01),
         ("Engagement", engagement, 0.37, 0.005),
-        ("GMAI_NEA", gmai, 53.43, 0.2),
+        ("GMAI_NEA", gmai, 62.38, 0.2),
+        ("neutral brand", score(0, 0.5, 0.5, 1 / 19, 1 / 19)[1], 50, 1e-6),
+        ("loud scandal minus quiet scandal", min(0, score(-0.7, 0.95, 0.5, 0.15, 1 / 19)[1] - score(-0.7, 0.2, 0.5, 0.15, 1 / 19)[1]), -5.25, 0.01),
+        ("loud praise minus quiet praise", score(0.7, 0.95, 0.5, 0.05, 1 / 19)[1] - score(0.7, 0.2, 0.5, 0.05, 1 / 19)[1], 5.25, 0.01),
+        ("thin-sample shrinkage", shrink_nss(-1.0, 1.0, -0.2), -0.4, 1e-9),
     ]
     ok_all = True
     for name, got, target, tol in checks:
         ok = abs(got - target) <= tol
         ok_all = ok_all and ok
-        print(f"selftest §3.6 v2.1: {name}={got:.4f} (target {target}±{tol}) {'ok' if ok else 'MISMATCH'}")
+        print(f"selftest §3.6 v3: {name}={got:.4f} (target {target}±{tol}) {'ok' if ok else 'MISMATCH'}")
     # §3.2c-ig regional Instagram fixture: a Korean ambassador whose Gucci post out-performs
     # her own baseline (NEA up), @gucci posts captioned Milan vs Seoul, nothing for SEA/NA.
     end = date(2026, 1, 2)
@@ -952,10 +1137,13 @@ def main():
     parser.add_argument("date", nargs="?", help="YYYY-MM-DD")
     parser.add_argument("--root", default=".", help="project root (default: current directory)")
     parser.add_argument("--selftest", action="store_true", help="reproduce the §3.6 regression example")
+    parser.add_argument("--rebuild", action="store_true", help="re-score the whole time series")
     args = parser.parse_args()
 
     if args.selftest:
         sys.exit(selftest())
+    if args.rebuild:
+        sys.exit(rebuild(args.root))
     if not args.date:
         parser.error("date is required unless --selftest")
     try:

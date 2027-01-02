@@ -13,6 +13,8 @@ DATE = $1 or today (YYYY-MM-DD). Execute strictly in order; every stage persists
 
 2. SENTIMENT (parallel ×4): after step 1 completes, use the sentiment-classifier subagent per block in parallel (NEA, SEA, NA, EU), passing REGION and DATE. Each writes data/sentiment/{DATE}/{REGION}.json.
 
+2.5 LABEL CHECK: run `python scripts/label_check.py {DATE}` (Bash), then use the sentiment-classifier subagent once with MODE=label-check and DATE. It labels the sample again without seeing the first labels → data/label_check/{DATE}.json. The index script turns the disagreement into the error margin. If this step fails, go on without it.
+
 3. INDEX: use the index-analyst subagent once, passing DATE. It runs `python scripts/compute_gmai.py {DATE}` — script-computed GMAI, deltas, bands, triggers, component breakdowns. Never compute the index by LLM arithmetic.
 
 4. INTERPRET + REVIEW (parallel ×2, strict separation of duties): in ONE parallel batch,
