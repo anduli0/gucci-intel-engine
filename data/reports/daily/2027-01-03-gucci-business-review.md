@@ -10,9 +10,7 @@
 
 ## 1. 오늘의 판정
 
-네 권역 모두 비판이 여전히 우세하고, 발언 논란에 권역마다 다른 불만이 더해졌다 — 북미는 품질[1], 한국과 중국은 미판매 재고[2][3], 동남아는 불매 이야기[4], 유럽은 고객 신뢰다[5]. 다만 미판매 재고 15만 7,000점은 구찌만이 아니라 케링 그룹 전체 수치다[2].
-
-![발언 논란과 케링 그룹의 미판매 제품 15만 7,000점을 함께 다룬 기사(1/1)](https://img.seoul.co.kr//img/upload/2027/01/01/SSC_20270101094848_O2.jpg "서울신문|https://www.seoul.co.kr/news/international/2027/01/01/20270101500012")
+네 권역 모두 비판이 여전히 우세하고, 발언 논란에 권역마다 다른 불만이 더해졌다 — 북미는 품질[1], 한국과 중국은 미판매 재고[2][3], 동남아는 불매 이야기[4], 유럽은 고객 신뢰다[5]. 새로 더해진 불만이 발언 논란에 견주어 얼마나 큰지는 주제별로 세어 보면 드러난다.
 
 ```chart
 type: bar
@@ -25,13 +23,16 @@ unit: 건
 품질 | 16
 앰버서더와 행사 | 8
 디자인과 컬렉션 | 3
-read: '경영진 발언' 얘기가 60건으로 가장 많았다. 주제가 뚜렷한 자료의 41%다. 그다음은 '가격과 값어치' 34건, '재고 처분과 환경' 31건이다. 얼마나 많이 얘기됐는지를 보여 줄 뿐, 좋은 얘기인지 나쁜 얘기인지는 나타내지 않는다.
 note: 자료: 자체 집계, 이날 자료 228건 중 주제가 뚜렷한 145건 기준. 한 건이 여러 주제에 들어갈 수 있다
 ```
 
+경영진 발언이 60건으로 여전히 가장 많지만, 주제가 뚜렷한 자료에서 차지하는 비중은 41%다. 가격과 값어치(34건), 재고 처분(31건), 품질(16건)이 그 뒤를 이으며 논란이 말에서 제품과 회사 운영으로 넓어지고 있다. 다만 재고 비판에 나오는 미판매 제품 15만 7,000점은 구찌만이 아니라 케링 그룹 전체 수치다[2].
+
+![발언 논란과 케링 그룹의 미판매 제품 15만 7,000점을 함께 다룬 기사(1/1)](https://img.seoul.co.kr//img/upload/2027/01/01/SSC_20270101094848_O2.jpg "서울신문|https://www.seoul.co.kr/news/international/2027/01/01/20270101500012")
+
 ## 2. 근거와 반론
 
-품질에 대한 의심은 최상위 고객을 넘어 일반 고객에게 번질 수 있다(가설) — 로이터도 최상위가 아닌 쇼핑객들이 가격 인상을 문제로 꼽았다고 전했다[6]. 물론 반응은 글 하나에 몰려 있고, 좋아요가 많다고 판매가 줄었다는 뜻은 아니다.
+이 가운데 품질에 대한 의심은 최상위 고객을 넘어 일반 고객에게 번질 수 있다(가설) — 로이터도 최상위가 아닌 쇼핑객들이 가격 인상을 문제로 꼽았다고 전했다[6]. 물론 아직 널리 퍼졌다고 보기는 이르다. 블루스카이에서 좋아요를 많이 받은 글들을 견주어 보면 쏠림이 크다.
 
 ```chart
 type: bar
@@ -42,9 +43,10 @@ unit: 개
 구찌 임원을 소재로 한 농담 | 119
 비판에 동조한 글 | 92
 럭셔리 품질을 되짚은 글 | 56
-read: 원글의 좋아요가 나머지 네 글을 크게 앞선다. 다만 이 수치만으로는 같은 불만을 가진 사람이 얼마나 되는지 알 수 없다.
 note: 1월 2일 블루스카이 글의 좋아요 수, 수집한 글 가운데 상위 5개 [1][7][8][9][10]
 ```
+
+품질을 비판한 원글은 좋아요 8,559개를 받았지만, 나머지 네 글은 모두 200개를 넘지 못했다. 반응이 글 하나에 몰려 있어서 같은 불만을 가진 사람이 얼마나 되는지는 알 수 없다. 좋아요가 많다고 판매가 줄었다는 뜻도 아니다.
 
 ## 3. 내일 볼 것
 
@@ -123,9 +125,7 @@ The row has widened from what executives said to what Gucci makes. On 2 January 
 
 ## 1. Verdict
 
-Criticism still leads in all four regions, each adding its own complaint: quality in North America[1], unsold stock in Korea and China[2][3], boycott talk in Southeast Asia[4], client trust in Europe[5]. The 157,000 unsold items are Kering-wide[2].
-
-![menswear writer's critique of how Gucci goods are made and their value (1/2)](https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ks3gpa6ftoyaq7hmf6c4qx4c/bafkreie7pvp5h5le7sioryd3tllkikaz62ppmryc5kdhculuixgzrcxrta "Bluesky (dieworkwear)|https://bsky.app/profile/dieworkwear.bsky.social/post/3n643axrin22i")
+Criticism still leads in all four regions, each adding its own complaint: quality in North America[1], unsold stock in Korea and China[2][3], boycott talk in Southeast Asia[4], client trust in Europe[5]. Counting items by topic shows how large these new complaints are next to the remarks.
 
 ```chart
 type: bar
@@ -138,13 +138,16 @@ Results and shares | 17
 Quality | 16
 Ambassadors and events | 8
 Design and collections | 3
-read: The topic that came up most was 'Executives' remarks': 60 items, or 41% of those with a clear topic. 'Price and value' (34) and 'Unsold stock, environment' (31) follow. It shows how much a topic was discussed, not whether the talk was good or bad.
 note: Source: our own count of the day's items with a clear topic (145 of 228); one item can fall under several
 ```
 
+Executives' remarks still lead with 60 items, but that is 41% of those with a clear topic. Price and value (34), unsold stock (31) and quality (16) follow, so the row is moving from words to products and conduct. The 157,000 unsold items behind the stock criticism are Kering-wide[2].
+
+![menswear writer's critique of how Gucci goods are made and their value (1/2)](https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ks3gpa6ftoyaq7hmf6c4qx4c/bafkreie7pvp5h5le7sioryd3tllkikaz62ppmryc5kdhculuixgzrcxrta "Bluesky (dieworkwear)|https://bsky.app/profile/dieworkwear.bsky.social/post/3n643axrin22i")
+
 ## 2. Counterpoint
 
-Quality doubt could carry the damage beyond top clients (hypothesis): Reuters reported shoppers below the top tier citing price rises[6]. But the reaction sits in one post, and likes are not lost sales.
+Of these, quality doubt could carry the damage beyond top clients (hypothesis): Reuters reported shoppers below the top tier citing price rises[6]. It is too early to call it widespread, as the most-liked Bluesky posts show.
 
 ```chart
 type: bar
@@ -155,9 +158,10 @@ Post praising the critique | 173
 Joke about a Gucci executive | 119
 Post endorsing the critique | 92
 Post reflecting on luxury quality | 56
-read: The original post's likes far exceed those of the other four. These figures alone do not show how many people share the complaint.
 note: Likes on Bluesky posts dated 2 January, top five among those collected [1][7][8][9][10]
 ```
+
+The original critique drew 8,559 likes; none of the other four reached 200. With the reaction in one post, we cannot tell how many share the complaint, and likes are not lost sales.
 
 ## 3. Watch
 
