@@ -262,6 +262,8 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .repview th{background:var(--panel2);color:var(--gold)}
 .repview a{color:var(--blue);word-break:break-all}
 .repview .l0{display:block}
+.repview .notes{margin:14px 0}
+.repview .notes summary{cursor:pointer;color:var(--gold);font-size:14px;padding:10px 0}
 .repview .l1{display:block;padding-left:1.2em}
 .repview .l2{display:block;padding-left:2.4em;color:#cfc8b8}
 .repview p{margin:8px 0}
@@ -306,9 +308,10 @@ body.ro .robadge{display:inline-block}
   .replist .repbar .now{flex:1;min-width:0;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .replist .repbar .arr{color:var(--gold-dim);font-size:11px}
   .replist.folded>:not(.repbar){display:none}
-  .repview{max-height:80vh}
+  .repview .l1{padding-left:.5em}
+  .repview .l2{padding-left:.9em}
+  .repview{max-height:calc(var(--vh,1vh)*80)}
   .repview{padding:16px 14px;font-size:14.5px;overflow-x:auto}
-  .repview figure.mdfig img{max-height:60vh}
   table.gt td,table.gt th{padding:5px 7px;font-size:11px}
   .calitem{flex-direction:column;gap:6px}
   .calitem .cd{min-width:0}
@@ -1464,6 +1467,11 @@ function fitText(els, width){
     el.replaceChildren(frag);
   }
 }
+// Phone browsers hide and show their bars while scrolling, which changes vh and made the report box
+// and photos grow and shrink. Keep the height from page load; renew it only when the width changes.
+let vhW=0;
+function setVh(){ if(innerWidth!==vhW){ vhW=innerWidth; document.documentElement.style.setProperty('--vh',innerHeight/100+'px'); } }
+setVh(); addEventListener('resize',setVh);
 // Refit when the column width changes (phone rotation, window resize) or web fonts arrive.
 const fitRO=new ResizeObserver(es=>es.forEach(e=>{ if(e.target.clientWidth && e.target.clientWidth!==e.target._fitW) watchFit(e.target); }));
 function watchFit(root){
@@ -1564,7 +1572,7 @@ function chartTip(e){ // nearest point to the finger / cursor
   tip.style.left=px+'%'; tip.style.transform=`translateX(${-px}%)`; el.classList.add('on');
 }
 function renderMd(text){
-  const lines=text.split(/\r?\n/); let out=[],tbl=[],para=[],chart=null;
+  const lines=text.split(/\r?\n/); let out=[],tbl=[],para=[],chart=null,notes=false;
   const flushPara=()=>{ if(para.length){ out.push('<p>'+para.join(' ')+'</p>'); para=[]; } };
   const flushTbl=()=>{ if(!tbl.length) return;
     let h='<table>';
@@ -1582,7 +1590,10 @@ function renderMd(text){
     flushTbl();
     if(tx.trim()===''){ flushPara(); continue; }
     let m;
-    if(m=tx.match(/^#{1,2}\s+(.*)/)){ flushPara(); out.push(`<h1m>${linkify(esc(m[1]))}</h1m>`); continue; }
+    if(m=tx.match(/^#{1,2}\s+(.*)/)){ flushPara();
+      if(notes){ out.push('</details>'); notes=false; }
+      if(/^(\d+\.\s*)?(주석|Notes)$/.test(m[1].trim())){ notes=true; out.push(`<details class="notes"><summary>${esc(m[1])}</summary>`); continue; } // opens on tap
+      out.push(`<h1m>${linkify(esc(m[1]))}</h1m>`); continue; }
     if(m=tx.match(/^#{3,6}\s+(.*)/)){ flushPara(); out.push(`<h2m>${linkify(esc(m[1]))}</h2m>`); continue; }
     const s=tx.trim();
     const fig=/^!\[([^\]]*)\]\((\S+?)(?:\s+"([^"]*)")?\)\s*$/.exec(s.trim());
@@ -1603,6 +1614,7 @@ function renderMd(text){
     }
   }
   flushPara(); flushTbl();
+  if(notes) out.push('</details>');
   return out.join('');
 }
 // keep-all still allows a break at punctuation ("했다" / "[11]."). An invisible
