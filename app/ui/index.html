@@ -44,6 +44,13 @@ header h1{font-family:var(--serif);font-size:22px;color:var(--gold);font-weight:
 header h1 small{font-weight:400;font-size:13px;letter-spacing:.45em;color:var(--gold-dim);margin-left:10px}
 header .sub{color:var(--ink-dim);font-size:12px}
 header .right{margin-left:auto;display:flex;gap:8px;align-items:center}
+#bgmBtn{width:36px;height:36px;flex:none;border-radius:50%;border:1px solid var(--gold-dim);background:var(--panel2);color:var(--gold);padding:0;display:grid;place-items:center;cursor:pointer}
+#bgmBtn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#bgmBtn .off,#bgmBtn.on .on{display:block}#bgmBtn .on,#bgmBtn.on .off{display:none}
+#bgmBtn.fl{position:fixed;top:12px;right:26px;z-index:60}
+#bgmBox{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 12px 0}
+#bgmBox iframe{width:356px;max-width:100%;height:200px;border:1px solid var(--line);border-radius:10px;background:#000}
+#bgmBox p{font-size:12.5px;color:var(--ink-dim);text-align:center}#bgmBox a{color:var(--gold)}
 .langtog{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .langtog button{background:none;border:none;color:var(--ink-dim);padding:6px 12px;font-size:12px;cursor:pointer;font-family:inherit;letter-spacing:.06em}
 .langtog button.on{background:var(--panel2);color:var(--gold)}
@@ -350,6 +357,7 @@ body.ro .robadge{display:inline-block}
       <button id="lang-en" onclick="setLang('en')">EN</button>
     </div>
     <button class="ghost" id="btnRefresh" onclick="refreshAll()"></button>
+    <button id="bgmBtn" onclick="bgmToggle()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
   </div>
 </header>
 <nav>
@@ -366,6 +374,7 @@ body.ro .robadge{display:inline-block}
   <button id="tab-guide" onclick="showTab('guide')"></button>
   <button id="tab-run" onclick="showTab('run')"></button>
 </nav>
+<div id="bgmBox" class="hidden"></div>
 <main>
 
 <section id="view-dash">
@@ -503,6 +512,7 @@ const STR = {
       '주의_down':'부정 신호 누적 — 원인 점검 전 대형 집행은 보류 권장.',
       '경고_up':'경고 구간 — 반등 신호가 있어도 평판 리스크 대응이 최우선.',
       '경고_down':'평판 리스크 구간 — 즉시 이벤트 대응 실행 권장.'},
+    bgmOn:'배경음악 켜기', bgmOff:'배경음악 끄기', bgmTap:'소리가 안 나면 위 화면의 재생 버튼을 한 번 눌러 주세요.', bgmErr:'이 노래는 유튜브 밖에서 재생이 막혀 있습니다.', bgmOpen:'유튜브에서 듣기',
     back:'← 목록으로', share:'공유', repList:'목록', chartTable:'표로 보기', chartUnit:'단위: ', shareCopied:'링크 복사됨',
     footOwner:'본 시스템과 모든 리포트·지수·데이터·분석물의 소유권은 MINKYU AN과 MIRU KIM에게 있음.<br>ⓒ 2026 MINKYU AN &amp; MIRU KIM. All Rights Reserved. 무단 복제·전재·재배포 금지.',
     upd:'업데이트',
@@ -588,6 +598,7 @@ const STR = {
       '주의_down':'Negative signals accumulating — hold major spend until causes are checked.',
       '경고_up':'Alert band — reputation-risk response still comes first despite the bounce.',
       '경고_down':'Reputation-risk zone — run Event Response immediately.'},
+    bgmOn:'Play music', bgmOff:'Mute music', bgmTap:'No sound? Tap the play button above once.', bgmErr:'This song cannot be played outside YouTube.', bgmOpen:'Listen on YouTube',
     back:'← Back to list', share:'Share', repList:'List', chartTable:'View as table', chartUnit:'Unit: ', shareCopied:'Link copied',
     footOwner:'This system and all reports, indices, data and analysis herein are the property of MINKYU AN and MIRU KIM.<br>ⓒ 2026 MINKYU AN &amp; MIRU KIM. All Rights Reserved. Unauthorized reproduction or redistribution prohibited.',
     upd:'UPDATED',
@@ -647,7 +658,7 @@ function applyChrome(){
   $('lang-en').classList.toggle('on', LANG==='en');
   $('btnRefresh').textContent=t().refresh;
   for(const k of ['dash','sp','xmas','news','lux','prod','cal','amb','cd','rep','guide','run']) $('tab-'+k).textContent=t().tabs[k];
-  $('gmaiNote').textContent=t().gmaiNote;
+  $('gmaiNote').textContent=t().gmaiNote; bgmLabel();
   $('footOwner').innerHTML=t().footOwner;
   $('trigTitle').textContent=t().trig; $('sigTitle').textContent=t().sig; $('chartTitle').textContent=t().chart; $('gapTitle').textContent=t().gap;
   $('sovTitle').textContent=t().sov; $('mixTitle').textContent=t().mix; $('prevTitle').textContent=t().prev;
@@ -680,6 +691,34 @@ function showTab(tb){
   if(tb==='guide') renderGuide();
   if(tb==='run') pollRun();
 }
+// Background music: YouTube's own player, kept visible as YouTube requires; the button in the header pauses and resumes it.
+const BGM_ID='pPddINWB3P4';
+let bgm=null, bgmOn=false;
+function bgmLabel(){ const b=$('bgmBtn'), l=bgmOn?t().bgmOff:t().bgmOn; b.classList.toggle('on',bgmOn); b.title=l; b.setAttribute('aria-label',l); b.setAttribute('aria-pressed',bgmOn); bgmPlace(); }
+function bgmPlace(){ // header scrolled away: float above the page (body level, the header sits under the report)
+  const b=$('bgmBtn'), h=document.querySelector('header'), fl=!!bgm && window.scrollY>h.offsetHeight;
+  if(fl!==b.classList.contains('fl')){ b.classList.toggle('fl',fl); (fl?document.body:h.querySelector('.right')).appendChild(b); }
+}
+function bgmSay(h){ $('bgmBox').querySelector('p').innerHTML=h; }
+function bgmToggle(){
+  const box=$('bgmBox');
+  if(!bgm){
+    // the frame is created inside the tap itself: browsers allow sound only then
+    box.innerHTML=`<iframe id="bgmFrame" title="YouTube" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/${BGM_ID}?autoplay=1&playsinline=1&loop=1&playlist=${BGM_ID}&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe><p></p>`;
+    box.classList.remove('hidden');
+    bgm={};
+    window.onYouTubeIframeAPIReady=()=>{ bgm=new YT.Player('bgmFrame',{events:{
+      onStateChange:e=>{ if(e.data===1||e.data===2){ bgmOn=e.data===1; if(bgmOn) bgmSay(''); bgmLabel(); } },
+      onError:()=>{ bgmOn=false; bgmLabel(); bgmSay(`${t().bgmErr} <a href="https://music.youtube.com/watch?v=${BGM_ID}" target="_blank" rel="noopener">${t().bgmOpen}</a>`); }}}); };
+    const sc=document.createElement('script'); sc.src='https://www.youtube.com/iframe_api'; document.head.appendChild(sc);
+    setTimeout(()=>{ if(!bgmOn && !$('bgmBox').querySelector('p').innerHTML) bgmSay(t().bgmTap); },3500);
+    bgmPlace(); return;
+  }
+  if(!bgm.playVideo) return;
+  if(bgmOn){ bgm.pauseVideo(); if(window.scrollY<box.offsetTop) box.classList.add('hidden'); } // further down, hiding it would make the text jump
+  else { box.classList.remove('hidden'); bgm.playVideo(); setTimeout(()=>{ if(!bgmOn) bgmSay(t().bgmTap); },2500); }
+}
+window.addEventListener('scroll',bgmPlace,{passive:true});
 // relative fetches so the app works both at / (local) and under /gucci/ (public funnel)
 // Answers are kept for 5 minutes so switching tabs is instant; the refresh button clears them.
 const JCACHE=new Map();
