@@ -1488,11 +1488,12 @@ function watchFit(root){
   fitRO.observe(root);
   root._fitIO?.disconnect();
   if(!width){ root._fitW=0; return; }
+  const box=getComputedStyle(root).maxHeight==='none' ? null : root; // special/CD reports scroll with the page, not in a box
   const io=root._fitIO=new IntersectionObserver(es=>{
     const near=es.filter(e=>e.isIntersecting).map(e=>e.target);
     near.forEach(el=>io.unobserve(el));
     if(near.length) fitText(near, width);
-  },{root, rootMargin:'600px 0px'});
+  },{root:box, rootMargin:'600px 0px'});
   root.querySelectorAll('p,.l0,.l1,.l2').forEach(el=>{ if(!el.querySelector('a')) io.observe(el); }); // link lists wrap normally
 }
 let fitFonts=0;
@@ -1716,8 +1717,8 @@ async function pollRun(){
 }
 function refreshAll(){ REP_CACHE.clear(); JCACHE.clear(); loadDash(); if(curTab==='rep')loadReports(); if(curTab==='sp')loadSpecial(); if(curTab==='news')loadNews(); if(curTab==='lux')loadLux(); if(curTab==='prod')loadProd(); if(curTab==='cal')loadCal(); if(curTab==='amb')loadAmb(); if(curTab==='cd')loadCd(); if(curTab==='guide')renderGuide(); pollRun(); }
 applyChrome(); renderGuide(); loadDash(); pollRun(); openShared();
-setTimeout(()=>['/api/news','/api/reports','/api/luxury'].forEach(u=>jget(u).catch(()=>{})), 1500); // ready before the tab is tapped
-setTimeout(()=>jget('/api/reports').then(d=>preload(d.reports.filter(r=>r.category==='special'))).catch(()=>{}), 2500);
+setTimeout(()=>['/api/reports','/api/events','/api/news','/api/luxury'].forEach(u=>jget(u).catch(()=>{})), 800); // ready before the tab is tapped
+setTimeout(()=>jget('/api/reports').then(d=>preload(d.reports.filter(r=>r.category==='special'))).catch(()=>{}), 1500);
 
 </script>
 <script src="xmas/xmas.js"></script>
