@@ -18,6 +18,10 @@ NEVER wrap it in an object or an outer array (`[{"items": [...]}]` silently
 zeroed a whole region's labels on 2026-07-05). Every record MUST carry the
 exact item id from the raw pool.
 
+MODE=label-check: read data/label_check/{DATE}-items.json instead, label every item by the same rules, and save
+the same flat array to data/label_check/{DATE}.json. This is a blind second opinion: NEVER open
+data/sentiment/{DATE}/ in this mode.
+
 Return: the file path and counts of +1/0/−1 with magnitude split.
 
 Common rules (always apply):

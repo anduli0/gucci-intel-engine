@@ -1,21 +1,27 @@
 {
   "date": "2026-12-21",
+  "method": "v3.0",
+  "label_disagreement": null,
   "regions": {
     "NEA": {
-      "GMAI": 46.68,
+      "GMAI": 47.36,
       "band": "중립",
+      "margin": 12.43,
       "NSS": -0.1581,
+      "NSS_adj": -0.1667,
       "components": {
-        "sentiment": 0.421,
-        "buzz": 0.9085,
+        "sentiment": 0.4166,
+        "buzz": 0.4243,
         "engagement": 0.5062,
-        "sov": 0.0987
+        "sov": 0.6269
       },
+      "volume": 0.9085,
+      "sov_share": 0.0987,
       "contrib": {
-        "sentiment": 18.94,
-        "buzz": 18.17,
+        "sentiment": 18.75,
+        "buzz": 8.49,
         "engagement": 7.59,
-        "sov": 1.97
+        "sov": 12.54
       },
       "sov_known": true,
       "engagement_known": true,
@@ -85,31 +91,39 @@
       "buzz_method": "v2.4-influence-weighted",
       "buzz_weighted_baseline_days": 30,
       "buzz_scan_items": 726,
+      "buzz_blocked_sources": 0,
+      "buzz_filled_items": 0,
+      "buzz_unfilled_sources": 0,
       "sov_source": "objective",
       "owned_engagement": 0.5643,
       "delta_attrib": {
-        "sentiment": -2.86,
-        "buzz": -0.37,
+        "sentiment": -2.25,
+        "buzz": -0.9,
         "engagement": 0.12,
-        "sov": 0.01
+        "sov": -0.28
       },
-      "delta": -3.1
+      "delta": -3.31,
+      "delta_clear": false
     },
     "SEA": {
-      "GMAI": 22.88,
+      "GMAI": 29.69,
       "band": "경고",
+      "margin": 7.32,
       "NSS": -1.0,
+      "NSS_adj": -0.7311,
       "components": {
-        "sentiment": 0.0,
-        "buzz": 0.6634,
+        "sentiment": 0.1345,
+        "buzz": 0.2575,
         "engagement": 0.5157,
-        "sov": 0.0936
+        "sov": 0.5377
       },
+      "volume": 0.6634,
+      "sov_share": 0.0936,
       "contrib": {
-        "sentiment": 0.0,
-        "buzz": 13.27,
+        "sentiment": 6.05,
+        "buzz": 5.15,
         "engagement": 7.74,
-        "sov": 1.87
+        "sov": 10.75
       },
       "sov_known": true,
       "engagement_known": true,
@@ -161,31 +175,39 @@
       "buzz_method": "v2.4-influence-weighted",
       "buzz_weighted_baseline_days": 30,
       "buzz_scan_items": 447,
+      "buzz_blocked_sources": 0,
+      "buzz_filled_items": 0,
+      "buzz_unfilled_sources": 0,
       "sov_source": "objective",
       "owned_engagement": 0.5643,
       "delta_attrib": {
-        "sentiment": 0.0,
-        "buzz": -3.92,
+        "sentiment": -3.1,
+        "buzz": 0.25,
         "engagement": -0.5,
-        "sov": 0.33
+        "sov": -0.01
       },
-      "delta": -4.08
+      "delta": -3.37,
+      "delta_clear": false
     },
     "NA": {
-      "GMAI": 40.5,
+      "GMAI": 43.08,
       "band": "주의",
+      "margin": 10.78,
       "NSS": -0.2866,
+      "NSS_adj": -0.2818,
       "components": {
-        "sentiment": 0.3567,
-        "buzz": 0.7691,
+        "sentiment": 0.3591,
+        "buzz": 0.3924,
         "engagement": 0.4895,
-        "sov": 0.086
+        "sov": 0.5865
       },
+      "volume": 0.7638,
+      "sov_share": 0.086,
       "contrib": {
-        "sentiment": 16.05,
-        "buzz": 15.38,
+        "sentiment": 16.16,
+        "buzz": 7.85,
         "engagement": 7.34,
-        "sov": 1.72
+        "sov": 11.73
       },
       "sov_known": true,
       "engagement_known": true,
@@ -248,31 +270,39 @@
       "buzz_method": "v2.4-influence-weighted",
       "buzz_weighted_baseline_days": 30,
       "buzz_scan_items": 739,
+      "buzz_blocked_sources": 0,
+      "buzz_filled_items": 0,
+      "buzz_unfilled_sources": 0,
       "sov_source": "objective",
       "owned_engagement": 0.5643,
       "delta_attrib": {
-        "sentiment": -6.39,
-        "buzz": 3.96,
+        "sentiment": -3.82,
+        "buzz": -1.38,
         "engagement": -0.04,
-        "sov": 0.15
+        "sov": -0.03
       },
-      "delta": -2.32
+      "delta": -5.27,
+      "delta_clear": false
     },
     "EU": {
-      "GMAI": 43.6,
+      "GMAI": 43.95,
       "band": "주의",
+      "margin": 11.07,
       "NSS": -0.2051,
+      "NSS_adj": -0.2408,
       "components": {
-        "sentiment": 0.3974,
-        "buzz": 0.8306,
+        "sentiment": 0.3796,
+        "buzz": 0.4036,
         "engagement": 0.5133,
-        "sov": 0.0703
+        "sov": 0.5546
       },
+      "volume": 0.8009,
+      "sov_share": 0.0703,
       "contrib": {
-        "sentiment": 17.88,
-        "buzz": 16.61,
+        "sentiment": 17.08,
+        "buzz": 8.07,
         "engagement": 7.7,
-        "sov": 1.41
+        "sov": 11.09
       },
       "sov_known": true,
       "engagement_known": true,
@@ -326,38 +356,44 @@
       "buzz_method": "v2.4-influence-weighted",
       "buzz_weighted_baseline_days": 30,
       "buzz_scan_items": 916,
+      "buzz_blocked_sources": 0,
+      "buzz_filled_items": 0,
+      "buzz_unfilled_sources": 0,
       "sov_source": "objective",
       "owned_engagement": 0.5643,
       "delta_attrib": {
-        "sentiment": 2.61,
-        "buzz": 8.65,
+        "sentiment": 1.31,
+        "buzz": 0.76,
         "engagement": 0.15,
-        "sov": 0.03
+        "sov": 0.16
       },
-      "delta": 11.44
+      "delta": 2.39,
+      "delta_clear": false
     }
   },
   "global": {
-    "GMAI": 41.42,
+    "GMAI": 43.21,
     "band": "주의",
-    "delta": 1.05,
+    "margin": 6.05,
+    "delta": -2.22,
+    "delta_clear": false,
     "delta_attrib": {
-      "sentiment": -1.87,
-      "buzz": 2.81,
+      "sentiment": -1.75,
+      "buzz": -0.42,
       "engagement": 0.01,
-      "sov": 0.09
+      "sov": -0.06
     },
-    "sentiment_weighted": 0.3478
+    "sentiment_weighted": 0.358
   },
   "missing_blocks": [],
   "triggers": [
-    "SEA in 경고 band (GMAI=22.88)"
+    "SEA in 경고 band (GMAI=29.69)"
   ],
   "triggers_v2": [
     {
       "code": "band_alert",
       "region": "SEA",
-      "gmai": 22.88
+      "gmai": 29.69
     }
   ],
   "region_weights_used": {
