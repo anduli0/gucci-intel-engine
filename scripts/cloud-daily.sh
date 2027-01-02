@@ -59,6 +59,7 @@ desk() {
 export_site() {
   pip install --quiet pillow numpy >/dev/null 2>&1 || true
   python scripts/add_figures.py || echo "WARN: figures failed"
+  python scripts/charts.py || echo "WARN: charts failed"
   python app/server.py --port 8790 &
   SRV=$!
   sleep 3
@@ -143,6 +144,7 @@ desk "/daily-brief" "$D-luxury-brief.md"
 # Magazine layout: one photo per section in every report (deterministic, hotlinked og:image).
 pip install --quiet pillow numpy >/dev/null 2>&1 || true
 python scripts/add_figures.py || echo "WARN: figures failed"
+python scripts/charts.py || echo "WARN: charts failed"
 
 # Honesty gate: the cycle only "succeeded" if today's daily brief was actually
 # produced. This is the same artifact daily.yml's guard checks. If it is missing

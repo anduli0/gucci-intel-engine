@@ -213,25 +213,12 @@ Gucci apologised this week, but it has not removed clients' doubts. On 29 Decemb
 
 ## 주석
 
-- GMAI(구찌 시장 매력도 지수): 0~100점의 성적표로 50점이 보통이고 높을수록 좋다. 감성 45%, 화제 20%, 반응 15%, 점유 20%를 합친다. 글로벌 값은 동북아 0.35, 유럽 0.28, 북미 0.25, 동남아 0.12의 비중으로 섞는다.
-- 구간(밴드): 75~100 강한 매력, 60~74 우호, 45~59 중립, 30~44 주의, 0~29 경고다.
-- 변화(Δ): 직전 계산일과의 점수 차이다. 재료별 변화는 그 차이를 감성, 화제, 반응, 점유로 나눈 것이며 반올림 오차가 있다.
-- 감성: 좋게 말하는가를 0~1로 옮긴 값으로 0.5가 중립이다. 글로벌 값은 권역 비중으로 섞었다.
-- 화제: 이야기의 양을 0~1로 옮긴 값이다. 0.5가 최근 30일의 평소 수준이고 1이 한계치다. 나쁜 소식이 퍼져도 오른다.
-- 반응: 게시물 한 건당 좋아요·댓글·공유의 세기다. 0.5가 플랫폼 평균이다.
-- 점유: 7일 동안의 기사 가운데 구찌가 차지하는 몫이다. 19개 브랜드를 비교하며 중립값은 1/19, 약 0.053이다. 기사 내용의 좋고 나쁨은 가리지 않는다.
-- 부정 건수: 그날 분류한 기사와 게시물 가운데 부정으로 판정한 수다. 여러 기사가 한 사건을 다루므로 독립된 의견의 수는 아니다.
-- 경보: 글로벌이 7점 이상 움직이거나, 한 권역이 10점 이상 내리거나, 경고 구간에 든 권역이 있으면 울린다.
-- 최상위 고객(VIC): 구매액이 가장 큰 고객층이다. 2만~10만 유로는 영상 속 발언에 나온 금액이며 구찌의 공식 기준인지는 미확인이다.
-- 최상위 고객 비중 10%대 후반과 25%: 앞은 4월에 회사가 밝힌 현재 비중, 뒤는 회사의 목표다.
-- 비교 기준 매출: 환율과 인수·매각의 영향을 뺀 증감률이다.
-- 카드 결제 추정액: 카드 자료로 추산한 값이며 회사가 발표한 매출이 아니다. 산업통상부의 백화점 통계와는 대상과 방법이 다르다.
-- 중고 가치: 정가를 100%로 놓고 중고로 팔 때의 값이다. 리배그 한 곳의 집계다.
-- 연간 주가 등락률: 12월 31일 조기 종료 뒤 매체가 집계한 값이다. 거래소의 공식 종가와는 대조하지 못했다.
-- 손상차손: 보유 자산의 가치가 떨어졌을 때 장부에 반영하는 손실로 현금이 나가지 않는다.
-- 소비자신뢰지수: 미국 소비자의 경기 인식을 조사한 지표로 높을수록 낙관적이다.
-- 가설과 미확인: 가설은 근거가 충분하지 않은 해석, 미확인은 출처로 확인하지 못한 사실이다.
-- 확인 범위: [4]는 유료 기사여서 제목과 부제만, [30]은 검색 요약만 확인했다. [3]과 [4]는 같은 고객 한 명을 인터뷰했다. [33]은 제목과 도입부만 읽었다. 이번 주 수집에서는 인스타그램, 틱톡, X, 웨이보, 샤오훙수의 자료를 거의 얻지 못했다.
+- GMAI(구찌 시장 매력도 지수): 0~100점의 성적표로 50점이 보통이고 높을수록 좋다.
+- 감성, 화제, 반응은 0.5가 보통이다. 화제는 나쁜 소식이 퍼져도 오른다.
+- 점유: 7일 동안의 기사 가운데 구찌의 몫이며, 19개 브랜드의 평균은 약 0.053이다.
+- 최상위 고객(VIC): 구매액이 가장 큰 고객층이다.
+- 카드 결제 추정액은 회사가 발표한 매출이 아니다.
+- 확인 범위: [4]는 제목과 부제, [30]은 검색 요약, [33]은 도입부만 읽었다.
 
 ## 출처
 
@@ -534,26 +521,12 @@ Fifth, marketing should pause social promotion of new bags until 8 January and l
 
 ## Notes
 
-- GMAI (Gucci market attractiveness index): a score from 0 to 100, where 50 is average and higher is better. It combines sentiment (45%), buzz (20%), engagement (15%) and share of voice (20%). The global figure weights NEA 0.35, EU 0.28, NA 0.25 and SEA 0.12.
-- Regions: NEA is Northeast Asia, SEA Southeast Asia, NA North America, EU Europe.
-- Band: 75–100 strong, 60–74 favourable, 45–59 neutral, 30–44 caution, 0–29 warning.
-- Change: difference from the previous calculation day. Component changes split that difference and carry rounding errors.
-- Sentiment: how favourably people speak, from 0 to 1, with 0.5 neutral. The global value is weighted by region.
-- Buzz: how much people talk, from 0 to 1. 0.5 is the usual level of the past 30 days and 1 is the ceiling. Bad news raises it too.
-- Engagement: strength of likes, comments and shares per post. 0.5 is the platform average.
-- Share of voice: Gucci's share of seven days of articles across 19 brands. Neutral is 1/19, about 0.053. It does not separate good coverage from bad.
-- Negative items: articles and posts classed as negative that day. Many cover the same event, so they are not independent opinions.
-- Alert: triggered when the global score moves 7 points or more, a region falls 10 or more, or a region enters the warning band.
-- Top clients (VICs): the highest-spending customers. The €20,000–€100,000 range comes from the clip; whether it is Gucci's official definition is unverified.
-- High teens and 25%: the first is the share the company gave in April, the second its target.
-- Comparable sales: change excluding currency effects, acquisitions and disposals.
-- Card spending estimates: derived from card data, not company-reported sales. They differ in scope and method from the trade ministry's department store figures.
-- Resale value: second-hand price as a percentage of retail, from Rebag only.
-- Annual share price changes: compiled by media after the early close on 31 December and not checked against official exchange closes.
-- Impairment: a non-cash loss booked when an asset loses value.
-- Consumer confidence: a survey of how US consumers see the economy; higher is more optimistic.
-- Hypothesis and unverified: a hypothesis is a reading without sufficient evidence; unverified means we could not confirm it from a source.
-- Limits: [4] is paywalled and only its headline and subtitle were read; [30] was read as a search summary; only the headline and opening of [33] were available. [3] and [4] interviewed the same client. We obtained almost no usable material from Instagram, TikTok, X, Weibo or Xiaohongshu this week.
+- GMAI (Gucci market attractiveness index): a 0-100 scorecard where 50 is average and higher is better.
+- Sentiment, buzz and engagement: 0.5 is normal. Bad news also lifts buzz.
+- Share of voice: Gucci's share of seven days of articles; the average of 19 brands is about 0.053.
+- Top clients (VICs): the customers who spend the most.
+- Card spending estimates are not company-reported sales.
+- Limits: only the headline and subtitle of [4], a search summary of [30] and the opening of [33] were read.
 
 ## Sources
 

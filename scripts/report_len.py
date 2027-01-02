@@ -6,8 +6,8 @@ Exit 0 = every file within budget, 1 = at least one over.
 
 The reading text is what is measured: from the title down to (not including)
 `## 주석` / `## 출처` / `## 부록` in the Korean half and `## Notes` / `## Sources` /
-`## Appendix` in the English half. Footnotes, sources and the appendix are
-unlimited by design — they are reference, not reading.
+`## Appendix` in the English half. Sources and the appendix are unlimited by design —
+they are reference, not reading. Notes have their own small cap, in every report kind.
 """
 import re
 import sys
@@ -23,6 +23,17 @@ BUDGET = {
 }
 
 
+# (KO characters, EN words, lines) for 주석 / Notes: daily kinds, then every other report.
+NOTES_DAILY, NOTES_OTHER = (250, 70, 4), (450, 120, 6)
+
+
+def notes(text):
+    """(KO characters, EN words, most lines) of the notes sections."""
+    ko, en = (re.search(rf"^## {h}[^\n]*\n(.*?)(?=^## |<!-- =|\Z)", text, re.M | re.S) for h in ("주석", "Notes"))
+    ko, en = (re.sub(r"\[\d+\]", "", m.group(1)).strip() if m else "" for m in (ko, en))
+    return len(ko), len(en.split()), max(sum(bool(x.strip()) for x in s.split("\n")) for s in (ko, en))
+
+
 def body(text, stop):
     m = stop.search(text)
     return text[: m.start()] if m else text
@@ -31,7 +42,8 @@ def body(text, stop):
 def measure(path):
     t = open(path, encoding="utf-8").read()
     ko, en = (t.split(MARK) + [""])[:2]
-    nofig = lambda s: re.sub(r"^!\[[^\n]*\n?", "", s, flags=re.M)  # photos are layout, not reading text
+    # photos and charts are layout, not reading text
+    nofig = lambda s: re.sub(r"^```chart\n.*?^```\n?|^!\[[^\n]*\n?", "", s, flags=re.M | re.S)
     ko_b = re.sub(r"\[\d+\]", "", nofig(body(ko, KO_STOP)))
     en_b = re.sub(r"\[\d+\]", "", nofig(body(en, EN_STOP)))
     return len(ko_b.strip()), len(en_b.split())
@@ -42,6 +54,10 @@ def main():
     for path in sys.argv[1:]:
         kind = next((k for k in BUDGET if k in path.replace("\\", "/")), None)
         ko_n, en_n = measure(path)
+        cap, got = NOTES_DAILY if kind else NOTES_OTHER, notes(open(path, encoding="utf-8").read())
+        if any(g > c for g, c in zip(got, cap)):
+            bad += 1
+            print(f"{path}: 주석/Notes KO {got[0]}/{cap[0]} chars, EN {got[1]}/{cap[1]} words, {got[2]}/{cap[2]} lines -> OVER (cut, do not move)")
         if not kind:
             print(f"{path}: KO {ko_n} chars / EN {en_n} words (no budget for this kind)")
             continue

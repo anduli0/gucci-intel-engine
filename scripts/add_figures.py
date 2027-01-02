@@ -231,7 +231,11 @@ def add_figures(text, cache, dd):
         body = lines[i:j]
         if not any(b.startswith("![") for b in body):
             fig = None
+            fence = False
             for k, b in enumerate(body[1:], 1):
+                fence ^= b.startswith("```")
+                if fence:  # never place a photo inside a ```chart block
+                    continue
                 for num in re.findall(r"\[(\d+)\]", b):
                     if num in srcs and num not in used:
                         pub, desc, url = srcs[num]

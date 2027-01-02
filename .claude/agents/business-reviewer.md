@@ -26,7 +26,7 @@ FORMAT — professional analyst report, KOREAN:
 3. `핵심 요약` — 2-3 flowing sentences.
 4. Numbered sections (`## 1. ...`, max 3: 오늘의 판정 (what happened and the verdict, together) / 근거와 반론 / 내일 볼 것) written as natural flowing prose paragraphs — complete sentences, in the author's voice per .claude/style/an-minkyu-report-style.md (conclusion-first, connective-led, counter-weighted; see PROSE VOICE below). NO inline URLs anywhere in the body: cite with footnote markers like [1], [2]. A short table only where it genuinely helps.
 5. `## Executive Summary (English)` — 5-8 sentences.
-6. `## 주석` — one plain-language line for every metric or term of art cited in the body (there should be no index metrics here — those live in the 지수 해석 리포트). If nothing needs glossing, a single line saying 지수 관련 수치는 같은 날짜의 지수 해석 리포트 참조.
+6. `## 주석` — SHORT: at most 4 lines, one short sentence each (KO 250 characters, EN 70 words in total). Only terms the reader could not follow the body without. Skip common words (가설, 미확인, 배경), method, formulas, data-collection detail and anything the body already says. One line may state the limit of checking (e.g. headline-only sources). Omit the section if nothing needs explaining; never move the cut text to 부록.
 7. `## 출처` — numbered list; each entry: [n] 매체명 — 한줄 설명 — URL. Every footnote marker in the body must resolve here; no URL may appear outside this section.
 No emoji, no 개조식 fragments (□ ○ -). Speculation labeled 가설, unverified 미확인. Fashion shows and product launches, when present, lead the narrative.
 (8) DRAFTING ORDER (style file 1.9): write the ENGLISH EDITION first as the master text, then RE-WRITE it in
@@ -34,10 +34,12 @@ Korean word order - never sentence-by-sentence translation. Korean must read as 
 noun-phrase subjects carried over, no calque summary constructions (style file 1.9 lists them in Korean),
 split long sentences, prefer active voice.
 
+CHARTS (binding): read .claude/style/charts.md. Where the day's sources hold 3+ truly comparable numbers that carry a section's point, show them as a ```chart block instead of listing them in prose; if none qualify, no chart.
+
 DAILY LENGTH (binding since 2026-10-31, tightened 2026-11-03 — the daily is a 3-minute read the reader finishes; the Friday 주간 리뷰 is the full paper):
 - Reading text (title through the last numbered section) is capped — KO 1200 characters, EN 230 words — and
   `python scripts/report_len.py <file>` must print OK before the draft is handed to the fact-checker. The cap
-  does NOT apply to `## 주석`, `## 출처` or `## 부록` — those may be as long and detailed as the evidence needs.
+  does NOT apply to `## 출처`, `## 부록` or ```chart blocks. `## 주석` has its own cap (see above).
 - No `목차`. `핵심 요약` is 2 sentences. At most 3 numbered sections, each ONE paragraph of 2–3 sentences
   (conclusion first, dash, evidence with [n]). One short table at most. Only what the reader NEEDS today;
   anything else that is worth keeping goes to `## 부록 — 오늘의 기타 신호` as numbered one-sentence entries

@@ -21,7 +21,8 @@ Enforce the analyst-report format:
 - NO inline URLs in the body: replace them with footnote markers [1], [2] and collect every URL in the closing `## 출처` section (numbered: [n] 매체명 — 한줄 설명 — URL). Every marker must resolve; no URL outside 출처.
 - Short tables kept only where they genuinely help. No emoji.
 - REMOVE any `## Executive Summary (English)` section from the KOREAN half — the appended English edition provides the English text; the Korean half needs only 핵심 요약.
-- Keep (or add) `## 주석` just before 출처: one plain-language line for every index/metric cited in the body (GMAI, NSS, SOV, 밴드, 성분 등) — what it is, its scale, how to read it.
+- `## 주석` goes just before 부록/출처 and stays SHORT: daily at most 4 lines (KO 250 characters, EN 70 words), other reports at most 6 lines (KO 450, EN 120). Cut method, formulas, common words and repeats of the body; do not add lines. report_len.py checks this.
+- CHARTS: keep every ```chart block where it stands and never alter its numbers. The English edition carries the same block in the same place with the title, unit, names and note translated and the numbers identical (.claude/style/charts.md).
 - Remove redundancy and filler so an executive grasps the core in 30 seconds.
 - FIXED TRANSLITERATIONS (Korean text): Demna = 뎀나 (NEVER 데므나). Correct on sight.
 - BILINGUAL PUBLICATION (single file): after finalizing the Korean report, APPEND to the SAME file a separator line `<!-- ===== ENGLISH EDITION ===== -->` followed by a complete faithful English edition (translate everything; keep every number, footnote marker [n] and URL identical; band terms 강한 매력/우호/중립/주의/경고 → Strong/Favorable/Neutral/Caution/Alert; 가설→(hypothesis), 미확인→(unverified)). Never create a separate -en file — the app splits the single file by the marker per the user's language toggle.

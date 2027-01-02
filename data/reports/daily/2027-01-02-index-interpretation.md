@@ -18,9 +18,59 @@
 | 북미 | 36.56 | +0.13 | 주의 | 47(42.5) |
 | 유럽 | 46.10 | +3.02 | 중립 | 46(38.5) |
 
+```chart
+type: line
+title: 글로벌 GMAI, 최근 30일
+unit: 점
+ref: 50 보통
+2026-12-04 | 35.30
+2026-12-05 | 35.87
+2026-12-06 | 30.53
+2026-12-07 | 32.99
+2026-12-08 | 32.94
+2026-12-09 | 32.51
+2026-12-10 | 34.98
+2026-12-11 | 39.26
+2026-12-12 | 39.39
+2026-12-13 | 35.70
+2026-12-14 | 38.80
+2026-12-15 | 31.77
+2026-12-16 | 30.57
+2026-12-17 | 31.82
+2026-12-18 | 36.21
+2026-12-19 | 45.35
+2026-12-20 | 40.37
+2026-12-21 | 41.42
+2026-12-22 | 43.34
+2026-12-23 | 40.79
+2026-12-24 | 43.30
+2026-12-25 | 44.27
+2026-12-26 | 43.20
+2026-12-27 | 40.94
+2026-12-28 | 39.95
+2026-12-29 | 38.65
+2026-12-30 | 33.23
+2026-12-31 | 36.71
+2027-01-01 | 38.43
+2027-01-02 | 39.34
+note: 자료: 자체 계산한 GMAI
+```
+
 ## 2. 왜 움직였나, 그리고 주의점
 
 감성이 1.90점을 보태고 화제가 0.70점을 깎았다 — 다만 감성 상승을 회복으로 읽으면 안 된다. 케링 최고경영자는 고객을 젖소에 빗댔고[1], 구찌 최고경영자는 고객을 '등쳐먹었다'는 가격 발언을 사과했다[15]. 모회사 케링의 주가도 2016년 이후 최저로 내렸다[16]. 유럽에서는 부정이 22건에서 20건으로 거의 그대로인데 중립이 9건에서 25건으로 늘었고, 그중 14건은 제목만 본 분류다. 즉, 칭찬이 는 것이 아니라 부정의 비중이 낮아졌다는 뜻이다. 오랜 고객이 구매를 멈추겠다는 보도도 나왔다[2]. 화제는 조금 내렸지만 여전히 평소보다 훨씬 높다. 또한 206건 중 81건은 어제 쓴 자료이고 1월 2일 자는 없다. 동남아 반응(유효 26.1건)은 근거가 얇다.
+
+```chart
+type: stack
+title: 권역별로 모은 자료의 긍정·중립·부정
+unit: 건
+series: 긍정 | 중립 | 부정
+동북아 | 0 | 6 | 55
+동남아 | 0 | 10 | 42
+북미 | 1 | 10 | 36
+유럽 | 1 | 25 | 20
+note: 자료: GMAI 계산에 쓴 수집 자료
+```
 
 ## 3. 내일 볼 것
 
@@ -28,37 +78,10 @@
 
 ## 주석
 
-- GMAI(구찌 시장 매력도 지수): 0~100점의 성적표다. 50점이 보통이고 높을수록 좋다. 감성 45%, 화제 20%, 반응 15%, 점유 20%를 합쳐 권역별로 계산한다. 오늘 39.34점은 보통보다 11점가량 낮다.
-- 글로벌 GMAI: 권역 점수를 동북아 0.35, 유럽 0.28, 북미 0.25, 동남아 0.12의 비중으로 섞은 값이다. 어제는 38.43점이었다. 비중을 곱하면 상승분 0.91점 가운데 유럽이 약 0.85점을, 나머지 세 권역이 합쳐 약 0.07점을 올렸다. 확인용으로 따로 계산한 비공식 값이며 지수 파일에는 없다. 반올림 때문에 합계가 0.01점쯤 어긋날 수 있다.
-- 구간(밴드, band): 75~100 강한 매력, 60~74 우호, 45~59 중립, 30~44 주의, 0~29 경고다. 유럽은 46.10점으로 중립이며, 2026년 9월 28일(52.81점) 이후 처음이다. 다만 그 사이 점유의 비교 기준이 바뀌었으므로(아래 점유 재료 참조) 두 점수를 그대로 견주면 안 된다.
-- 유럽 중립 구간의 얇은 여유: 모든 자료의 무게가 같다고 단순하게 가정하면, 중립 자료 1건이 약한 부정으로 바뀔 때 유럽 점수는 약 0.24점 내린다. 즉, 네 건까지는 버티지만 다섯 건이 바뀌면 다시 45점 아래로 내려간다는 뜻이다. 실제 계산은 자료마다 무게가 다르므로 이 값은 비공식 어림값이다.
-- 변화 폭(Δ, delta): 직전 계산일(2027-01-01)과의 점수 차이다. 하루치 변화다.
-- 경보(트리거, trigger): 글로벌이 7점 이상 움직이거나, 한 권역이 10점 이상 떨어지거나, 경고 구간에 들어간 권역이 있으면 발동한다. 오늘은 글로벌 +0.91점, 내린 권역 없음, 경고 권역 없음으로 모두 해당하지 않는다. 경보가 없다고 해서 논란이 끝났다는 뜻은 아니다.
-- 변화 폭 분해(delta_attrib): 변화 폭을 재료별로 나눈 것이다. 글로벌은 감성 +1.90, 화제 -0.70, 반응 -0.24, 점유 -0.04점이다. 동북아는 감성 +1.03, 화제 -0.81, 반응 -0.07, 점유 -0.07점이다. 동남아는 감성 +1.29, 화제 -0.51, 반응 -0.76, 점유 +0.03점이다. 북미는 감성 +1.48, 화제 -0.87, 반응 -0.31, 점유 -0.17점이다. 유럽은 감성 +3.61, 화제 -0.51, 반응 -0.18, 점유 +0.09점이다. 유럽을 뺀 세 권역에서는 감성이 올린 점수를 화제와 반응이 거의 다 깎았다. 반올림 때문에 합계가 0.01점쯤 어긋날 수 있다.
-- NSS(순감성 점수, Net Sentiment Score): 긍정과 부정을 출처 신뢰도와 최신성으로 가중해 -1(전부 부정)~+1(전부 긍정)로 낸 값이며, 0이 중립이다. 동북아 -0.6850, 동남아 -0.6522, 북미 -0.6019, 유럽 -0.2928로 네 권역 모두 부정 쪽이다. 유럽 값은 어제 -0.4533에서 올라 12월 23일(-0.2958)과 거의 같다.
-- 감성 재료(Sentiment): 사람들이 좋게 말하는가를 0~1로 옮긴 값이다. 0.5가 중립이다. 동북아 0.1575, 동남아 0.1739, 북미 0.1991, 유럽 0.3536이다. 권역 비중으로 섞은 값은 0.2248로 어제(0.1826)보다 높지만 중립에는 한참 못 미친다.
-- 긍정·중립·부정 건수: 동북아 0·6·55건, 동남아 0·10·42건, 북미 1·10·36건, 유럽 1·25·20건이다. 합치면 206건 중 긍정 2건, 중립 51건, 부정 153건(약 74%)이다. 어제는 155건 중 긍정 4건, 부정 127건(약 82%)이었다. 부정의 비율은 내렸지만 그 자리를 채운 것은 긍정이 아니라 중립이다.
-- 부정의 세기(magnitude): 부정 자료마다 강하면 1.0, 약하면 0.5를 매긴다. 강한 부정은 유럽이 22건 중 7건에서 20건 중 8건으로 줄지 않았다. 북미는 37건 중 24건에서 36건 중 16건으로 줄었다. 북미의 감성 상승에는 이 세기의 변화가 들어 있는데, 표본이 대부분 교체되어 여론이 누그러졌다고 단정할 수는 없다.
-- 유럽 중립 25건의 내용: 14건은 본문 없이 제목만 보고 분류했다. 발언을 유출한 인물을 다룬 기사[3], 최고경영자의 사과나 유임 보도, 노조의 요구, 포럼 글 제목 등이다. 나머지 11건은 재고 처리 공시의 공유, 태도가 분명하지 않은 비꼬는 글, LVMH 쪽 반응을 전한 기사[4] 등이다. 구찌를 칭찬한 자료가 아니다.
-- 제목만 본 자료: 유럽은 46건 중 25건에 제목만 확인했다는 표시(headline_only)가 붙어 있다. 이 가운데는 파이낸셜타임스의 윤리규정 위반 가능성 보도[5]처럼 부정으로 분류한 것도 있다. 다른 권역에도 제목만 본 자료가 있으나 표시 방식이 달라 합산하지 않았다.
-- 화제 재료(Buzz): 뉴스·SNS·커뮤니티를 합쳐 얼마나 많이 이야기되는가다. 반응 수치는 쓰지 않고 건수만 보며, 0.5가 지난 30일 평소 수준이고 1이 한계치다. 동북아 0.9537, 동남아 0.9695, 북미 0.9540, 유럽 0.9731이다. 어제(0.9942~0.9984)보다 조금 내렸지만 여전히 평소보다 훨씬 높다. 나쁜 소식이 퍼져도 이 값은 오르므로 높다고 해서 평판이 좋은 것은 아니다.
-- 화제 수집의 공백: 수집 파일의 오류 기록은 37건이지만 막힌 매체가 37곳이라는 뜻은 아니다. 요청 제한(오류 429)으로 막힌 매체는 139곳 중 보그 재팬(vogue.co.jp) 1곳뿐이다. 나머지 36건은 같은 Reddit 직접 검색 9건이 네 권역에서 되풀이해 실패한 기록(오류 404)이다. 139곳은 여러 권역에서 함께 찾는 매체를 권역마다 한 번씩 센 수다. 어제도 Reddit 검색 9건이 네 권역에서 똑같이 실패했고, 매체는 동북아 2곳이 막혔다. 즉, 이틀의 수집 조건은 거의 같다. 다만 Reddit의 대화는 이틀 모두 충분히 잡히지 않았다고 봐야 한다.
-- 화제 하락의 해석: 막힌 매체가 어제 2곳, 오늘 1곳이므로 이번 하락을 수집 누락 탓으로 돌리기는 어렵다. 연휴에 새 기사가 줄었거나 논란 기사가 오래되면서 무게가 가벼워졌을 가능성이 있다(가설). 하루치 변화이므로 관심이 식었다고 단정할 수는 없다.
-- 화제 수집 건수와 가중 화제량(v_today_w): 수집 건수는 넓게 훑은 기사·게시물의 수이고, 가중 화제량은 매체의 무게, 제목에 브랜드가 나오는지, 최신성을 따져 더한 값이다. 수집 건수는 동북아 1,007건에서 1,000건, 북미 1,147건에서 1,088건으로 줄었고, 동남아는 596건에서 644건, 유럽은 1,714건에서 1,758건으로 늘었다. 반면 가중 화제량은 동북아 225.4에서 205.0, 동남아 146.0에서 139.6, 북미 261.7에서 227.8, 유럽 442.6에서 406.4로 모두 줄었다.
-- 반응 재료(Engagement, 참여): 게시물 한 건당 반응이 얼마나 뜨거운가다. 유튜브·블루스카이·마스토돈에서 보고된 좋아요·댓글·공유 수치만 쓴다(v2.3 방식). 0.5가 해당 플랫폼의 보통 수준이다. 동북아 0.5105, 동남아 0.4891, 북미 0.4572, 유럽 0.5247이며, 유효 건수는 각각 120.9, 26.1, 166.4, 413.9건이다. 뜨거운 반응이 호의적인 반응이라는 뜻은 아니다.
-- 동남아 반응의 얇은 근거: 유튜브 37건과 블루스카이 1건에서 나온 값이다. 어제 0.5400에서 0.4891로 내렸지만 게시물 몇 건에 흔들릴 수 있으므로 추세로 읽으면 안 된다.
-- 화제와 반응의 구분: 화제는 얼마나 많이(양), 반응은 얼마나 뜨겁게(강도)다. 둘은 서로 섞이지 않는다.
-- 점유 재료(SOV, Share of Voice): 같은 질의로 7일간 Google News 기사를 세어, 19개 브랜드 가운데 구찌가 차지하는 몫을 낸 값이다. 동북아 0.1527, 유럽 0.1427, 동남아 0.1022, 북미 0.0831로, 모두 중립값 1/19(약 0.053)보다 높다. 논란 보도도 똑같이 한 건으로 세므로 높다고 해서 호감이 큰 것은 아니다. 2026-10-31에 경쟁군이 8곳에서 18곳으로 넓어져 중립값이 1/9에서 1/19로 바뀌었으므로(시리즈 단절), 그 이전과는 순위로만 비교한다.
-- 점유 순위: 구찌의 기사 수는 동북아 231건, 동남아 111건, 유럽 280건으로 세 권역에서 1위다. 북미는 83건으로 루이 비통(87건), 디올(84건)에 이어 샤넬(83건)과 공동 3위다. 어제 북미에서는 89건으로 1위였다. 다만 1위와의 차이가 4건뿐이라 순위가 쉽게 바뀔 수 있다.
-- 점유 집계의 공백과 오염: 유럽의 생로랑은 프랑스판 질의가 실패해(오류 429) 46건으로 적게 집계됐고, 이는 구찌의 유럽 몫을 조금 높이는 쪽으로 작용한다. 반대로 발렌티노, 셀린느, 베르사체, 아르마니에는 이름이 같은 인물의 기사가 섞여 수치가 부풀었을 수 있고, 이는 구찌의 몫을 낮추는 쪽으로 작용한다. 특히 유럽에서 발렌티노가 175건으로 2위인 것은 그대로 믿기 어렵다. 오염의 크기는 재지 않았다.
-- 표본과 유효 표본(eff_n): 표본은 감성을 분류한 기사·게시물 수이고, 유효 표본은 가중치를 감안해 실제로 결과를 떠받치는 건수다. 3건 미만이면 근거가 얇다는 표시(low_evidence)가 붙는데 오늘은 없다. 다만 여러 기사가 한 사건을 다루므로, 건수가 많다고 해서 독립된 의견이 그만큼 많은 것은 아니다.
-- 어제와 겹치는 자료: 같은 권역의 어제 표본과 주소(URL)가 같은 자료는 동북아 61건 중 41건, 동남아 52건 중 36건, 북미 47건 중 4건, 유럽 46건 중 0건으로 모두 81건이다. 동북아와 동남아의 점수에는 어제 여론이 많이 남아 있고, 북미와 유럽의 변화에는 표본 교체의 영향이 섞여 있다.
-- 자료의 날짜: 1월 2일 자 자료는 한 건도 없다. 1월 1일 자가 49건(동북아 16, 동남아 12, 북미 8, 유럽 13)이고, 나머지 157건은 12월 31일 이전(31일 포함) 자료다. 오늘 점수는 1월 2일의 여론이 아니라 연말 사건에 대한 반응에 가깝다.
-- 권역 사이의 중복 제거: 북미와 유럽 표본에 함께 들어 있던 같은 주소의 자료 3건은 유럽에서 빼고 북미에만 남겼다. 이에 유럽 표본은 49건에서 46건이 되었고, 206건의 주소는 모두 다르다.
-- 표본의 치우침: 뉴스 90건, SNS 81건, 커뮤니티 35건이다. 커뮤니티는 동북아 12건, 북미 11건, 유럽 10건, 동남아 2건이다. 인스타그램과 틱톡에서는 쓸 만한 자료를 얻지 못했다. 자료가 없다는 것은 조용하다는 뜻이 아니라 보지 못했다는 뜻이다.
-- 권역별 기여(contrib): 각 재료가 권역 점수에 보탠 점수다. 동북아는 감성 7.09, 화제 19.07, 반응 7.66, 점유 3.05점이다. 동남아는 감성 7.83, 화제 19.39, 반응 7.34, 점유 2.04점이다. 북미는 감성 8.96, 화제 19.08, 반응 6.86, 점유 1.66점이다. 유럽은 감성 15.91, 화제 19.46, 반응 7.87, 점유 2.85점이다. 화제가 보탤 수 있는 최대치는 20점이다.
-- 주제별 영향(drivers): 특정 주제의 자료가 감성을 몇 점 움직였는지 나타낸다. 논란 주제는 동북아 -14.27점, 동남아 -14.19점, 북미 -12.33점, 유럽 -5.89점이다. 기사 한 건에 주제가 여럿 붙으면 같은 점수가 되풀이되므로 서로 더하면 안 된다.
-- 자체 반응(owned_engagement, 0.6250): 구찌 공식 유튜브 콘텐츠의 반응이다. 진단용 기록이며 GMAI에는 들어가지 않는다.
+- GMAI(구찌 시장 매력도 지수): 0~100점의 성적표로 50점이 보통이고 높을수록 좋다.
+- 구간: 75점 이상 강한 매력, 60 우호, 45 중립, 30 주의, 그 아래는 경고다.
+- 감성은 얼마나 좋게 말하는지, 화제는 얼마나 많이 말하는지를 뜻한다.
+- 유효 표본: 겹치거나 믿기 어려운 자료의 무게를 줄여 센 건수다.
 
 ## 부록 — 오늘의 기타 신호
 
@@ -109,9 +132,59 @@ The score rose, but opinion has not recovered: global GMAI gained 0.91 to 39.34 
 
 Only Europe moved materially — Northeast Asia (NEA) 36.87 (+0.08), Southeast Asia (SEA) 36.60 (+0.05), North America (NA) 36.56 (+0.13), all caution; Europe 46.10 (+3.02), neutral, just 1.10 above the 45 threshold. No triggers.
 
+```chart
+type: line
+title: Global GMAI, last 30 days
+unit: points
+ref: 50 average
+2026-12-04 | 35.30
+2026-12-05 | 35.87
+2026-12-06 | 30.53
+2026-12-07 | 32.99
+2026-12-08 | 32.94
+2026-12-09 | 32.51
+2026-12-10 | 34.98
+2026-12-11 | 39.26
+2026-12-12 | 39.39
+2026-12-13 | 35.70
+2026-12-14 | 38.80
+2026-12-15 | 31.77
+2026-12-16 | 30.57
+2026-12-17 | 31.82
+2026-12-18 | 36.21
+2026-12-19 | 45.35
+2026-12-20 | 40.37
+2026-12-21 | 41.42
+2026-12-22 | 43.34
+2026-12-23 | 40.79
+2026-12-24 | 43.30
+2026-12-25 | 44.27
+2026-12-26 | 43.20
+2026-12-27 | 40.94
+2026-12-28 | 39.95
+2026-12-29 | 38.65
+2026-12-30 | 33.23
+2026-12-31 | 36.71
+2027-01-01 | 38.43
+2027-01-02 | 39.34
+note: Source: our GMAI calculation
+```
+
 ## 2. Drivers
 
 Sentiment added 1.90 and buzz took 0.70, but this is not recovery. Kering's CEO likened clients to cows[1], Gucci's CEO apologised for saying clients were ripped off[15], and Kering shares hit their lowest since 2016[16]. Europe's negatives barely moved (22 to 20) while neutrals rose from 9 to 25, 14 headline-only: the negative share fell; praise did not grow. A long-time client reportedly will stop buying[2]. Buzz dipped but remains far above usual. Also, 81 of 206 items appeared yesterday, none is dated 2 January, and SEA engagement is thin (26.1 effective items).
+
+```chart
+type: stack
+title: Mood of the items collected, by region
+unit: items
+series: Positive | Neutral | Negative
+NEA | 0 | 6 | 55
+SEA | 0 | 10 | 42
+North America | 1 | 10 | 36
+Europe | 1 | 25 | 20
+note: Source: items collected for the GMAI
+```
 
 ## 3. Tomorrow
 
@@ -119,37 +192,10 @@ Check whether Europe holds 45 on a new sample; about five reclassified items cou
 
 ## Notes
 
-- GMAI (Gucci market attractiveness index): a 0-100 scorecard (50 = average; higher is better), weighted 45% sentiment, 20% buzz, 15% engagement, 20% share of voice and computed by region. Today's 39.34 is about 11 points below average.
-- Global GMAI: weights NEA 0.35, Europe 0.28, NA 0.25 and SEA 0.12. Yesterday it was 38.43. After weighting, Europe contributed about 0.85 of the 0.91 rise and the other three regions about 0.07 together. This is an unofficial check calculated separately; it is not in the index file. Rounding can leave the total about 0.01 apart.
-- Bands: 75-100 strong, 60-74 favorable, 45-59 neutral, 30-44 caution, 0-29 alert. Europe, at 46.10, is neutral for the first time since 28 September 2026 (52.81). The share-of-voice baseline has changed since then (see share of voice below), so the two scores should not be compared directly.
-- Europe's thin margin above neutral: assuming simply that every item weighs the same, turning one neutral item into a mild negative lowers Europe's score by about 0.24. It would survive four such changes, but five would put it back below 45. The actual calculation weights items differently, so this is an unofficial approximation.
-- Change (delta): the difference from the previous calculation day, 2027-01-01. It covers one day.
-- Triggers: a global move of 7 points or more, a regional fall of 10 or more, or any region in the alert band. None applies: global is +0.91, no region fell and none is in alert. The absence of a trigger does not mean the controversy is over.
-- Change by component (delta_attrib): global sentiment +1.90, buzz -0.70, engagement -0.24, share of voice -0.04. In the same order, NEA +1.03, -0.81, -0.07, -0.07. SEA +1.29, -0.51, -0.76, +0.03. NA +1.48, -0.87, -0.31, -0.17. Europe +3.61, -0.51, -0.18, +0.09. Outside Europe, buzz and engagement cancelled almost all of the points sentiment added. Rounding can leave totals about 0.01 apart.
-- NSS (Net Sentiment Score): -1 (all negative) to +1 (all positive), weighted by source reliability and recency; 0 is neutral. NEA -0.6850, SEA -0.6522, NA -0.6019, Europe -0.2928; every region leans negative. Europe rose from -0.4533 and is almost level with 23 December (-0.2958).
-- Sentiment: whether people speak well, restated on 0-1, with 0.5 neutral. NEA 0.1575, SEA 0.1739, NA 0.1991, Europe 0.3536. The regionally weighted figure is 0.2248, above yesterday's 0.1826 but far below neutral.
-- Positive, neutral and negative counts: NEA 0, 6 and 55; SEA 0, 10 and 42; NA 1, 10 and 36; Europe 1, 25 and 20. In total 2 of 206 items are positive, 51 neutral and 153 negative (about 74%). Yesterday 4 of 155 were positive and 127 negative (about 82%). The negative share fell, but neutral items, not positive ones, filled the space.
-- Strength of negatives (magnitude): each negative item is rated 1.0 if strong or 0.5 if mild. Strong negatives in Europe did not decrease, going from 7 of 22 to 8 of 20. In NA they fell from 24 of 37 to 16 of 36. NA's sentiment rise includes this change in strength, but most of the sample was replaced, so it cannot be concluded that opinion has softened.
-- What Europe's 25 neutral items are: 14 were classified from the headline without the body, including articles on the person who leaked the remarks[3], reports of the CEO apologising or staying on, union demands and forum post titles. The other 11 include shares of the unsold-stock disclosure, sardonic posts with no clear stance and an article on the reaction from LVMH[4]. None praises Gucci.
-- Headline-only items: 25 of Europe's 46 items are flagged as checked by headline only (headline_only). Some were classified as negative, such as the Financial Times report on a possible ethics-code breach[5]. Other regions also have headline-only items, but they are flagged differently and were not added up.
-- Buzz: how much Gucci is talked about across news, social media and communities. It uses counts only, not reaction figures; 0.5 is the usual 30-day level and 1 is the ceiling. NEA 0.9537, SEA 0.9695, NA 0.9540, Europe 0.9731. These are slightly down from yesterday (0.9942-0.9984) but still far above usual. Bad news raises buzz too, so a high value does not mean a good reputation.
-- Gaps in the buzz scan: the 37 error records in the collection files do not mean 37 outlets were blocked. Only 1 of 139 outlets, Vogue Japan (vogue.co.jp), was blocked by a rate limit (error 429). The other 36 records are the same 9 direct Reddit searches failing repeatedly across four regions (error 404). The 139 counts an outlet searched in several regions once per region. Yesterday the same 9 Reddit searches failed in all four regions and 2 NEA outlets were blocked, so collection conditions on the two days were almost the same. Reddit conversation should nevertheless be regarded as insufficiently captured on both days.
-- Reading the fall in buzz: 2 outlets were blocked yesterday and 1 today, so the fall is hard to blame on collection gaps. Fewer new articles over the holiday, or lower weight as controversy articles age, may explain it (hypothesis). It is a one-day change and does not establish that interest has cooled.
-- Collected items and weighted buzz volume (v_today_w): the first is the number of articles and posts swept up in the broad scan; the second weights them by outlet, by whether the brand is in the headline and by recency. Collected items fell from 1,007 to 1,000 in NEA and from 1,147 to 1,088 in NA, and rose from 596 to 644 in SEA and from 1,714 to 1,758 in Europe. Weighted volume fell everywhere: from 225.4 to 205.0 in NEA, 146.0 to 139.6 in SEA, 261.7 to 227.8 in NA and 442.6 to 406.4 in Europe.
-- Engagement: how strong the reaction per post is. It uses only likes, comments and shares reported on YouTube, Bluesky and Mastodon (method v2.3). 0.5 is typical for the platform. NEA 0.5105, SEA 0.4891, NA 0.4572, Europe 0.5247, with effective counts of 120.9, 26.1, 166.4 and 413.9 respectively. A strong reaction is not necessarily a favourable one.
-- Thin evidence for SEA engagement: the value comes from 37 YouTube items and 1 Bluesky post. It fell from 0.5400 to 0.4891, but a handful of posts could move it, so it should not be read as a trend.
-- Buzz and engagement are kept apart: buzz measures how much, engagement how strongly. Neither feeds the other.
-- Share of voice (SOV): Gucci's share of seven-day Google News articles across 19 brands, counted with the same queries. NEA 0.1527, Europe 0.1427, SEA 0.1022, NA 0.0831, all above the neutral 1/19 (about 0.053). Controversy coverage counts like any other article, so a high share is not favour. On 2026-10-31 the competitor set widened from 8 to 18 brands, moving the neutral value from 1/9 to 1/19 (a series break), so compare across that date by rank only.
-- Share-of-voice ranks: Gucci is first in three regions, with 231 articles in NEA, 111 in SEA and 280 in Europe. In NA, with 83, it is joint third with Chanel (83), behind Louis Vuitton (87) and Dior (84). Yesterday it was first in NA with 89. The gap to first place is only 4 articles, so ranks can change easily.
-- Gaps and contamination in share of voice: Saint Laurent in Europe was undercounted at 46 because the French-edition query failed (error 429), which slightly raises Gucci's European share. Conversely, articles on namesakes may inflate Valentino, Celine, Versace and Armani, which lowers Gucci's share. Valentino's second place in Europe with 175 is especially hard to take at face value. The size of the contamination was not measured.
-- Sample and effective sample (eff_n): the sample is the number of articles and posts classified for sentiment; the effective sample is the number that really carries the result after weighting. NEA 61 (55.2), SEA 52 (46.1), NA 47 (42.5), Europe 46 (38.5), 206 in all. A region under 3 effective items is flagged as low evidence (low_evidence), and none is today. Many articles cover one event, however, so a large count does not mean as many independent opinions.
-- Overlap with yesterday: items sharing a URL with yesterday's sample in the same region number 41 of 61 in NEA, 36 of 52 in SEA, 4 of 47 in NA and 0 of 46 in Europe, 81 in all. NEA and SEA scores still carry much of yesterday's opinion, and changes in NA and Europe are mixed with the effect of sample replacement.
-- Dates: no item is dated 2 January. 49 are dated 1 January (NEA 16, SEA 12, NA 8, Europe 13), and the other 157 are from 31 December or earlier (31 December included). Today's score is closer to the reaction to the year-end event than to opinion on 2 January.
-- Dedupe across regions: 3 items with the same URL in both the NA and Europe samples were removed from Europe and kept only in NA. Europe's sample fell from 49 to 46, and all 206 URLs are distinct.
-- Skew in the sample: 90 news items, 81 social and 35 community. Community items are 12 in NEA, 11 in NA, 10 in Europe and 2 in SEA. Instagram and TikTok yielded nothing usable. Missing data means the system could not look, not that the channels were quiet.
-- Contribution by region (contrib): the points each component adds to a region's score. NEA: sentiment 7.09, buzz 19.07, engagement 7.66, share of voice 3.05. SEA: sentiment 7.83, buzz 19.39, engagement 7.34, share of voice 2.04. NA: sentiment 8.96, buzz 19.08, engagement 6.86, share of voice 1.66. Europe: sentiment 15.91, buzz 19.46, engagement 7.87, share of voice 2.85. Buzz can add at most 20 points.
-- Theme impact (drivers): how many points a theme's items moved sentiment. Controversy: NEA -14.27, SEA -14.19, NA -12.33, Europe -5.89. An article tagged with several themes repeats the same points under each, so themes must not be added together.
-- Owned engagement (owned_engagement, 0.6250): the reaction to Gucci's official YouTube content. It is recorded for diagnosis only and does not enter GMAI.
+- GMAI (Gucci market attractiveness index): a 0-100 scorecard where 50 is average and higher is better.
+- Bands: 75 and up strong, 60 favorable, 45 neutral, 30 caution, below that alert.
+- Sentiment is how well people speak of Gucci; buzz is how much they speak.
+- Effective sample: the count after weighing down repeated or less reliable items.
 
 ## Appendix — other signals today
 

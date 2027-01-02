@@ -113,22 +113,9 @@ Luxury opened 2027 with new products, but we have found no data yet on how well 
 
 ## 주석
 
-- 지수 관련 수치는 같은 날짜의 지수 해석 리포트 참조.
-- 수집 시점: 한국시간 1월 2일 자정 직후에 모았다. 해외 매체의 1월 2일자 기사는 대부분 나오기 전이며, 각 항목에는 실제 게재일을 적었다.
-- 루이 비통 판매 자료: 1월 1일 발매 기사에는 가격만 있다. 첫날 판매량이나 품절을 확인한 보도는 찾지 못했다. 40만 3,700엔은 '네버풀 MM'의 일본 가격이다.
-- 베르트랑의 임기: 11월 30일 발표에서 1월 1일을 시작일로 밝혔다. 피에트로 베카리는 회장직을 유지한다.
-- 케링의 15만 7,000점: 2025년에 처분한 그룹 전체의 수량이며 재활용으로 보낸 무게는 88.4톤이다. 케링은 대부분 여러 해 전부터 쌓인 수명이 끝난 재고라고 설명했다. 약 7,850만 달러라는 가치는 로이터의 추산이고 브랜드별 내역은 없다.
-- EU 폐기 공시: EU의 에코디자인 규정(ESPR)에 따라 대기업이 버린 미판매품의 양을 해마다 공개한다. 컨설팅사 2B 폴리시가 초기 공시 17개사를 분석한 폐기량은 약 1,630톤이다. 이 회사는 실제보다 적게 잡힌 수치일 수 있다고 했고, 17개사가 모두 명품 기업이라는 뜻은 아니다[5].
-- 한국 화장품 수출: 산업통상부의 2026년 연간 집계를 뷰티경제가 전한 수치다(T3). 1월 1일~12월 25일 누적으로 미국은 52.8%, EU는 83.9%, 중국은 5.9% 늘었다. 중저가 제품이 포함되어 명품 뷰티와 바로 비교할 수 없다.
-- 프라다 블러셔 2위: WWD 재팬이 백화점과 세미셀프 매장의 2026년 5~10월 판매 실적을 조사한 순위다. 12월 22일에 나온 배경 자료이며 1위는 나스였다.
-- 예비 매출: 회계 감사를 마치기 전에 먼저 발표하는 매출.
-- 쿠튀르: 고객의 몸에 맞춰 손으로 만드는 최고급 맞춤복. 쇼 날짜는 잠정 일정이라 바뀔 수 있다.
-- 아틀리에 베르사체: 베르사체의 쿠튀르 라인. 2016년 7월 이후 처음으로 단독 쇼를 연다.
-- 중고 가격 비율: 정가를 100%로 놓고 중고 시장에서 얼마에 팔리는지 나타낸 값.
-- T3: 단일·보조 출처라 교차 확인이 필요하다는 등급 표시.
-- 배경: 7일을 넘긴 사안이거나 맥락 자료라는 표시.
-- 가설: 근거가 충분하지 않은 해석이라는 표시.
-- 미확인: 출처로 확인하지 못한 사실이라는 표시.
+- EU 폐기 공시: 대기업이 버린 미판매품의 양을 해마다 공개하는 제도다.
+- 케링의 15만 7,000점은 그룹 전체 수량이며 브랜드별 내역은 없다.
+- 한국 화장품 수출에는 중저가 제품도 들어 있어 명품 뷰티와 바로 비교할 수 없다.
 
 ## 출처
 
@@ -334,22 +321,9 @@ Items moved from the main text
 
 ## Notes
 
-- Index figures: see the index interpretation report of the same date.
-- Collection time: Gathered just after midnight Korea time on January 2. Most overseas January 2 articles had not yet appeared, and each item shows its actual publication date.
-- Louis Vuitton sales data: The January 1 launch article gives prices only. We found no report confirming first-day unit sales or sell-outs. JPY 403,700 is the Japanese price of the "Neverfull MM."
-- Bertrand's term: The November 30 announcement gave January 1 as the start date. Pietro Beccari remains chairman.
-- Kering's 157,000 items: The group-wide quantity disposed of in 2025; the weight sent to recycling was 88.4 tonnes. Kering says most was end-of-life stock accumulated over several years. The value of about USD 78.5 million is a Reuters estimate, with no breakdown by brand.
-- EU disposal disclosure: Under the EU's Ecodesign regulation (ESPR), large companies publish each year the volume of unsold goods they discard. Consultancy 2B Policy's analysis of 17 early filers found about 1,630 tonnes discarded. It said the figure may understate the actual amount, and the 17 companies are not all luxury firms[5].
-- Korean cosmetics exports: The Ministry of Trade and Industry's 2026 annual tally as reported by The BK (T3). Cumulative January 1–December 25 exports rose 52.8% to the US, 83.9% to the EU and 5.9% to China. The figures include mid- and low-priced products and cannot be compared directly with luxury beauty.
-- Prada blush ranking: WWD Japan's ranking based on May–October 2026 sales at department stores and semi-self-service stores. It is background data published December 22; Nars ranked first.
-- Preliminary revenue: Revenue announced before the accounting audit is complete.
-- Couture: Top-tier clothing made by hand to fit the client. Show dates are provisional and may change.
-- Atelier Versace: Versace's couture line, holding its first standalone show since July 2016.
-- Resale price ratio: The price fetched on the secondhand market with the retail price set at 100%.
-- T3: A grade for a single or secondary source that needs cross-checking.
-- Background: An item more than seven days old, or context material.
-- Hypothesis: An interpretation without sufficient evidence.
-- Unverified: A fact that could not be confirmed from sources.
+- EU disposal disclosure: large companies publish each year how much unsold stock they dispose of.
+- Kering's 157,000 items are the group total; there is no breakdown by brand.
+- Korean cosmetics exports include mass-market products, so they do not compare directly with luxury beauty.
 
 ## Sources
 
