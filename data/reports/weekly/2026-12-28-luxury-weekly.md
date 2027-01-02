@@ -76,6 +76,7 @@ unit: %
 까르띠에 | -20.1
 반클리프 | -17.2
 샤넬 | -10.9
+read: 여덟 브랜드가 모두 줄었다. 패딩으로 알려진 캐나다구스와 몽클레르의 낙폭이 가장 컸고, 샤넬이 가장 작았다. 같은 명품이라도 브랜드마다 타격이 크게 달랐다는 뜻이다.
 note: 한경에이셀 추정, 전년 대비. 브랜드별 비교 기간은 기사에 분명하지 않다 [4]
 ```
 
@@ -289,6 +290,7 @@ Tiffany | -25.9
 Cartier | -20.1
 Van Cleef | -17.2
 Chanel | -10.9
+read: All eight brands fell. Canada Goose and Moncler, best known for down jackets, fell the most and Chanel the least. The hit varied widely from brand to brand.
 note: Hankyung Aicel estimates, year on year. The article does not make the comparison period for each brand clear [4]
 ```
 

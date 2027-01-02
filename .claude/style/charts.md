@@ -29,7 +29,7 @@ summary the closest set it found and why it failed.
 How many: daily at most 2; weekly, special, weekly review, CD dossier at most 6; event flash at most 2;
 at most 2 in one section.
 Put it right after the paragraph it supports, and do not repeat its numbers one by one in the prose:
-the paragraph says what the chart means. A chart and a table never show the same numbers.
+the paragraph makes the point, and the chart's own `read` line explains the chart. A chart and a table never show the same numbers.
 Charts do not count toward the daily length cap.
 
 ## Format (one block per chart)
@@ -41,6 +41,7 @@ unit: %
 *루이 비통 | -37.9
 에르메스 | -29.9
 샤넬 | -10.9
+read: 세 브랜드가 모두 줄었지만 루이 비통은 샤넬의 세 배 넘게 줄었다. 값이 더 비싼 샤넬이 덜 줄었으므로, 비싼 브랜드부터 흔들린다고 보기는 어렵다.
 note: 한경에이셀 추정, 전년 대비. 회사 발표가 아니다 [4]
 ```
 
@@ -50,6 +51,9 @@ note: 한경에이셀 추정, 전년 대비. 회사 발표가 아니다 [4]
 - rows: `name | number`. Plain numbers only (sign, comma, decimal point are fine; unit goes in `unit`).
 - `*` before a name highlights that row and greys the rest. Use it for the one item the section is about.
 - `ref: 50 보통` (line only, optional) draws a labelled reference line.
+- `read` (required): 1–3 plain sentences under the chart that tell the reader what to see and what it means
+  for the point of the section. Everyday words, no new figure that is not in the chart or the sources, no
+  claim the chart does not support. Korean and English both.
 - `note`: basis and limits in one short sentence, with the source marker [n].
 - English edition: the same chart in the same place, text translated, numbers identical.
 

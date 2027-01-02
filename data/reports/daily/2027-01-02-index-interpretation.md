@@ -53,6 +53,7 @@ ref: 50 보통
 2026-12-31 | 36.71
 2027-01-01 | 38.43
 2027-01-02 | 39.34
+read: 이날 점수는 39.34점으로 기간 첫날보다 4.04점 높다. 가장 높았던 날은 12월 19일(45.35점), 가장 낮았던 날은 12월 6일(30.53점)이다. 30일 내내 보통 수준인 50점을 밑돌았다. 점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.
 note: 자료: 자체 계산한 GMAI
 ```
 
@@ -69,6 +70,7 @@ series: 긍정 | 중립 | 부정
 동남아 | 0 | 10 | 42
 북미 | 1 | 10 | 36
 유럽 | 1 | 25 | 20
+read: 부정 비율은 동북아가 90%로 가장 높고 유럽이 43%로 가장 낮다. 긍정 자료는 모든 권역을 합쳐 2건이다. 모은 자료가 적은 권역은 하루 사이에도 비율이 크게 바뀔 수 있다.
 note: 자료: GMAI 계산에 쓴 수집 자료
 ```
 
@@ -167,6 +169,7 @@ ref: 50 average
 2026-12-31 | 36.71
 2027-01-01 | 38.43
 2027-01-02 | 39.34
+read: The score that day was 39.34, 4.04 points above the start of the period. The high was 45.35 (12-19) and the low 30.53 (12-06). It was under the average of 50 on every day shown. The score also rises when a controversy gets people talking, so read a rise together with the mood.
 note: Source: our GMAI calculation
 ```
 
@@ -183,6 +186,7 @@ NEA | 0 | 6 | 55
 SEA | 0 | 10 | 42
 North America | 1 | 10 | 36
 Europe | 1 | 25 | 20
+read: Negative items make up the largest share in NEA (90%) and the smallest in Europe (43%). There are 2 positive items across all regions. A region with few items can swing a lot from day to day.
 note: Source: items collected for the GMAI
 ```
 

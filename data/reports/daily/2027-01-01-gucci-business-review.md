@@ -24,6 +24,7 @@ unit: 건
 품질 | 8
 앰버서더와 행사 | 7
 법과 규제 | 6
+read: '경영진 발언' 얘기가 45건으로 가장 많았다. 주제가 뚜렷한 자료의 49%다. 그다음은 '가격과 값어치' 30건, '실적과 주가' 23건이다. 얼마나 많이 얘기됐는지를 보여 줄 뿐, 좋은 얘기인지 나쁜 얘기인지는 나타내지 않는다.
 note: 자료: 자체 집계, 이날 자료 155건 중 주제가 뚜렷한 91건 기준. 한 건이 여러 주제에 들어갈 수 있다
 ```
 
@@ -154,6 +155,7 @@ Results and shares | 23
 Quality | 8
 Ambassadors and events | 7
 Law and regulation | 6
+read: The topic that came up most was 'Executives' remarks': 45 items, or 49% of those with a clear topic. 'Price and value' (30) and 'Results and shares' (23) follow. It shows how much a topic was discussed, not whether the talk was good or bad.
 note: Source: our own count of the day's items with a clear topic (91 of 155); one item can fall under several
 ```
 
