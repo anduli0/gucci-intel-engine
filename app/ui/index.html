@@ -356,7 +356,6 @@ body.ro .robadge{display:inline-block}
       <button id="lang-ko" onclick="setLang('ko')">한국어</button>
       <button id="lang-en" onclick="setLang('en')">EN</button>
     </div>
-    <button class="ghost" id="btnRefresh" onclick="refreshAll()"></button>
     <button id="bgmBtn" onclick="bgmToggle()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
   </div>
 </header>
@@ -473,7 +472,7 @@ let curTab='dash', pollTimer=null, curReport=null, luxData=null, luxSel=null, ui
 
 const STR = {
   ko: {
-    refresh:'새로고침', tabs:{dash:'대시보드',sp:'스페셜·이벤트',xmas:'크리스마스',news:'뉴스',lux:'럭셔리 워치',prod:'제품',cal:'캘린더',amb:'앰배서더',cd:'디렉터',rep:'데일리 리포트',guide:'지수 가이드',run:'실행'},
+    tabs:{dash:'대시보드',sp:'스페셜·이벤트',xmas:'크리스마스',news:'뉴스',lux:'럭셔리 워치',prod:'제품',cal:'캘린더',amb:'앰배서더',cd:'디렉터',rep:'데일리 리포트',guide:'지수 가이드',run:'실행'},
     cdEmpty:'크리에이티브 디렉터 심층분석이 아직 없음<br>디렉터 데스크가 브랜드별 CD를 한 명씩 종합 분석(스타일·지향점·전임 성과·인터뷰)해 여기 쌓음. CD 교체·이직·인터뷰가 나오면 자동 갱신',
     cdCat:'CREATIVE DIRECTOR',
     spSecSpecial:'스페셜 심층 리포트', spSecSpecialNote:'최소 3일에 한 번 발행',
@@ -559,7 +558,7 @@ const STR = {
     poolFail:'소스풀을 불러오지 못함', poolComp:'경쟁사 세트', poolWatch:'업계 감시망', loading:'불러오는 중', loadFail:'불러오지 못했습니다. 다시 눌러 주세요.'
   },
   en: {
-    refresh:'Refresh', tabs:{dash:'Dashboard',sp:'Special & Events',xmas:'Christmas',news:'News',lux:'Luxury Watch',prod:'Products',cal:'Calendar',amb:'Ambassadors',cd:'Directors',rep:'Daily Reports',guide:'Index Guide',run:'Run'},
+    tabs:{dash:'Dashboard',sp:'Special & Events',xmas:'Christmas',news:'News',lux:'Luxury Watch',prod:'Products',cal:'Calendar',amb:'Ambassadors',cd:'Directors',rep:'Daily Reports',guide:'Index Guide',run:'Run'},
     cdEmpty:'No creative-director deep dives yet<br>The director desk profiles one CD per brand (style, vision, track record, interviews) and updates on moves/interviews',
     cdCat:'CREATIVE DIRECTOR',
     spSecSpecial:'Special Deep-Dive Reports', spSecSpecialNote:'Published at least every 3 days',
@@ -656,7 +655,6 @@ function setLang(l){
 function applyChrome(){
   $('lang-ko').classList.toggle('on', LANG==='ko');
   $('lang-en').classList.toggle('on', LANG==='en');
-  $('btnRefresh').textContent=t().refresh;
   for(const k of ['dash','sp','xmas','news','lux','prod','cal','amb','cd','rep','guide','run']) $('tab-'+k).textContent=t().tabs[k];
   $('gmaiNote').textContent=t().gmaiNote; bgmLabel();
   $('footOwner').innerHTML=t().footOwner;
@@ -720,7 +718,7 @@ function bgmToggle(){
 }
 window.addEventListener('scroll',bgmPlace,{passive:true});
 // relative fetches so the app works both at / (local) and under /gucci/ (public funnel)
-// Answers are kept for 5 minutes so switching tabs is instant; the refresh button clears them.
+// Answers are kept for 5 minutes so switching tabs is instant; refreshAll() clears them.
 const JCACHE=new Map();
 function jget(u){
   const c=JCACHE.get(u);
@@ -1732,7 +1730,7 @@ async function pollRun(){
   // status each poll; a changed ui_mtime means a newer export shipped → reload.
   if(RB!==''){
     try{ const s0=await (await fetch('api/status?v='+Date.now())).json();
-      if(s0 && s0.static && s0.ui_mtime){ if(uiMtime===null) uiMtime=s0.ui_mtime; else if(s0.ui_mtime!==uiMtime){ location.reload(); return; } }
+      if(s0 && s0.static && s0.ui_mtime){ if(uiMtime===null) uiMtime=s0.ui_mtime; else if(s0.ui_mtime!==uiMtime && !bgmOn){ location.reload(); return; } }
     }catch(e){}
   }
   let st=null;
@@ -1751,7 +1749,7 @@ async function pollRun(){
     return;
   }
   $('engineOff').classList.add('hidden');
-  if(RB==='' && st.ui_mtime){ if(uiMtime===null) uiMtime=st.ui_mtime; else if(st.ui_mtime!==uiMtime) location.reload(); }
+  if(RB==='' && st.ui_mtime){ if(uiMtime===null) uiMtime=st.ui_mtime; else if(st.ui_mtime!==uiMtime && !bgmOn) location.reload(); }
   document.body.classList.toggle('ro', !!st.readonly);
   $('keyRow').classList.toggle('hidden', !(st.key_required && !localStorage.getItem('gi-key')));
   const el=$('runstate');
