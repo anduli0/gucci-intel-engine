@@ -233,10 +233,9 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .repview figure.mdfig figcaption{font-size:12px;color:var(--ink-dim);margin-top:8px;line-height:1.6}
 .repview figure.mdfig .credit{display:block;font-size:11px;color:var(--gold-dim);letter-spacing:.04em}
 .repview figure.mdfig .credit a{color:var(--gold-dim)}
-.repview .chart{margin:16px 0 20px;padding:14px 14px 12px;border:1px solid var(--line);border-radius:8px;line-height:1.5}
+.repview .chart{margin:20px 0;line-height:1.5}
 .chart .ct{font-size:13.5px;color:var(--ink);font-weight:500;text-wrap:balance}
 .chart .cu{font-size:11px;color:var(--ink-dim);margin-top:2px}
-.repview .chart .cr{margin:12px 0 0;font-size:13.5px;line-height:1.65;color:var(--ink)}
 .pm{font-size:12px;font-weight:400;color:var(--ink-dim);margin:0 2px 0 4px;letter-spacing:0}
 .chart .cn{font-size:11px;color:var(--ink-dim);margin-top:10px;line-height:1.6;text-wrap:pretty}
 .chart .bars{display:grid;grid-template-columns:fit-content(38%) minmax(0,1fr) auto;gap:8px 10px;align-items:center;margin-top:12px;font-size:12px}
@@ -1612,9 +1611,9 @@ function chartHtml(lines){
     table=[['',unit],...rows];
   }else return '';
   return `<figure class="chart"><div class="ct">${esc(m.title)}</div>${suffix===unit&&m.type!=='line'&&m.type!=='stack'?'':`<div class="cu">${t().chartUnit}${esc(unit)}</div>`}${body}`+
-    (m.read?`<p class="cr">${linkify(esc(m.read))}</p>`:'')+
     (m.note?`<div class="cn">${linkify(esc(m.note))}</div>`:'')+
-    (table?`<details><summary>${t().chartTable}</summary><table>${table.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')+'</tr>').join('')}</table></details>`:'')+'</figure>';
+    (table?`<details><summary>${t().chartTable}</summary><table>${table.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')+'</tr>').join('')}</table></details>`:'')+'</figure>'+
+    (m.read?`<p>${linkify(esc(m.read))}</p>`:'');  // the explanation is ordinary body text
 }
 function chartTip(e){ // nearest point to the finger / cursor
   const el=e.currentTarget, b=el.getBoundingClientRect(), x=(e.clientX-b.left)/b.width*100;

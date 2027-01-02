@@ -163,17 +163,22 @@ AUTO = {"-index-interpretation.md": [(1, gmai_line), (2, mood_stack)],
         "-weekly-review.md": [(3, gmai_line)]}
 
 
+def place(h, sec, chart):
+    """Put the chart among the section's paragraphs: after the opening text, before the first photo."""
+    old = next((m for m in BLOCK.finditer(h) if chart.splitlines()[2] in m.group(0)), None)
+    if old:
+        h = h[:old.start()].rstrip("\n") + "\n\n" + h[old.end():].lstrip("\n")
+    return re.sub(rf"(^## {sec}\. .*?\n)(?=!\[|## )", lambda m: m.group(1).rstrip("\n") + "\n\n" + chart + "\n\n", h, count=1, flags=re.M | re.S)
+
+
 def add_auto(text, name):
     date = name[:10]
     halves = text.split(MARK)
     for i, h in enumerate(halves):
         for sec, make in next((v for k, v in AUTO.items() if name.endswith(k)), []):
             chart = make(date, i == 1)
-            old = chart and next((m for m in BLOCK.finditer(h) if chart.splitlines()[2] in m.group(0)), None)
-            if old:  # drawn before: refresh in place
-                h = h[:old.start()] + chart + "\n" + h[old.end():]
-            elif chart:
-                h = re.sub(rf"(^## {sec}\. .*?\n)(?=^## )", lambda m: m.group(1).rstrip("\n") + "\n\n" + chart + "\n\n", h, count=1, flags=re.M | re.S)
+            if chart:
+                h = place(h, sec, chart)
         halves[i] = h
     return MARK.join(halves)
 
