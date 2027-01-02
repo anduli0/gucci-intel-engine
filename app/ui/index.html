@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gucci Intelligence</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gucci Intelligence">
+<meta property="og:title" content="Gucci Intelligence">
+<meta property="og:description" content="매일 읽는 구찌와 럭셔리 업계 분석">
+<meta property="og:image" content="https://anduli0.github.io/gucci-intel-site/share-card.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="600">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f0e0c'/%3E%3Cpolygon points='16,4 24,15 8,15' fill='%23175e3d'/%3E%3Cpolygon points='16,9 25.5,21 6.5,21' fill='%23a91622'/%3E%3Cpolygon points='16,14.5 28,27 4,27' fill='%23175e3d'/%3E%3Crect x='14.5' y='27' width='3' height='2.5' fill='%23fbf6ee'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -216,7 +222,7 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .replist .cat{font-size:10px;color:var(--gold-dim);letter-spacing:.1em}
 .replist .nm{font-size:12.5px;margin-top:2px;word-break:break-all}
 .replist .tm{font-size:10.5px;color:var(--ink-dim);margin-top:2px}
-.repview{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 28px;overflow-y:auto;overflow-x:hidden;max-height:72vh;line-height:1.95;font-size:13.5px;font-weight:380;word-break:keep-all;overflow-wrap:break-word}
+.repview{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 28px;overflow-y:auto;overflow-x:hidden;max-height:72vh;line-height:1.75;font-size:15px;font-weight:380;word-break:keep-all;overflow-wrap:break-word}
 .repview .tblwrap{overflow-x:auto;max-width:100%;touch-action:auto}
 .repview figure.mdfig{margin:18px 0 22px;padding:0;text-align:center;display:flex;flex-direction:column;align-items:center;max-width:100%;box-sizing:border-box}
 .repview figure.mdfig img{width:auto;height:auto;max-width:100%;max-height:520px;object-fit:contain;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto}
@@ -249,17 +255,18 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .chart .plot.on .tip,.chart .plot.on .cur{display:block}
 .chart details{font-size:11.5px;color:var(--ink-dim);margin-top:8px}
 .chart summary{cursor:pointer}
-.repview h1m{display:block;font-size:17px;color:var(--gold);margin:10px 0;font-weight:600;letter-spacing:.02em}
-.repview h2m{display:block;font-size:15px;color:var(--gold);margin:14px 0 6px;font-weight:550}
+.repview h1m{display:block;font-size:18.5px;color:var(--gold);margin:10px 0;font-weight:600;letter-spacing:.02em}
+.repview h2m{display:block;font-size:16.5px;color:var(--gold);margin:14px 0 6px;font-weight:550}
 .repview table{border-collapse:collapse;margin:10px 0;width:100%}
-.repview td,.repview th{border:1px solid var(--line);padding:5px 9px;font-size:12.5px;text-align:left}
+.repview td,.repview th{border:1px solid var(--line);padding:5px 9px;font-size:13.5px;text-align:left}
 .repview th{background:var(--panel2);color:var(--gold)}
 .repview a{color:var(--blue);word-break:break-all}
 .repview .l0{display:block}
 .repview .l1{display:block;padding-left:1.2em}
 .repview .l2{display:block;padding-left:2.4em;color:#cfc8b8}
 .repview p{margin:8px 0}
-.repview p,.repview .l0,.repview .l1,.repview .l2{text-wrap:wrap} /* alignment per paragraph: fitText() */
+.repview p,.repview .l0,.repview .l1,.repview .l2{text-wrap:wrap;letter-spacing:0} /* line by line: fitText() */
+.repview .ln{display:block;white-space:nowrap}
 .repview h1m,.repview h2m,.repview figcaption{text-wrap:balance}
 .sharebtn{float:right;width:40px;height:40px;margin:0 0 8px 12px;display:flex;align-items:center;justify-content:center;background:var(--panel2);border:1px solid var(--gold-dim);border-radius:50%;color:var(--gold);cursor:pointer}
 .sharebtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -300,7 +307,7 @@ body.ro .robadge{display:inline-block}
   .replist .repbar .arr{color:var(--gold-dim);font-size:11px}
   .replist.folded>:not(.repbar){display:none}
   .repview{max-height:80vh}
-  .repview{padding:16px 14px;font-size:13px;overflow-x:auto}
+  .repview{padding:16px 14px;font-size:14.5px;overflow-x:auto}
   .repview figure.mdfig img{max-height:60vh}
   table.gt td,table.gt th{padding:5px 7px;font-size:11px}
   .calitem{flex-direction:column;gap:6px}
@@ -1410,59 +1417,51 @@ async function openReport(p){
   loadReports();
 }
 /* ---------- justified text ---------- */
-// Justified text without broken words, lone last words or wide gaps: per paragraph, pick the
-// letter-spacing that fills the lines best, then spread what is left in a loose line over its letters.
+// Full lines at normal spacing. Words never split, so instead of stretching the gaps we choose
+// where each line ends for the whole paragraph: a line may pull one more word up by tightening
+// very slightly, or open up a little. Past those limits the line simply ends short of the edge.
 // Runs only on paragraphs near the screen, so opening a report never freezes the page.
-const FIT_LS=[.01,0,.02,-.01,.03,-.02,.04,-.03]; // em
-const FIT_GOOD=.3, FIT_LETTER=.07, FIT_MAX=1.3;  // em: gap per space that is fine / most added per letter / beyond it, align left
-function fitLines(x){
-  const edge=x.el.getBoundingClientRect().right, lines=[];
-  for(const w of x.words){
-    for(const [i,q] of [...w.getClientRects()].entries()){
-      const l=lines.at(-1);
-      if(l && q.top<l.bottom-2){ l.right=q.right; if(i===0) l.words.push(w); }
-      else lines.push({bottom:q.bottom, right:q.right, words:[w]});
-    }
-  }
-  for(const l of lines){ l.slack=Math.max(0,(edge-l.right)/x.em); l.gap=l.slack/Math.max(1,l.words.length-1); }
-  return lines;
-}
+const FIT_KO={in:[.04,.05], out:[.01,.12]}, FIT_EN={in:[.018,.05], out:[.005,.12]}; // em: [per letter, per space]
 function fitText(els, width){
-  let todo=els.map(el=>{
+  const todo=els.map(el=>{
     el._fitW=width;
-    el.querySelectorAll('.ls').forEach(n=>n.replaceWith(...n.childNodes)); el.normalize();
-    const words=[], tw=document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-    for(let n; n=tw.nextNode();) for(const m of n.data.matchAll(/\S+/g)){
-      const r=document.createRange(); r.setStart(n,m.index); r.setEnd(n,m.index+m[0].length); words.push(r);
-    }
-    el.style.textAlign='left'; el.style.textWrap='';
-    return {el, words, em:parseFloat(getComputedStyle(el).fontSize), best:null};
+    const text=el._text??=el.textContent;
+    el.textContent=text; el.style.whiteSpace='nowrap';
+    return {el, text};
   });
-  const all=todo;
-  for(const ls of FIT_LS){
-    for(const x of todo) x.el.style.letterSpacing=ls+'em';
-    for(const x of todo){
-      const lines=fitLines(x), lone=lines.length>1 && lines.at(-1).words.length===1;
-      const cost=Math.max(0, ...lines.slice(0,-1).map(l=>l.gap))+(lone?100:0);
-      if(!x.best || cost<x.best.cost) x.best={ls, cost};
-    }
-    todo=todo.filter(x=>x.best.cost>FIT_GOOD);
-    if(!todo.length) break;
+  for(const x of todo){ // read phase: one layout for the whole batch
+    const cs=getComputedStyle(x.el), n=x.el.firstChild, r=document.createRange();
+    x.em=parseFloat(cs.fontSize); x.W=x.el.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+    x.words=[...x.text.matchAll(/\S+/g)].map(m=>{ r.setStart(n,m.index); r.setEnd(n,m.index+m[0].length);
+      const q=r.getBoundingClientRect(); return {t:m[0], w:q.width, l:q.left, c:m[0].replace(/\u2060/g,'').length}; });
   }
-  for(const x of all) x.el.style.letterSpacing=x.best.ls+'em';
-  for(const x of all) x.lines=fitLines(x).slice(0,-1);
-  for(const x of all){
-    if(x.best.cost>=100 && x.lines.length<3){ x.el.style.textWrap='balance'; continue; } // short, with a lone last word: even lines
-    let left=0;
-    for(const l of x.lines.reverse()){
-      const a=l.words[0], z=l.words.at(-1), same=a.startContainer===z.endContainer, r=document.createRange();
-      r.setStart(a.startContainer,a.startOffset); r.setEnd(z.endContainer,z.endOffset);
-      const n=r.toString().length, spaces=Math.max(1,l.words.length-1);
-      const add=same && l.gap>FIT_GOOD ? Math.min(FIT_LETTER,(l.slack-FIT_GOOD*spaces)/n) : 0;
-      left=Math.max(left,(l.slack-add*n)/spaces);
-      if(add>.004){ const sp=document.createElement('span'); sp.className='ls'; sp.style.letterSpacing=(x.best.ls+add*.97).toFixed(4)+'em'; r.surroundContents(sp); }
+  for(const {el,text,em,W,words} of todo){
+    el.style.whiteSpace='';
+    const N=words.length;
+    if(N<2 || words.some(w=>w.w>W)) continue;
+    const sp=Math.max(0,words[1].l-words[0].l-words[0].w), lim=/[가-힣]/.test(text)?FIT_KO:FIT_EN;
+    const best=Array(N+1).fill(null); best[N]={cost:0};
+    for(let a=N-1;a>=0;a--){
+      let w=-sp, c=-1;
+      for(let b=a;b<N;b++){
+        w+=words[b].w+sp; c+=words[b].c+(b>a?1:0);
+        const gaps=b-a, slack=W-w, last=b===N-1, [pl,ps]=slack<0?lim.in:lim.out;
+        const room=(pl*c+ps*gaps)*em||1e-6, use=slack/room; // -1..0 tighten, 0..1 open up, >1 ends short
+        if(use<-1) break;
+        let cost=last&&slack>=0 ? (gaps||a===0?0:30) : use<0 ? use*use : use<=1 ? 1.5*use*use : 1.5+6*(slack-room)/em;
+        if(!last && /^[—–]$/.test(words[b+1].t)) cost+=.8; // a dash belongs at the end of a line
+        cost+=best[b+1].cost;
+        if(!best[a] || cost<best[a].cost) best[a]={cost, next:b+1, k:last&&slack>=0?0:Math.min(1,use), pl, ps};
+      }
     }
-    x.el.style.textAlign=left<=FIT_MAX?'justify':'left';
+    const frag=document.createDocumentFragment();
+    for(let a=0;a<N;a=best[a].next){
+      const {next,k,pl,ps}=best[a], ln=document.createElement('span');
+      ln.className='ln'; ln.textContent=words.slice(a,next).map(w=>w.t).join(' ')+(next<N?' ':'');
+      ln.style.letterSpacing=(k*pl).toFixed(4)+'em'; ln.style.wordSpacing=(k*ps).toFixed(4)+'em';
+      frag.append(ln);
+    }
+    el.replaceChildren(frag);
   }
 }
 // Refit when the column width changes (phone rotation, window resize) or web fonts arrive.
@@ -1477,7 +1476,7 @@ function watchFit(root){
     near.forEach(el=>io.unobserve(el));
     if(near.length) fitText(near, width);
   },{root, rootMargin:'600px 0px'});
-  root.querySelectorAll('p,.l0,.l1,.l2').forEach(el=>io.observe(el));
+  root.querySelectorAll('p,.l0,.l1,.l2').forEach(el=>{ if(!el.querySelector('a')) io.observe(el); }); // link lists wrap normally
 }
 let fitFonts=0;
 document.fonts.addEventListener('loadingdone', ()=>{ clearTimeout(fitFonts); fitFonts=setTimeout(()=>document.querySelectorAll('.repview').forEach(watchFit), 250); });
@@ -1487,17 +1486,18 @@ const ICON_CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4
 function shareBtn(path){
   return `<button class="sharebtn" aria-label="${t().share}" title="${t().share}" onclick="shareReport(this,'${path}')">${ICON_SHARE}</button>`;
 }
-// Opens the phone's own share sheet (KakaoTalk, mail, messages...). The link sits
-// inside the text because some apps keep only one of the two when both are passed.
-// Browsers without a share sheet copy the same text instead.
+// Opens the phone's own share sheet (KakaoTalk, mail, messages...). The link is the report's
+// share page (s/..., written by scripts/export_static.py): chat apps draw the GG card from it.
+// Browsers without a share sheet copy the title and link instead.
+const SHARE_BASE='https://anduli0.github.io/gucci-intel-site/s/';
 async function shareReport(btn, path){
   const title=btn.parentElement.querySelector('h1m')?.textContent.replace(/\u2060/g,'') || document.title;
-  const text=title+'\n'+location.origin+location.pathname+'?r='+path+(LANG==='en'?'&lang=en':'');
+  const url=SHARE_BASE+path.replace(/\.md$/,'')+(LANG==='en'?'-en':'')+'.html';
   if(navigator.share){
-    try{ await navigator.share({title, text}); return; }
+    try{ await navigator.share({title, url}); return; }
     catch(e){ if(e.name==='AbortError') return; } // closed by the user
   }
-  await navigator.clipboard.writeText(text);
+  await navigator.clipboard.writeText(title+'\n'+url);
   btn.innerHTML=ICON_CHECK; btn.title=t().shareCopied; btn.setAttribute('aria-label', t().shareCopied);
   setTimeout(()=>{ btn.innerHTML=ICON_SHARE; btn.title=t().share; btn.setAttribute('aria-label', t().share); }, 2000);
 }
@@ -1598,6 +1598,7 @@ function renderMd(text){
       const cls = s.startsWith('□')?'l0' : s.startsWith('○')?'l1' : 'l2';
       out.push(`<span class="${cls}">${linkify(esc(s))}</span>`);
     } else {
+      if(/^(\d+\.|\[\d+\])\s/.test(s)) flushPara(); // numbered items and sources: one per line
       para.push(linkify(esc(s)));
     }
   }
