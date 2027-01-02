@@ -84,27 +84,7 @@ F1 후원은 노출의 창구에서 논란의 창구가 될 수 있다. 영국 F
 
 ## 3. 지수 — 한 주의 궤적
 
-이번 주 지수의 끝은 반등처럼 보이지만 실제로는 악화다. 글로벌 GMAI는 지난주 금요일 44.27점에서 30일 33.23점까지 닷새 연속 내렸다가, 이틀 동안 올라 38.43점으로 끝났다[9].
-
-| 날짜 | 글로벌 | 변화 | 구간 | 동북아 | 동남아 | 북미 | 유럽 | 글로벌을 움직인 두 재료 |
-|---|---|---|---|---|---|---|---|---|
-| 12-26 토 | 43.20 | -1.07 | 주의 | 45.69 중립 | 40.54 주의 | 42.62 주의 | 41.74 주의 | 화제 -1.83, 감성 +0.51 |
-| 12-27 일 | 40.94 | -2.26 | 주의 | 44.58 주의 | 34.97 주의 | 39.55 주의 | 40.19 주의 | 화제 -2.19, 감성 -0.07 |
-| 12-28 월 | 39.95 | -0.99 | 주의 | 41.31 주의 | 39.04 주의 | 40.31 주의 | 38.32 주의 | 화제 -1.74, 감성 +0.71 |
-| 12-29 화 | 38.65 | -1.30 | 주의 | 41.82 주의 | 35.76 주의 | 33.54 주의 | 40.50 주의 | 화제 -0.73, 반응 -0.27 |
-| 12-30 수 | 33.23 | -5.42 | 주의 | 40.36 주의 | 31.80 주의 | 25.48 경고 | 31.84 주의 | 화제 -4.02, 감성 -0.89 |
-| 12-31 목 | 36.71 | +3.48 | 주의 | 36.47 주의 | 34.66 주의 | 39.30 주의 | 35.57 주의 | 화제 +11.80, 감성 -8.90 |
-| 01-01 금 | 38.43 | +1.72 | 주의 | 36.79 주의 | 36.55 주의 | 36.43 주의 | 43.08 주의 | 감성 +0.73, 반응 +0.63 |
-
-점수를 끌어내린 재료는 주 중반에 바뀌었다. 26일부터 30일까지는 날마다 화제의 하락이 가장 컸고, 감성의 변화는 하루 1점을 넘지 않았다. 연휴를 지나며 이야기가 줄었다는 뜻이다. 그런데 31일에는 감성이 하루에 8.90점을 깎았다. 이번 주 어느 날의 어떤 재료보다 큰 하락이다. 감성 값은 26일 0.3703에서 1월 1일 0.1826으로 내려왔고, 금요일의 +0.73점은 전날 잃은 것의 일부를 되찾은 데 그쳤다.
-
-31일과 1월 1일의 상승은 나쁜 소식이 커진 결과다. 화제 재료는 이야기의 양만 재고 내용은 따지지 않는다. 31일에는 네 권역 모두 0.97을 넘어 한계치 1에 가까웠다. 반대로 감성은 네 권역에서 모두 내렸고, 동북아는 하루에 13.17점을 잃었지만 화제가 8.14점을 메워 겉으로는 3.89점 하락에 그쳤다. 화제는 1월 1일에도 한계치 근처였으므로 더 오를 여지가 거의 없다. 따라서 다음 주에 새 악재 없이 이야기가 식으며 점수가 내리더라도 놀랄 일은 아니다.
-
-반면 30일 북미의 경보는 시장보다 측정의 문제가 컸을 개연성이 높다. 그날 북미는 25.48점으로 이번 주 유일한 경보를 울렸다. 하지만 요청 제한으로 매체 28곳 중 17곳이 막혔고, 표본 49건 중 41건이 전날 자료였다. 막힌 매체가 2곳으로 줄어든 이튿날 북미는 13.82점 올랐다. 북미의 화제는 막히기 전부터 줄고 있었으므로 전부를 수집 탓으로 돌릴 수도 없다. 몇 점이 수집 탓인지는 나눌 수 없어, 이 하락과 반등은 둘 다 추세로 쓰지 않는다.
-
-유럽의 금요일 반등도 그대로 믿기 어렵다. 유럽은 7.51점 올랐고 그중 6.62점이 감성이었다. 그런데 표본이 63건에서 31건으로 줄고 겹치는 자료가 한 건도 없었다. 전날 부정으로 분류한 사과와 주가 보도를 이날은 중립으로 본 사례도 4건 있다. 긍정 자료는 한 건도 없었다. 반대로 믿을 만한 것은 동북아의 악화다. 동북아는 41건 중 39건이 부정이었고, 막힌 매체가 늘어난 날에도 화제가 올랐다.
-
-보도의 양에서는 구찌가 원하지 않는 1위에 올랐다. 7일 동안의 기사 수는 12월 26일과 1월 1일 집계를 비교하면 유럽에서 198건에서 276건, 동북아에서 147건에서 229건으로 늘었다. 1월 1일에는 네 권역 모두에서 비교 대상 19개 브랜드 가운데 가장 많았다. 점유는 기사 내용의 좋고 나쁨을 가리지 않으므로 이를 인기로 읽으면 안 된다.
+이번 주 지수의 끝은 반등처럼 보이지만 실제로는 악화다. 글로벌 GMAI는 지난주 금요일 44.27점에서 30일 33.23점까지 닷새 연속 내렸다가, 이틀 동안 올라 38.43점으로 끝났다[9]. 마지막 이틀만 보면 회복의 시작 같지만, 한 달로 넓히면 다르게 보인다.
 
 ```chart
 type: line
@@ -141,9 +121,30 @@ ref: 50 보통
 2026-12-30 | 33.23
 2026-12-31 | 36.71
 2027-01-01 | 38.43
-read: 이날 점수는 38.43점으로 기간 첫날보다 13.50점 높다. 가장 높았던 날은 12월 19일(45.35점), 가장 낮았던 날은 12월 3일(24.93점)이다. 30일 내내 보통 수준인 50점을 밑돌았다. 점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.
 note: 자료: 자체 계산한 GMAI
 ```
+
+주로 30점대에 머물던 점수는 12월 19일부터 40점대로 올라섰다가, 이번 주에 그 상승분을 도로 내줬다. 마지막 이틀의 상승으로도 최고점인 19일의 45.35점보다 6.92점 낮고, 한 달 동안 보통 수준인 50점을 넘은 날은 없었다. 이번 주에 무엇이 점수를 움직였는지는 날짜별로 나눠 보면 드러난다.
+
+| 날짜 | 글로벌 | 변화 | 구간 | 동북아 | 동남아 | 북미 | 유럽 | 글로벌을 움직인 두 재료 |
+|---|---|---|---|---|---|---|---|---|
+| 12-26 토 | 43.20 | -1.07 | 주의 | 45.69 중립 | 40.54 주의 | 42.62 주의 | 41.74 주의 | 화제 -1.83, 감성 +0.51 |
+| 12-27 일 | 40.94 | -2.26 | 주의 | 44.58 주의 | 34.97 주의 | 39.55 주의 | 40.19 주의 | 화제 -2.19, 감성 -0.07 |
+| 12-28 월 | 39.95 | -0.99 | 주의 | 41.31 주의 | 39.04 주의 | 40.31 주의 | 38.32 주의 | 화제 -1.74, 감성 +0.71 |
+| 12-29 화 | 38.65 | -1.30 | 주의 | 41.82 주의 | 35.76 주의 | 33.54 주의 | 40.50 주의 | 화제 -0.73, 반응 -0.27 |
+| 12-30 수 | 33.23 | -5.42 | 주의 | 40.36 주의 | 31.80 주의 | 25.48 경고 | 31.84 주의 | 화제 -4.02, 감성 -0.89 |
+| 12-31 목 | 36.71 | +3.48 | 주의 | 36.47 주의 | 34.66 주의 | 39.30 주의 | 35.57 주의 | 화제 +11.80, 감성 -8.90 |
+| 01-01 금 | 38.43 | +1.72 | 주의 | 36.79 주의 | 36.55 주의 | 36.43 주의 | 43.08 주의 | 감성 +0.73, 반응 +0.63 |
+
+점수를 끌어내린 재료는 주 중반에 바뀌었다. 26일부터 30일까지는 날마다 화제의 하락이 가장 컸고, 감성의 변화는 하루 1점을 넘지 않았다. 연휴를 지나며 이야기가 줄었다는 뜻이다. 그런데 31일에는 감성이 하루에 8.90점을 깎았다. 이번 주 어느 날의 어떤 재료보다 큰 하락이다. 감성 값은 26일 0.3703에서 1월 1일 0.1826으로 내려왔고, 금요일의 +0.73점은 전날 잃은 것의 일부를 되찾은 데 그쳤다.
+
+31일과 1월 1일의 상승은 나쁜 소식이 커진 결과다. 화제 재료는 이야기의 양만 재고 내용은 따지지 않는다. 31일에는 네 권역 모두 0.97을 넘어 한계치 1에 가까웠다. 반대로 감성은 네 권역에서 모두 내렸고, 동북아는 하루에 13.17점을 잃었지만 화제가 8.14점을 메워 겉으로는 3.89점 하락에 그쳤다. 화제는 1월 1일에도 한계치 근처였으므로 더 오를 여지가 거의 없다. 따라서 다음 주에 새 악재 없이 이야기가 식으며 점수가 내리더라도 놀랄 일은 아니다.
+
+반면 30일 북미의 경보는 시장보다 측정의 문제가 컸을 개연성이 높다. 그날 북미는 25.48점으로 이번 주 유일한 경보를 울렸다. 하지만 요청 제한으로 매체 28곳 중 17곳이 막혔고, 표본 49건 중 41건이 전날 자료였다. 막힌 매체가 2곳으로 줄어든 이튿날 북미는 13.82점 올랐다. 북미의 화제는 막히기 전부터 줄고 있었으므로 전부를 수집 탓으로 돌릴 수도 없다. 몇 점이 수집 탓인지는 나눌 수 없어, 이 하락과 반등은 둘 다 추세로 쓰지 않는다.
+
+유럽의 금요일 반등도 그대로 믿기 어렵다. 유럽은 7.51점 올랐고 그중 6.62점이 감성이었다. 그런데 표본이 63건에서 31건으로 줄고 겹치는 자료가 한 건도 없었다. 전날 부정으로 분류한 사과와 주가 보도를 이날은 중립으로 본 사례도 4건 있다. 긍정 자료는 한 건도 없었다. 반대로 믿을 만한 것은 동북아의 악화다. 동북아는 41건 중 39건이 부정이었고, 막힌 매체가 늘어난 날에도 화제가 올랐다.
+
+보도의 양에서는 구찌가 원하지 않는 1위에 올랐다. 7일 동안의 기사 수는 12월 26일과 1월 1일 집계를 비교하면 유럽에서 198건에서 276건, 동북아에서 147건에서 229건으로 늘었다. 1월 1일에는 네 권역 모두에서 비교 대상 19개 브랜드 가운데 가장 많았다. 점유는 기사 내용의 좋고 나쁨을 가리지 않으므로 이를 인기로 읽으면 안 된다.
 
 ## 4. 럭셔리 필드 — 구찌를 둘러싼 한 주
 
@@ -435,27 +436,7 @@ Leadership continuity is a new risk. Barclays named three: Gucci sales, manageme
 
 ## 3. The index — the week's path
 
-The week ended with what looks like a rebound but is a deterioration. Global GMAI fell for five days from 44.27 last Friday to 33.23 on the 30th, then rose for two days to finish at 38.43[9].
-
-| Date | Global | Change | Band | NEA | SEA | NA | EU | Two main drivers of the global score |
-|---|---|---|---|---|---|---|---|---|
-| 12-26 Sat | 43.20 | -1.07 | Caution | 45.69 Neutral | 40.54 Caution | 42.62 Caution | 41.74 Caution | Buzz -1.83, sentiment +0.51 |
-| 12-27 Sun | 40.94 | -2.26 | Caution | 44.58 Caution | 34.97 Caution | 39.55 Caution | 40.19 Caution | Buzz -2.19, sentiment -0.07 |
-| 12-28 Mon | 39.95 | -0.99 | Caution | 41.31 Caution | 39.04 Caution | 40.31 Caution | 38.32 Caution | Buzz -1.74, sentiment +0.71 |
-| 12-29 Tue | 38.65 | -1.30 | Caution | 41.82 Caution | 35.76 Caution | 33.54 Caution | 40.50 Caution | Buzz -0.73, engagement -0.27 |
-| 12-30 Wed | 33.23 | -5.42 | Caution | 40.36 Caution | 31.80 Caution | 25.48 Warning | 31.84 Caution | Buzz -4.02, sentiment -0.89 |
-| 12-31 Thu | 36.71 | +3.48 | Caution | 36.47 Caution | 34.66 Caution | 39.30 Caution | 35.57 Caution | Buzz +11.80, sentiment -8.90 |
-| 01-01 Fri | 38.43 | +1.72 | Caution | 36.79 Caution | 36.55 Caution | 36.43 Caution | 43.08 Caution | Sentiment +0.73, engagement +0.63 |
-
-What pulled the score down changed midweek. From the 26th to the 30th buzz was the largest drag every day, while sentiment never moved by as much as a point in a day. Talk was thinning over the holidays. On the 31st sentiment took off 8.90 points, the largest fall of any component on any day this week. The sentiment value went from 0.3703 on the 26th to 0.1826 on 1 January, and Friday's +0.73 points recovered only part of the previous day's loss.
-
-The rises on the 31st and 1 January came from bad news getting louder. Buzz measures how much people talk, not what they say. On the 31st it passed 0.97 in all four regions, close to its ceiling of 1, while sentiment fell in every region. Northeast Asia lost 13.17 points on sentiment, but buzz gave back 8.14, so its visible fall was only 3.89. Buzz was still near its ceiling on 1 January and has almost no room to rise. A lower score next week, as talk cools without fresh bad news, would therefore be no surprise.
-
-The North American alert on the 30th was probably more about measurement than market. At 25.48 it was the week's only alert. That day 17 of 28 sources were blocked by request limits, and 41 of 49 items were carried over from the day before. The next day only 2 sources were blocked and the region rose 13.82. North American buzz had been falling before the blockage, so collection is not the whole story. We cannot separate the two effects, so we treat neither the fall nor the rebound as a trend.
-
-Europe's Friday rebound also needs caution. Europe gained 7.51 points, 6.62 of them from sentiment. But its sample shrank from 63 items to 31 with no overlap, and four items on the apology or share price were classed as neutral when similar ones had been negative the day before. There was not one positive item. The deterioration in Northeast Asia is more reliable: 39 of 41 items were negative, and buzz there rose even on a day when more sources were blocked.
-
-In volume of coverage, Gucci reached a first place it did not want. Comparing the seven-day counts of 26 December and 1 January, its articles rose from 198 to 276 in Europe and from 147 to 229 in Northeast Asia. On 1 January it had the most of 19 brands in all four regions. Share of voice does not separate good from bad, so this is not popularity.
+The week ended with what looks like a rebound but is a deterioration. Global GMAI fell for five days from 44.27 last Friday to 33.23 on the 30th, then rose for two days to finish at 38.43[9]. The last two days alone look like the start of a recovery; a full month looks different.
 
 ```chart
 type: line
@@ -492,9 +473,30 @@ ref: 50 average
 2026-12-30 | 33.23
 2026-12-31 | 36.71
 2027-01-01 | 38.43
-read: The score that day was 38.43, 13.50 points above the start of the period. The high was 45.35 (12-19) and the low 24.93 (12-03). It was under the average of 50 on every day shown. The score also rises when a controversy gets people talking, so read a rise together with the mood.
 note: Source: our GMAI calculation
 ```
+
+The score spent most of the month in the 30s, moved into the 40s from 19 December, and gave that gain back this week. Even after the two-day rise it is 6.92 points below the 45.35 of the 19th, and it never passed the average of 50. What moved it this week shows day by day.
+
+| Date | Global | Change | Band | NEA | SEA | NA | EU | Two main drivers of the global score |
+|---|---|---|---|---|---|---|---|---|
+| 12-26 Sat | 43.20 | -1.07 | Caution | 45.69 Neutral | 40.54 Caution | 42.62 Caution | 41.74 Caution | Buzz -1.83, sentiment +0.51 |
+| 12-27 Sun | 40.94 | -2.26 | Caution | 44.58 Caution | 34.97 Caution | 39.55 Caution | 40.19 Caution | Buzz -2.19, sentiment -0.07 |
+| 12-28 Mon | 39.95 | -0.99 | Caution | 41.31 Caution | 39.04 Caution | 40.31 Caution | 38.32 Caution | Buzz -1.74, sentiment +0.71 |
+| 12-29 Tue | 38.65 | -1.30 | Caution | 41.82 Caution | 35.76 Caution | 33.54 Caution | 40.50 Caution | Buzz -0.73, engagement -0.27 |
+| 12-30 Wed | 33.23 | -5.42 | Caution | 40.36 Caution | 31.80 Caution | 25.48 Warning | 31.84 Caution | Buzz -4.02, sentiment -0.89 |
+| 12-31 Thu | 36.71 | +3.48 | Caution | 36.47 Caution | 34.66 Caution | 39.30 Caution | 35.57 Caution | Buzz +11.80, sentiment -8.90 |
+| 01-01 Fri | 38.43 | +1.72 | Caution | 36.79 Caution | 36.55 Caution | 36.43 Caution | 43.08 Caution | Sentiment +0.73, engagement +0.63 |
+
+What pulled the score down changed midweek. From the 26th to the 30th buzz was the largest drag every day, while sentiment never moved by as much as a point in a day. Talk was thinning over the holidays. On the 31st sentiment took off 8.90 points, the largest fall of any component on any day this week. The sentiment value went from 0.3703 on the 26th to 0.1826 on 1 January, and Friday's +0.73 points recovered only part of the previous day's loss.
+
+The rises on the 31st and 1 January came from bad news getting louder. Buzz measures how much people talk, not what they say. On the 31st it passed 0.97 in all four regions, close to its ceiling of 1, while sentiment fell in every region. Northeast Asia lost 13.17 points on sentiment, but buzz gave back 8.14, so its visible fall was only 3.89. Buzz was still near its ceiling on 1 January and has almost no room to rise. A lower score next week, as talk cools without fresh bad news, would therefore be no surprise.
+
+The North American alert on the 30th was probably more about measurement than market. At 25.48 it was the week's only alert. That day 17 of 28 sources were blocked by request limits, and 41 of 49 items were carried over from the day before. The next day only 2 sources were blocked and the region rose 13.82. North American buzz had been falling before the blockage, so collection is not the whole story. We cannot separate the two effects, so we treat neither the fall nor the rebound as a trend.
+
+Europe's Friday rebound also needs caution. Europe gained 7.51 points, 6.62 of them from sentiment. But its sample shrank from 63 items to 31 with no overlap, and four items on the apology or share price were classed as neutral when similar ones had been negative the day before. There was not one positive item. The deterioration in Northeast Asia is more reliable: 39 of 41 items were negative, and buzz there rose even on a day when more sources were blocked.
+
+In volume of coverage, Gucci reached a first place it did not want. Comparing the seven-day counts of 26 December and 1 January, its articles rose from 198 to 276 in Europe and from 147 to 229 in Northeast Asia. On 1 January it had the most of 19 brands in all four regions. Share of voice does not separate good from bad, so this is not popularity.
 
 ## 4. The luxury field — the week around Gucci
 

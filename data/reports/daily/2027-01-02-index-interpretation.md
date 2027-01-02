@@ -18,6 +18,8 @@
 | 북미 | 36.56 | +0.13 | 주의 | 47(42.5) |
 | 유럽 | 46.10 | +3.02 | 중립 | 46(38.5) |
 
+이번 상승이 어느 정도인지는 기간을 30일로 넓혀야 보인다. 점수는 12월 30일 33.23점까지 떨어진 뒤 사흘째 오르고 있다.
+
 ```chart
 type: line
 title: 글로벌 GMAI, 최근 30일
@@ -53,13 +55,14 @@ ref: 50 보통
 2026-12-31 | 36.71
 2027-01-01 | 38.43
 2027-01-02 | 39.34
-read: 이날 점수는 39.34점으로 기간 첫날보다 4.04점 높다. 가장 높았던 날은 12월 19일(45.35점), 가장 낮았던 날은 12월 6일(30.53점)이다. 30일 내내 보통 수준인 50점을 밑돌았다. 점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.
 note: 자료: 자체 계산한 GMAI
 ```
 
+사흘을 올랐어도 12월 19일의 45.35점에는 못 미치고, 30일 내내 보통 수준인 50점을 밑돌았다. 게다가 점수는 논란으로 화제가 늘 때도 오른다. 그래서 무엇이 점수를 올렸는지를 나눠 보아야 한다.
+
 ## 2. 왜 움직였나, 그리고 주의점
 
-감성이 1.90점을 보태고 화제가 0.70점을 깎았다 — 다만 감성 상승을 회복으로 읽으면 안 된다. 케링 최고경영자는 고객을 젖소에 빗댔고[1], 구찌 최고경영자는 고객을 '등쳐먹었다'는 가격 발언을 사과했다[15]. 모회사 케링의 주가도 2016년 이후 최저로 내렸다[16]. 유럽에서는 부정이 22건에서 20건으로 거의 그대로인데 중립이 9건에서 25건으로 늘었고, 그중 14건은 제목만 본 분류다. 즉, 칭찬이 는 것이 아니라 부정의 비중이 낮아졌다는 뜻이다. 오랜 고객이 구매를 멈추겠다는 보도도 나왔다[2]. 화제는 조금 내렸지만 여전히 평소보다 훨씬 높다. 또한 206건 중 81건은 어제 쓴 자료이고 1월 2일 자는 없다. 동남아 반응(유효 26.1건)은 근거가 얇다.
+감성이 1.90점을 보태고 화제가 0.70점을 깎았다 — 다만 감성 상승을 회복으로 읽으면 안 된다. 케링 최고경영자는 고객을 젖소에 빗댔고[1], 구찌 최고경영자는 고객을 '등쳐먹었다'는 가격 발언을 사과했다[15]. 모회사 케링의 주가도 2016년 이후 최저로 내렸다[16]. 모은 자료를 권역별로 나눠 보아도 회복의 흔적은 찾기 어렵다.
 
 ```chart
 type: stack
@@ -70,9 +73,10 @@ series: 긍정 | 중립 | 부정
 동남아 | 0 | 10 | 42
 북미 | 1 | 10 | 36
 유럽 | 1 | 25 | 20
-read: 부정 비율은 동북아가 90%로 가장 높고 유럽이 43%로 가장 낮다. 긍정 자료는 모든 권역을 합쳐 2건이다. 모은 자료가 적은 권역은 하루 사이에도 비율이 크게 바뀔 수 있다.
 note: 자료: GMAI 계산에 쓴 수집 자료
 ```
+
+긍정 자료는 네 권역을 합쳐 2건뿐이다. 점수를 끌어올린 것은 중립이 유난히 많은 유럽이다. 유럽에서는 부정이 22건에서 20건으로 거의 그대로인데 중립이 9건에서 25건으로 늘었고, 그중 14건은 제목만 본 분류다. 즉, 칭찬이 는 것이 아니라 부정의 비중이 낮아졌다는 뜻이다. 오랜 고객이 구매를 멈추겠다는 보도도 나왔다[2]. 화제는 조금 내렸지만 여전히 평소보다 훨씬 높다. 또한 206건 중 81건은 어제 쓴 자료이고 1월 2일 자는 없다. 동남아 반응(유효 26.1건)은 근거가 얇다.
 
 ## 3. 내일 볼 것
 
@@ -132,7 +136,7 @@ The score rose, but opinion has not recovered: global GMAI gained 0.91 to 39.34 
 
 ## 1. Numbers
 
-Only Europe moved materially — Northeast Asia (NEA) 36.87 (+0.08), Southeast Asia (SEA) 36.60 (+0.05), North America (NA) 36.56 (+0.13), all caution; Europe 46.10 (+3.02), neutral, just 1.10 above the 45 threshold. No triggers.
+Only Europe moved materially — Northeast Asia (NEA) 36.87 (+0.08), Southeast Asia (SEA) 36.60 (+0.05), North America (NA) 36.56 (+0.13), all caution; Europe 46.10 (+3.02), neutral, just 1.10 above the 45 threshold. No triggers. How much the rise is worth shows only over a longer stretch: the score has climbed for three days since its 30 December low.
 
 ```chart
 type: line
@@ -169,13 +173,14 @@ ref: 50 average
 2026-12-31 | 36.71
 2027-01-01 | 38.43
 2027-01-02 | 39.34
-read: The score that day was 39.34, 4.04 points above the start of the period. The high was 45.35 (12-19) and the low 30.53 (12-06). It was under the average of 50 on every day shown. The score also rises when a controversy gets people talking, so read a rise together with the mood.
 note: Source: our GMAI calculation
 ```
 
+Even so, it is short of the 45.35 reached on 19 December and has stayed under the average of 50 throughout. The score also rises when a controversy gets people talking, so what lifted it matters.
+
 ## 2. Drivers
 
-Sentiment added 1.90 and buzz took 0.70, but this is not recovery. Kering's CEO likened clients to cows[1], Gucci's CEO apologised for saying clients were ripped off[15], and Kering shares hit their lowest since 2016[16]. Europe's negatives barely moved (22 to 20) while neutrals rose from 9 to 25, 14 headline-only: the negative share fell; praise did not grow. A long-time client reportedly will stop buying[2]. Buzz dipped but remains far above usual. Also, 81 of 206 items appeared yesterday, none is dated 2 January, and SEA engagement is thin (26.1 effective items).
+Sentiment added 1.90 and buzz took 0.70, but this is not recovery. Kering's CEO likened clients to cows[1], Gucci's CEO apologised for saying clients were ripped off[15], and Kering shares hit their lowest since 2016[16]. The items themselves, split by region, show little sign of recovery either.
 
 ```chart
 type: stack
@@ -186,9 +191,10 @@ NEA | 0 | 6 | 55
 SEA | 0 | 10 | 42
 North America | 1 | 10 | 36
 Europe | 1 | 25 | 20
-read: Negative items make up the largest share in NEA (90%) and the smallest in Europe (43%). There are 2 positive items across all regions. A region with few items can swing a lot from day to day.
 note: Source: items collected for the GMAI
 ```
+
+Only 2 items in all four regions are positive. What lifted the score is Europe, with its many neutral items. Europe's negatives barely moved (22 to 20) while neutrals rose from 9 to 25, 14 headline-only: the negative share fell; praise did not grow. A long-time client reportedly will stop buying[2]. Buzz dipped but remains far above usual. Also, 81 of 206 items appeared yesterday, none is dated 2 January, and SEA engagement is thin (26.1 effective items).
 
 ## 3. Tomorrow
 

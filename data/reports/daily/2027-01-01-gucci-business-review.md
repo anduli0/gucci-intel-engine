@@ -10,7 +10,7 @@
 
 ## 1. 오늘의 판정
 
-고객 이탈이 보도되기 시작했지만 규모는 알 수 없다 — 로이터는 일부 단골 고객이 구찌를 외면한다고 제목에 썼고[2], 본문은 열지 못했다. 고객을 깎아내린 사람은 모회사 케링의 루카 데 메오 CEO이며, 마몽 가방의 가격 발언은 프란체스카 벨레티니 구찌 CEO가 따로 한 말이다[3]. 네 권역 모두 비판 보도가 여전히 우세했다[3][4][5][6].
+고객 이탈이 보도되기 시작했지만 규모는 알 수 없다 — 로이터는 일부 단골 고객이 구찌를 외면한다고 제목에 썼고[2], 본문은 열지 못했다. 불만의 중심에는 경영진의 말이 있다. 이날 자료가 무엇을 다뤘는지 세어 보면 그 비중이 드러난다.
 
 ```chart
 type: bar
@@ -22,9 +22,10 @@ unit: 건
 품질 | 8
 앰버서더와 행사 | 7
 법과 규제 | 6
-read: '경영진 발언' 얘기가 45건으로 가장 많았다. 주제가 뚜렷한 자료의 49%다. 그다음은 '가격과 값어치' 30건, '실적과 주가' 23건이다. 얼마나 많이 얘기됐는지를 보여 줄 뿐, 좋은 얘기인지 나쁜 얘기인지는 나타내지 않는다.
 note: 자료: 자체 집계, 이날 자료 155건 중 주제가 뚜렷한 91건 기준. 한 건이 여러 주제에 들어갈 수 있다
 ```
+
+경영진 발언과 가격이 나란히 앞에 섰는데, 두 얘기는 서로 다른 사람의 말과 이어져 있다. 고객을 깎아내린 사람은 모회사 케링의 루카 데 메오 CEO이며, 마몽 가방의 가격 발언은 프란체스카 벨레티니 구찌 CEO가 따로 한 말이다[3]. 네 권역 모두 비판 보도가 여전히 우세했다[3][4][5][6].
 
 ![모욕감을 느낀 최상위 고객들(12/31)](https://x0.ifengimg.com/ucms/2026_01/605A07B4C431EAB02B8B041BA88D93344AFAD483_size67_w858_h483.jpg "봉황망 재경(凤凰网财经)|https://original.ifeng.com/c/8zIe9GaaMQs")
 
@@ -141,7 +142,7 @@ The risk has moved from anger to purchases: one long-time top client has paused 
 
 ## 1. Verdict
 
-Client loss is now reported but not measured — a Reuters headline says some loyal customers are shunning Gucci[2], though the article was inaccessible. Kering CEO Luca de Meo made the remarks about clients; Gucci CEO Francesca Bellettini made the separate Marmont pricing remarks[3]. Critical coverage still dominated all four regions[3][4][5][6].
+Client loss is now reported but not measured — a Reuters headline says some loyal customers are shunning Gucci[2], though the article was inaccessible. Behind the discontent is what executives said, and a count of the day's items by topic shows how much room that took.
 
 ```chart
 type: bar
@@ -153,9 +154,10 @@ Results and shares | 23
 Quality | 8
 Ambassadors and events | 7
 Law and regulation | 6
-read: The topic that came up most was 'Executives' remarks': 45 items, or 49% of those with a clear topic. 'Price and value' (30) and 'Results and shares' (23) follow. It shows how much a topic was discussed, not whether the talk was good or bad.
 note: Source: our own count of the day's items with a clear topic (91 of 155); one item can fall under several
 ```
+
+Executives' remarks and price lead, and the two trace back to different people. Kering CEO Luca de Meo made the remarks about clients; Gucci CEO Francesca Bellettini made the separate Marmont pricing remarks[3]. Critical coverage still dominated all four regions[3][4][5][6].
 
 ![top clients feel insulted (12/31)](https://x0.ifengimg.com/ucms/2026_01/605A07B4C431EAB02B8B041BA88D93344AFAD483_size67_w858_h483.jpg "ifeng Finance|https://original.ifeng.com/c/8zIe9GaaMQs")
 

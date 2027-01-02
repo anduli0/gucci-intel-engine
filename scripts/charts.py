@@ -69,11 +69,18 @@ def numbers(block):
     return [r[1:] for r in parse(block)[1]]
 
 
+def joined(half, m):
+    """True when prose stands right before the chart and right after it."""
+    prose = lambda ln: bool(ln) and not ln.startswith(("#", "!", "|", "`", "<"))
+    before, after = half[:m.start()].rstrip().split("\n")[-1], half[m.end():].lstrip().split("\n")[0]
+    return prose(before) and (prose(after) or "read" in parse(m.group(1))[0])
+
+
 def clean(text, name=""):
     halves = text.split(MARK)
     blocks = [BLOCK.findall(h) for h in halves]
-    if any(not parse(b)[0].get("read") for bs in blocks for b in bs):
-        print(f"WARN {name}: a chart has no explanation (read:)")
+    if any(not joined(h, m) for h in halves for m in BLOCK.finditer(h)):
+        print(f"WARN {name}: a chart is not tied into the text (a paragraph right before and right after it)")
     bad = [{i for i, b in enumerate(bs) if problem(b, h)} for bs, h in zip(blocks, halves)]
     for bs, h in zip(blocks, halves):
         for b in bs:
@@ -157,17 +164,43 @@ def topic_bar(date, en):
                              else f"{OWN[0]}, 이날 자료 {len(items)}건 중 주제가 뚜렷한 {sorted_out}건 기준. 한 건이 여러 주제에 들어갈 수 있다"))
 
 
-# report file suffix -> (section number, chart) pairs; a chart goes to the end of its section
+# report file suffix -> (section number, chart) pairs. The writer gets them from offer() and works them into the
+# text; place() is only the fallback for a chart the writer left out.
 AUTO = {"-index-interpretation.md": [(1, gmai_line), (2, mood_stack)],
         "-gucci-business-review.md": [(1, topic_bar)],
         "-weekly-review.md": [(3, gmai_line)]}
 
 
+def drop_read(chart):
+    return re.sub(r"^read: .*\n", "", chart, flags=re.M)
+
+
+def offer(date):
+    """Write the day's automatic charts for the writers, before they draft."""
+    out = [f"# Automatic charts for {date}", "Copy a block into the draft at the point of the argument it supports (rules: .claude/style/charts.md)."]
+    for name, sec, make in (("index-interpretation, and section 3 of the Friday weekly review", 1, gmai_line),
+                            ("index-interpretation", 2, mood_stack), ("gucci-business-review", 1, topic_bar)):
+        for en in (False, True):
+            chart = make(date, en)
+            if chart:
+                out.append(f"## {name}, section {sec}, {'English' if en else 'Korean'}\n\n{drop_read(chart)}")
+    p = ROOT / "data/analysis" / f"{date}-auto-charts.md"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text("\n\n".join(out) + "\n", encoding="utf-8")
+    print(p.relative_to(ROOT))
+
+
 def place(h, sec, chart):
-    """Put the chart among the section's paragraphs: after the opening text, before the first photo."""
-    old = next((m for m in BLOCK.finditer(h) if chart.splitlines()[2] in m.group(0)), None)
+    """Refresh the chart where the writer put it; if it is missing, add it after the section's opening text."""
+    same = lambda m: chart.splitlines()[2] in m.group(0) or numbers(m.group(1)) == numbers(chart)
+    old = next((m for m in BLOCK.finditer(h) if same(m)), None)
     if old:
-        h = h[:old.start()].rstrip("\n") + "\n\n" + h[old.end():].lstrip("\n")
+        read = parse(old.group(1))[0].get("read")
+        if not read:
+            chart = drop_read(chart)
+        elif numbers(old.group(1)) == numbers(chart):
+            chart = re.sub(r"^read: .*$", lambda m: "read: " + read, chart, flags=re.M)
+        return h[:old.start()] + chart + "\n" + h[old.end():]
     return re.sub(rf"(^## {sec}\. .*?\n)(?=!\[|## )", lambda m: m.group(1).rstrip("\n") + "\n\n" + chart + "\n\n", h, count=1, flags=re.M | re.S)
 
 
@@ -191,6 +224,11 @@ def selftest():
     assert "chart" not in clean(ko.replace("| 2", "| 약 2"))                     # not a number
     assert "chart" not in clean(ko.replace("[1] p", "[2] p"))                   # unresolved source
     assert "chart" not in clean(ko.replace("C | 1,200\n", ""))                  # too few rows
+    auto = block("type: bar", "title: new", "unit: %", "A | -3.5", "B | 2", "C | 1,200", "read: generated", "note: GMAI")
+    h = f"## 1. s\nlead\n\n{good}\nso what\n\n## 2. t\n"
+    assert place(h, 1, auto) == h.replace(good, drop_read(auto) + "\n")          # stays where the writer put it
+    assert joined(h, BLOCK.search(h)) and not joined(h.replace("so what\n\n", ""), BLOCK.search(h.replace("so what\n\n", "")))
+    assert place("## 1. s\nlead\n\n![p](u)\n## 2. t\n", 1, auto).index("generated") < 200
     print("selftest OK")
 
 
@@ -208,4 +246,9 @@ def main():
 
 
 if __name__ == "__main__":
-    selftest() if "--selftest" in sys.argv else main()
+    if "--selftest" in sys.argv:
+        selftest()
+    elif "--offer" in sys.argv:
+        offer(sys.argv[sys.argv.index("--offer") + 1])
+    else:
+        main()

@@ -19,6 +19,8 @@ DATE = $1 or today (YYYY-MM-DD). Execute strictly in order; every stage persists
 
 3. INDEX: use the index-analyst subagent once, passing DATE. It runs `python scripts/compute_gmai.py {DATE}` — script-computed GMAI, deltas, bands, triggers, component breakdowns. Never compute the index by LLM arithmetic.
 
+3.5 CHARTS: run `python scripts/charts.py --offer {DATE}` (Bash). It writes data/analysis/{DATE}-auto-charts.md, which both writers in step 4 work into their text.
+
 4. INTERPRET + REVIEW (parallel ×2, strict separation of duties): in ONE parallel batch,
    (a) use the index-interpreter subagent once, passing DATE — it writes the ONLY report allowed to discuss index numbers → data/reports/daily/{DATE}-index-interpretation.md;
    (b) use the business-reviewer subagent once, passing DATE — business narrative with ZERO index figures → data/reports/daily/{DATE}-gucci-business-review.md.

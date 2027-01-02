@@ -28,9 +28,24 @@ summary the closest set it found and why it failed.
 
 How many: daily at most 2; weekly, special, weekly review, CD dossier at most 6; event flash at most 2;
 at most 2 in one section.
-Put it right after the paragraph it supports, and do not repeat its numbers one by one in the prose:
-the paragraph makes the point, and the chart's own `read` line explains the chart. A chart and a table never show the same numbers.
-Charts do not count toward the daily length cap.
+A chart and a table never show the same numbers.
+
+## Tie the chart into the text (binding since 2027-01-03)
+The reader rejected charts that merely sit between paragraphs: the text must lead into the chart and go on
+from it, so that the section would lose a step without it. Every chart has
+1. a paragraph right BEFORE it whose last sentence raises the question the chart answers;
+2. a paragraph right AFTER it that starts from what the chart shows (its one or two telling numbers, in plain
+   words) and carries the argument on to the next fact, cause or consequence. This is the explanation of the
+   chart; there is no separate caption text.
+Put the chart at the point of the argument where the reader needs it, splitting a paragraph there if needed. Never
+put it at the end of a section, right after a table or heading, or next to a photo. Do not write "아래 그래프는",
+"the chart below shows" or list all its numbers. A limit the reader must know goes in the note, or in one clause.
+
+Example. Before: "비판이 네 권역에서 모두 우세하다 — 그 중심에는 경영진의 말이 있다. 이날 모은 자료를 주제별로
+나눠 보면 쏠림이 뚜렷하다." [chart] After: "주제가 뚜렷한 자료 열 건 가운데 여섯 건이 경영진 발언을 다뤘다. 발언의
+여파는 구매 의사로도 이어졌다. 약 40년 된 고객은 ... [2]."
+
+Charts do not count toward the daily length cap, and each one adds room for the sentences around it (report_len.py).
 
 ## Format (one block per chart)
 
@@ -41,7 +56,6 @@ unit: %
 *루이 비통 | -37.9
 에르메스 | -29.9
 샤넬 | -10.9
-read: 세 브랜드가 모두 줄었지만 루이 비통은 샤넬의 세 배 넘게 줄었다. 값이 더 비싼 샤넬이 덜 줄었으므로, 비싼 브랜드부터 흔들린다고 보기는 어렵다.
 note: 한경에이셀 추정, 전년 대비. 회사 발표가 아니다 [4]
 ```
 
@@ -51,14 +65,18 @@ note: 한경에이셀 추정, 전년 대비. 회사 발표가 아니다 [4]
 - rows: `name | number`. Plain numbers only (sign, comma, decimal point are fine; unit goes in `unit`).
 - `*` before a name highlights that row and greys the rest. Use it for the one item the section is about.
 - `ref: 50 보통` (line only, optional) draws a labelled reference line.
-- `read` (required): 1–3 plain sentences under the chart that tell the reader what to see and what it means
-  for the point of the section. Everyday words, no new figure that is not in the chart or the sources, no
-  claim the chart does not support. Korean and English both.
+- `read`: written only by scripts/charts.py, when a writer left an automatic chart out. Writers never use it.
 - `note`: basis and limits in one short sentence, with the source marker [n].
 - English edition: the same chart in the same place, text translated, numbers identical.
 
-`python scripts/charts.py` runs in every pipeline. It removes a chart that breaks the format or whose
-Korean and English numbers differ, and adds the automatic charts: two in the index-interpretation report
-(the index-interpreter never writes charts itself), "구찌가 어떤 주제로 얘기됐나" in the business review
-(section 1) and the 30-day GMAI line in the Friday weekly review (section 3). Never write those yourself.
-Notes that begin "자료: 자체 집계" / "Source: our own count" are reserved for them.
+## Automatic charts
+`python scripts/charts.py --offer DATE` writes data/analysis/{DATE}-auto-charts.md before the reports are drafted:
+the 30-day GMAI line (index interpretation section 1; Friday weekly review section 3), the mood by region (index
+interpretation section 2) and "구찌가 어떤 주제로 얘기됐나" (business review section 1), each in Korean and English.
+The writer copies the block unchanged to the right point and writes the text around it, as above; the English edition
+uses the English block. These counts come from our own data and need no [n]. Notes that begin "자료: 자체 집계" /
+"Source: our own count" are reserved for them.
+
+`python scripts/charts.py` runs at the end of every pipeline. It removes a chart that breaks the format or whose Korean
+and English numbers differ, refreshes the automatic charts where they stand, and adds one only if the writer left it
+out, which reads worse.
