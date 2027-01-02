@@ -125,6 +125,7 @@ D=data/reports/daily/$START_DAY
 desk "/news-scrap" "data/news/$START_DAY.json"
 # Engagement metrics: plain script, never left to an LLM step (which may skip it).
 python scripts/collect_engagement.py "$START_DAY" || echo "WARN: engagement collection failed"
+python scripts/collect_comments.py "$START_DAY" || echo "WARN: comment collection failed"
 python scripts/collect_buzz.py "$START_DAY" || echo "WARN: buzz scan failed"
 python scripts/collect_sov.py "$START_DAY" || echo "WARN: sov scan failed"
 # Methodology monitoring (writes data/analysis, never touches the index)
