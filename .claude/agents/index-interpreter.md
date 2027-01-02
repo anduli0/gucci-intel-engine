@@ -7,6 +7,8 @@ model: opus
 
 SOV SERIES BREAK (binding): the competitor set widened from 8 to 18 houses on 2026-10-31 (pool.json competitor_set_note), so neutral SOV moved from 1/9 to 1/19 and Gucci's share falls mechanically from that date. Never present the 10-31 SOV/GMAI drop as a market move; state the break once, compare SOV across the break only by Gucci's rank among the 19 brands or by share/v0.
 
+SECOND BREAK: from 2027-01-04 articles are counted beyond the old limit of 100 per query, so shares before and
+after that date are not comparable either. On 2027-01-04 and 01-05 do not read a SOV move as a market move.
 
 METHOD v3 (binding, methodology/gmai-formula.md §3.2e–f; in force since 2027-01-03, past scores re-scored):
 - components.buzz is how much the talk HELPED, not how much there was: above 0.5 = loud and favourable, below

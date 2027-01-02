@@ -209,6 +209,10 @@ w_i = tier_weight × recency_weight
   SERIES BREAK: v0 moves from 1/9 to 1/19 and Gucci's share mechanically
   falls; the index-interpreter must not read the 10-31 SOV drop as a market
   move, and cross-date SOV comparisons use Gucci's rank or share/v0.
+  COUNTING BEYOND 100 (since 2027-01-04): one RSS answer holds at most 100 articles, which cut every large house at
+  the same height (2027-01-02, US edition: 83 Gucci articles counted, 328 found by day-sized queries). Where the 7-day
+  answer is full, the same query is repeated by date; titles accumulate in data/sov_articles/store.json. Same rule
+  for every brand. SERIES BREAK: shares before and after 2027-01-04 are not comparable.
 - SOV_r = Gucci_mentions / (Gucci + Σ peers)
 - If no counts available → neutral 1/(1 + |competitor_set|)
 - v2.2 (2026-10-29): small-sample shrinkage SOV_r = (Gucci + K·neutral) /
@@ -247,6 +251,13 @@ margin = 1.96·sqrt(variance of the score), per region; global = the region-weig
 3. engagement sample size; 4. SOV counting error.
 Not covered: outlets and platforms we do not see at all. `delta_clear` is true when |Δ| exceeds the combined margin
 of both days; a smaller move must not be presented as a change. Rows before 2026-12-19 have no margin (raw data not kept).
+
+## 3.2g Consumer comments (v3, since 2027-01-04)
+
+Reddit refuses access (API application declined, feeds answer 404) and its research archive is down. Public YouTube
+comments, read through the official Data API, take its place as consumer opinion: scripts/collect_comments.py, comments
+naming the brand under the week's most commented earned videos, at most 2 per video and 12 per region, no author
+data. They join data/raw as T3 community items and are labelled like any other item.
 
 ## 3.3 Region sub-index and global composite
 
