@@ -141,6 +141,7 @@ ref: 50 보통
 2026-12-30 | 33.23
 2026-12-31 | 36.71
 2027-01-01 | 38.43
+read: 이날 점수는 38.43점으로 기간 첫날보다 13.50점 높다. 가장 높았던 날은 12월 19일(45.35점), 가장 낮았던 날은 12월 3일(24.93점)이다. 30일 내내 보통 수준인 50점을 밑돌았다. 점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.
 note: 자료: 자체 계산한 GMAI
 ```
 
@@ -491,6 +492,7 @@ ref: 50 average
 2026-12-30 | 33.23
 2026-12-31 | 36.71
 2027-01-01 | 38.43
+read: The score that day was 38.43, 13.50 points above the start of the period. The high was 45.35 (12-19) and the low 24.93 (12-03). It was under the average of 50 on every day shown. The score also rises when a controversy gets people talking, so read a rise together with the mood.
 note: Source: our GMAI calculation
 ```
 

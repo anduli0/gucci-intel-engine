@@ -232,6 +232,7 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .repview .chart{margin:16px 0 20px;padding:14px 14px 12px;border:1px solid var(--line);border-radius:8px;line-height:1.5}
 .chart .ct{font-size:13.5px;color:var(--ink);font-weight:500;text-wrap:balance}
 .chart .cu{font-size:11px;color:var(--ink-dim);margin-top:2px}
+.repview .chart .cr{margin:12px 0 0;font-size:13.5px;line-height:1.65;color:var(--ink)}
 .chart .cn{font-size:11px;color:var(--ink-dim);margin-top:10px;line-height:1.6;text-wrap:pretty}
 .chart .bars{display:grid;grid-template-columns:fit-content(38%) minmax(0,1fr) auto;gap:8px 10px;align-items:center;margin-top:12px;font-size:12px}
 .chart .bars .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -1548,7 +1549,7 @@ function openShared(){
 function chartHtml(lines){
   const m={}, rows=[];
   for(const l of lines){
-    const k=l.match(/^(type|title|unit|series|ref|note):\s*(.*)$/);
+    const k=l.match(/^(type|title|unit|series|ref|read|note):\s*(.*)$/);
     if(k) m[k[1]]=k[2]; else if(l.includes('|')) rows.push(l.split('|').map(s=>s.trim()));
   }
   const num=s=>+s.replace(/,/g,''), unit=m.unit||'', suffix=unit.length<3?unit:'';
@@ -1587,6 +1588,7 @@ function chartHtml(lines){
     table=[['',unit],...rows];
   }else return '';
   return `<figure class="chart"><div class="ct">${esc(m.title)}</div>${suffix===unit&&m.type!=='line'&&m.type!=='stack'?'':`<div class="cu">${t().chartUnit}${esc(unit)}</div>`}${body}`+
+    (m.read?`<p class="cr">${linkify(esc(m.read))}</p>`:'')+
     (m.note?`<div class="cn">${linkify(esc(m.note))}</div>`:'')+
     (table?`<details><summary>${t().chartTable}</summary><table>${table.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')+'</tr>').join('')}</table></details>`:'')+'</figure>';
 }

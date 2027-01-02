@@ -19,7 +19,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MARK = "<!-- ===== ENGLISH EDITION ===== -->"
 BLOCK = re.compile(r"^```chart\r?\n(.*?)^```[ \t]*\r?\n?", re.M | re.S)
-KEY = re.compile(r"^(type|title|unit|series|ref|note):\s*(.*)$")
+KEY = re.compile(r"^(type|title|unit|series|ref|read|note):\s*(.*)$")
 NUM = re.compile(r"^[+-]?\d[\d,]*(\.\d+)?$")
 ROWS = {"bar": (3, 10), "line": (4, 60), "stack": (2, 8)}
 START = "2027-01-01"  # reports from this date get the automatic charts
@@ -72,6 +72,8 @@ def numbers(block):
 def clean(text, name=""):
     halves = text.split(MARK)
     blocks = [BLOCK.findall(h) for h in halves]
+    if any(not parse(b)[0].get("read") for bs in blocks for b in bs):
+        print(f"WARN {name}: a chart has no explanation (read:)")
     bad = [{i for i, b in enumerate(bs) if problem(b, h)} for bs, h in zip(blocks, halves)]
     for bs, h in zip(blocks, halves):
         for b in bs:
@@ -92,6 +94,11 @@ def clean(text, name=""):
     return MARK.join(out)
 
 
+def ga(word):
+    """Korean subject particle."""
+    return word + ("이" if (ord(word[-1]) - 0xAC00) % 28 else "가")
+
+
 def block(*lines):
     return "\n".join(["```chart", *lines, "```"])
 
@@ -100,17 +107,33 @@ def gmai_line(date, en):
     since = (dt.date.fromisoformat(date) - dt.timedelta(days=29)).isoformat()
     with open(ROOT / "data/index/gmai_timeseries.csv", encoding="utf-8") as f:
         trend = [(r["date"], r["GMAI"]) for r in csv.DictReader(f) if r["region"] == "GLOBAL" and since <= r["date"] <= date]
+    vals = [(float(v), d) for d, v in trend]
+    (hi, hd), (lo, ld), now, gap = max(vals), min(vals), vals[-1][0], vals[-1][0] - vals[0][0]
+    below = sum(v < 50 for v, _ in vals)
+    day = lambda d: f"{int(d[5:7])}월 {int(d[8:])}일"
+    read = (f"The score that day was {now:.2f}, {abs(gap):.2f} points {'above' if gap >= 0 else 'below'} the start of the period. "
+            f"The high was {hi:.2f} ({hd[5:]}) and the low {lo:.2f} ({ld[5:]}). It was under the average of 50 on {'every day shown' if below == len(vals) else f'{below} of {len(vals)} days'}. "
+            "The score also rises when a controversy gets people talking, so read a rise together with the mood." if en else
+            f"이날 점수는 {now:.2f}점으로 기간 첫날보다 {abs(gap):.2f}점 {'높다' if gap >= 0 else '낮다'}. 가장 높았던 날은 {day(hd)}({hi:.2f}점), "
+            f"가장 낮았던 날은 {day(ld)}({lo:.2f}점)이다. {f'{len(vals)}일 내내' if below == len(vals) else f'{len(vals)}일 가운데 {below}일은'} 보통 수준인 50점을 밑돌았다. "
+            "점수는 논란으로 화제가 늘 때도 오르므로, 올랐다고 곧 평가가 좋아졌다는 뜻은 아니다.")
     return block("type: line", "title: " + ("Global GMAI, last 30 days" if en else "글로벌 GMAI, 최근 30일"),
                  "unit: " + ("points" if en else "점"), "ref: 50 " + ("average" if en else "보통"),
-                 *(f"{d} | {v}" for d, v in trend), "note: " + ("Source: our GMAI calculation" if en else "자료: 자체 계산한 GMAI"))
+                 *(f"{d} | {v}" for d, v in trend), "read: " + read, "note: " + ("Source: our GMAI calculation" if en else "자료: 자체 계산한 GMAI"))
 
 
 def mood_stack(date, en):
     day = json.loads((ROOT / "data/index" / f"{date}.json").read_text(encoding="utf-8"))
     rows = [(e if en else k, day["regions"][r]["counts"]) for r, k, e in REGIONS if r in day["regions"]]
+    share = sorted((c["neg"] / (sum(c.values()) or 1) * 100, n) for n, c in rows)
+    (least, ln), (most, mn), pos = share[0], share[-1], sum(c["pos"] for _, c in rows)
+    read = (f"Negative items make up the largest share in {mn} ({most:.0f}%) and the smallest in {ln} ({least:.0f}%). "
+            f"There are {pos} positive items across all regions. A region with few items can swing a lot from day to day." if en else
+            f"부정 비율은 {ga(mn)} {most:.0f}%로 가장 높고 {ga(ln)} {least:.0f}%로 가장 낮다. 긍정 자료는 모든 권역을 합쳐 {pos}건이다. "
+            "모은 자료가 적은 권역은 하루 사이에도 비율이 크게 바뀔 수 있다.")
     return block("type: stack", "title: " + ("Mood of the items collected, by region" if en else "권역별로 모은 자료의 긍정·중립·부정"),
                  "unit: " + ("items" if en else "건"), "series: " + ("Positive | Neutral | Negative" if en else "긍정 | 중립 | 부정"),
-                 *(f"{n} | {c['pos']} | {c['neu']} | {c['neg']}" for n, c in rows), "note: " + ("Source: items collected for the GMAI" if en else "자료: GMAI 계산에 쓴 수집 자료"))
+                 *(f"{n} | {c['pos']} | {c['neu']} | {c['neg']}" for n, c in rows), "read: " + read, "note: " + ("Source: items collected for the GMAI" if en else "자료: GMAI 계산에 쓴 수집 자료"))
 
 
 def topic_bar(date, en):
@@ -122,8 +145,13 @@ def topic_bar(date, en):
     if len(rows) < 3:
         return None
     rows.sort(key=lambda r: -r[0])
+    (a, an), (b, bn), (c, cn) = rows[:3]
+    read = (f"The topic that came up most was '{an}': {a} items, or {a / sorted_out * 100:.0f}% of those with a clear topic. '{bn}' ({b}) and '{cn}' ({c}) follow. "
+            "It shows how much a topic was discussed, not whether the talk was good or bad." if en else
+            f"'{an}' 얘기가 {a}건으로 가장 많았다. 주제가 뚜렷한 자료의 {a / sorted_out * 100:.0f}%다. 그다음은 '{bn}' {b}건, '{cn}' {c}건이다. "
+            "얼마나 많이 얘기됐는지를 보여 줄 뿐, 좋은 얘기인지 나쁜 얘기인지는 나타내지 않는다.")
     return block("type: bar", "title: " + ("What the Gucci items were about" if en else "구찌가 어떤 주제로 얘기됐나"), "unit: " + ("items" if en else "건"),
-                 *(f"{name} | {n}" for n, name in rows),
+                 *(f"{name} | {n}" for n, name in rows), "read: " + read,
                  "note: " + (f"{OWN[1]} of the day's items with a clear topic ({sorted_out} of {len(items)}); one item can fall under several" if en
                              else f"{OWN[0]}, 이날 자료 {len(items)}건 중 주제가 뚜렷한 {sorted_out}건 기준. 한 건이 여러 주제에 들어갈 수 있다"))
 
@@ -140,7 +168,10 @@ def add_auto(text, name):
     for i, h in enumerate(halves):
         for sec, make in next((v for k, v in AUTO.items() if name.endswith(k)), []):
             chart = make(date, i == 1)
-            if chart and chart.splitlines()[2] not in h:  # the title line: already there
+            old = chart and next((m for m in BLOCK.finditer(h) if chart.splitlines()[2] in m.group(0)), None)
+            if old:  # drawn before: refresh in place
+                h = h[:old.start()] + chart + "\n" + h[old.end():]
+            elif chart:
                 h = re.sub(rf"(^## {sec}\. .*?\n)(?=^## )", lambda m: m.group(1).rstrip("\n") + "\n\n" + chart + "\n\n", h, count=1, flags=re.M | re.S)
         halves[i] = h
     return MARK.join(halves)
