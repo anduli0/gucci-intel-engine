@@ -97,7 +97,7 @@ note: 자료: GMAI 계산에 쓴 수집 자료
 4. 오늘의 긍정 2건은 연예인의 구찌 재킷 착용 기사[6]와 가방 개봉 영상[7]으로, 모두 약한 긍정(0.5)이며 논란에 대한 평가는 아니다.
 5. 반대 신호도 있어, 40년 고객의 이탈을 전한 한국 기사에는 부유층이 계속 살 것이라는 이탈리아 코모 출신 인사의 말이 함께 실렸다[8].
 6. 온라인에서는 화제가 큰데 왜 사지 않느냐고 묻는 가디언 기사는 화제가 높아도 판매로 이어지지 않을 수 있다는 문제를 제기하지만, 제목만 확인했다[9].
-7. 케링이 2025년에 처리했다고 공시한 15만 7천 점은 그룹 전체 수치이며 브랜드별 구분이 없는데[10], 일부 제목은 이를 구찌 가방의 수로 잘못 옮겼다[11].
+7. 케링이 2025년에 처리했다고 공시한 미판매 제품 15만 7천 점은 그룹 전체 수치이며 브랜드별 구분이 없는데[10], 일부 제목은 이를 구찌 가방의 수로 잘못 옮겼다[11].
 8. 미국에서는 전 직원이 인종차별과 부당 해고를 주장하며 구찌를 상대로 소송을 냈는데, 원고 측 주장이며 사실 여부는 미확인이다[12].
 9. 조회 120,978회인 한 유튜브 영상은 유출된 발언을 흑인 고객을 겨냥한 것으로 해석했지만, 수집한 보도에서는 이를 뒷받침하는 근거를 찾지 못했다[13].
 10. 한국의 F1 게시판에는 이번 논란이 알핀 후원 계약에 영향을 줄지 묻는 글이 올라왔으나, 제목만 확인했다[14].
@@ -215,7 +215,7 @@ Check whether Europe holds 45 on a new sample; about five reclassified items cou
 4. Today's 2 positive items are an article on celebrities wearing a Gucci jacket[6] and a bag unboxing video[7]; both are mild (0.5), and neither is a verdict on the controversy.
 5. There is a counter-signal: a Korean article on the departure of a 40-year client also carried a remark by a person from Como, Italy, that the wealthy will keep buying[8].
 6. A Guardian article asking why people do not buy despite the online buzz raises the issue that high buzz may not lead to sales, but only the headline was verified[9].
-7. The 157,000 items Kering disclosed as processed in 2025 are a group-wide figure with no brand breakdown[10], yet some headlines wrongly turned it into a number of Gucci bags[11].
+7. The 157,000 unsold items Kering disclosed as processed in 2025 are a group-wide figure with no brand breakdown[10], yet some headlines wrongly turned it into a number of Gucci bags[11].
 8. In the US, a former employee sued Gucci alleging racial discrimination and wrongful dismissal; these are the plaintiff's claims and are unverified[12].
 9. A YouTube video with 120,978 views read the leaked remarks as targeting Black customers, but we found no support for this in the collected reporting[13].
 10. A post on a Korean F1 board asked whether the controversy would affect the Alpine sponsorship contract, but only the title was verified[14].

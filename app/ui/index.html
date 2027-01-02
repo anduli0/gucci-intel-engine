@@ -1670,7 +1670,7 @@ function renderMd(text){
 }
 // keep-all still allows a break at punctuation ("했다" / "[11]."). An invisible
 // word joiner (U+2060) holds ordinary-length words together; URLs may break.
-function glue(s){ return s.replace(/\S+/g, w=>w.length>18||w.includes('://') ? w : w.replace(/[()[\]·%~\/–,-]/g,'\u2060$&\u2060')); }
+function glue(s){ return s.replace(/\S+/g, w=>w.length>18||w.includes('://') ? w : w.replace(/[()[\]·%~\/–,-]/g,'\u2060$&\u2060')).replace(/(\d[조억만]) (?=\d)/g,'$1\u00a0'); } // "15만 7,000점" stays on one line
 function linkify(s){ return glue(s).replace(/(https?:\/\/[^\s<)\]]+)/g,'<a href="$1" target="_blank">$1</a>'); }
 
 /* ---------- run ---------- */
