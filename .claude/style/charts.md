@@ -41,9 +41,13 @@ Put the chart at the point of the argument where the reader needs it, splitting 
 put it at the end of a section, right after a table or heading, or next to a photo. Do not write "아래 그래프는",
 "the chart below shows" or list all its numbers. A limit the reader must know goes in the note, or in one clause.
 
-Example. Before: "비판이 네 권역에서 모두 우세하다 — 그 중심에는 경영진의 말이 있다. 이날 모은 자료를 주제별로
-나눠 보면 쏠림이 뚜렷하다." [chart] After: "주제가 뚜렷한 자료 열 건 가운데 여섯 건이 경영진 발언을 다뤘다. 발언의
-여파는 구매 의사로도 이어졌다. 약 40년 된 고객은 ... [2]."
+The link must be concrete: a person, event or fact already in the paragraph before, which the chart then measures.
+"Let us look at the topics" is not a link; "how far his words have spread" is, when the paragraph is about his words.
+
+Example. Before: "비판이 네 권역에서 모두 우세하다 — 그 중심에는 루카 데 메오 케링 CEO의 발언이 있다. 약 40년 된 고객은
+데 메오가 CEO로 있는 동안 구찌를 사지 않겠다고 했고[2], ... 경영진의 말이 얼마나 크게 번졌는지는 이날 모은 자료를
+주제별로 세어 보면 드러난다." [chart] After: "경영진 발언을 다룬 자료가 90건으로, 주제가 뚜렷한 자료의 60%다. ...
+비판이 말에만 머문 것도 아니다. 북미와 유럽에서는 ... [4]."
 
 Charts do not count toward the daily length cap, and each one adds room for the sentences around it (report_len.py).
 

@@ -14,7 +14,7 @@
 
 ## 2. 핵심 3건
 
-새해 첫 변수는 루이 비통의 판매와 업계의 재고, 뷰티 경쟁이다 — 첫째, 루이 비통은 키스 해링 네버풀을 일본에서 40만 3,700엔에 내놓았다[1]. 이날 임기를 시작하는 다미앵 베르트랑 CEO에게는[4] 첫 판매 시험대지만, 경쟁사 고객을 데려올지는 미확인이다. 둘째, 케링이 2025년에 15만 7,000점을 처분한 사실이 미국 방송에도 보도됐다[5]. 케링은 대부분 여러 해에 걸쳐 쌓인 수명이 끝난 재고라고 설명했다[5]. EU 규정에 따라 대기업이 폐기량을 공시하면서 재고 부담을 견줄 자료가 나오기 시작했고, 많이 버린 회사는 정가를 고수할 명분이 약해질 수 있다(가설). 셋째, 2026년 한국 화장품 수출이 36.2% 늘어 역대 최대인 155억 6,000만 달러를 기록했다[3]. K뷰티는 미국과 EU에서 입지를 넓혔지만, 명품 뷰티의 몫을 가져왔는지는 미확인이다.
+새해 첫 변수는 루이 비통의 판매와 업계의 재고, 뷰티 경쟁이다 — 첫째, 루이 비통은 키스 해링 네버풀을 일본에서 40만 3,700엔에 내놓았다[1]. 이날 임기를 시작하는 다미앵 베르트랑 CEO에게는[4] 첫 판매 시험대지만, 경쟁사 고객을 데려올지는 미확인이다. 둘째, 케링이 2025년에 미판매 제품 15만 7,000점을 처분한 사실이 미국 방송에도 보도됐다[5]. 케링은 대부분 여러 해에 걸쳐 쌓인 수명이 끝난 재고라고 설명했다[5]. EU 규정에 따라 대기업이 폐기량을 공시하면서 재고 부담을 견줄 자료가 나오기 시작했고, 많이 버린 회사는 정가를 고수할 명분이 약해질 수 있다(가설). 셋째, 2026년 한국 화장품 수출이 36.2% 늘어 역대 최대인 155억 6,000만 달러를 기록했다[3]. K뷰티는 미국과 EU에서 입지를 넓혔지만, 명품 뷰티의 몫을 가져왔는지는 미확인이다.
 
 ![케링의 미판매품 처분과 EU 공시 규정(1월 1일 갱신)](https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/5e85133e-9fb5-47b8-8c70-c205c1092813/thumbnail/1200x630/9cce54e37d191005973e47dfb393810b/gettyimages-623232770.jpg "CBS News / AP|https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/")
 
@@ -114,7 +114,7 @@ Luxury opened 2027 with new products, but we have found no data yet on how well 
 ## 주석
 
 - EU 폐기 공시: 대기업이 버린 미판매품의 양을 해마다 공개하는 제도다.
-- 케링의 15만 7,000점은 그룹 전체 수량이며 브랜드별 내역은 없다.
+- 케링이 처분한 미판매 제품 15만 7,000점은 그룹 전체 수량이며 브랜드별 내역은 없다.
 - 한국 화장품 수출에는 중저가 제품도 들어 있어 명품 뷰티와 바로 비교할 수 없다.
 
 ## 출처
@@ -226,7 +226,7 @@ Launches do not yet prove recovering demand — on January 1, Vuitton's Keith Ha
 
 ## 2. Top Three
 
-The first variables are Vuitton's sales, industry inventory and beauty competition — first, its Keith Haring Neverfull costs JPY 403,700 in Japan[1]. This is CEO Damien Bertrand's first sales test as his term begins[4], but winning rivals' customers is unverified. Second, US broadcasters reported Kering's 2025 disposal of 157,000 items[5], which Kering calls mostly multi-year, end-of-life stock[5]. EU-required disclosures now enable inventory comparisons, and heavy discarders may find full prices harder to defend (hypothesis). Third, Korea's 2026 cosmetics exports rose 36.2% to a record USD 15.56 billion[3]. K-beauty expanded in the US and EU, but any share taken from luxury beauty is unverified.
+The first variables are Vuitton's sales, industry inventory and beauty competition — first, its Keith Haring Neverfull costs JPY 403,700 in Japan[1]. This is CEO Damien Bertrand's first sales test as his term begins[4], but winning rivals' customers is unverified. Second, US broadcasters reported Kering's 2025 disposal of 157,000 unsold items[5], which Kering calls mostly multi-year, end-of-life stock[5]. EU-required disclosures now enable inventory comparisons, and heavy discarders may find full prices harder to defend (hypothesis). Third, Korea's 2026 cosmetics exports rose 36.2% to a record USD 15.56 billion[3]. K-beauty expanded in the US and EU, but any share taken from luxury beauty is unverified.
 
 ![Kering's disposal of unsold goods and EU disclosure rules (updated January 1)](https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/5e85133e-9fb5-47b8-8c70-c205c1092813/thumbnail/1200x630/9cce54e37d191005973e47dfb393810b/gettyimages-623232770.jpg "CBS News / AP|https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/")
 
@@ -322,7 +322,7 @@ Items moved from the main text
 ## Notes
 
 - EU disposal disclosure: large companies publish each year how much unsold stock they dispose of.
-- Kering's 157,000 items are the group total; there is no breakdown by brand.
+- The 157,000 unsold items Kering disposed of are the group total; there is no breakdown by brand.
 - Korean cosmetics exports include mass-market products, so they do not compare directly with luxury beauty.
 
 ## Sources
