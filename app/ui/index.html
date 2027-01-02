@@ -543,7 +543,7 @@ const STR = {
     authBar:'파이프라인 인증이 만료된 상태. 터미널을 열고 <code>claude setup-token</code> 한 번 실행(브라우저 승인)하면 모든 실행 버튼과 매일 자동 뉴스 스크랩이 살아남.',
     runnoteOk:'실행 시 이 컴퓨터의 Claude Code가 헤드리스로 파이프라인을 수행함. 뉴스 기반 수집은 즉시 동작하며, X·인스타·틱톡 세부 수치는 데이터 연동 전까지 비워 둠(수치 창작 금지).',
     runnoteNo:'claude 명령을 찾을 수 없음 — Claude Code CLI 설치 후 실행 버튼이 동작함.', logPh:'실행 기록이 여기 표시됨',
-    poolFail:'소스풀을 불러오지 못함', poolComp:'경쟁사 세트', poolWatch:'업계 감시망', loading:'불러오는 중'
+    poolFail:'소스풀을 불러오지 못함', poolComp:'경쟁사 세트', poolWatch:'업계 감시망', loading:'불러오는 중', loadFail:'불러오지 못했습니다. 다시 눌러 주세요.'
   },
   en: {
     refresh:'Refresh', tabs:{dash:'Dashboard',sp:'Special & Events',xmas:'Christmas',news:'News',lux:'Luxury Watch',prod:'Products',cal:'Calendar',amb:'Ambassadors',cd:'Directors',rep:'Daily Reports',guide:'Index Guide',run:'Run'},
@@ -628,7 +628,7 @@ const STR = {
     authBar:'Pipeline authentication has expired. Open a terminal and run <code>claude setup-token</code> once (browser approval) to enable all run buttons and the daily auto news scrap.',
     runnoteOk:'Runs execute headlessly via this machine\'s Claude Code. News-based collection works out of the box; X/Instagram/TikTok metrics stay empty until data connectors are added (no fabricated numbers).',
     runnoteNo:'claude CLI not found — install Claude Code to enable run buttons.', logPh:'Run log appears here',
-    poolFail:'Failed to load source pool', poolComp:'Competitor set', poolWatch:'Industry watchlist', loading:'Loading'
+    poolFail:'Failed to load source pool', poolComp:'Competitor set', poolWatch:'Industry watchlist', loading:'Loading', loadFail:'Could not load. Please tap again.'
   }
 };
 const t = () => STR[LANG];
@@ -725,6 +725,9 @@ async function getReport(p){
   if(LANG!=='en'){ c=c.replace(/\n##\s*Executive Summary[^\n]*\n[\s\S]*?(?=\n## |$)/, '\n'); }
   return {content:c};
 }
+// Fetch the newest reports of a list one by one, so tapping them opens at once.
+async function preload(list){ for(const r of list.slice(0,4)) try{ await getReport(r.path); }catch(e){ return; } }
+const loadingHtml=()=>`<div class="empty">${t().loading}</div>`;
 function esc(s){ return String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 // "업데이트" badge: shown only while the viewer's local date equals the
 // content's publish date — disappears by itself the next day.
@@ -954,16 +957,19 @@ async function loadCd(){
       <div class="ttl">${esc(r.name)}</div>
       <div class="tm">${r.mtime}</div></div>`).join('')
     : `<div class="empty">${t().cdEmpty}</div>`;
+  preload(cds);
 }
-let DOC_LOCK={}; // bodyId -> true while a document view owns that body (blocks async list overwrites)
+let DOC_LOCK={}; // bodyId -> report path while a document view owns that body (blocks async list overwrites)
 async function openDoc(path, bodyId, backFn){
-  DOC_LOCK[bodyId]=true; // set synchronously, before any await
-  const d=await getReport(path);
-  const back=`<button class="ghost" style="margin-bottom:12px" id="docBack">${t().back}</button>`;
-  $(bodyId).innerHTML = back + `<div class="repview" style="max-height:none">${d.error?`<div class="empty">${esc(d.error)}</div>`:shareBtn(path)+renderMd(d.content)}</div>`;
+  DOC_LOCK[bodyId]=path; // set synchronously, before any await
+  $(bodyId).innerHTML = `<button class="ghost" style="margin-bottom:12px" id="docBack">${t().back}</button><div class="repview" style="max-height:none">${loadingHtml()}</div>`;
   $('docBack').onclick=()=>{ DOC_LOCK[bodyId]=false; backFn(); };
-  watchFit($(bodyId).querySelector('.repview'));
   window.scrollTo(0,0);
+  const d=await getReport(path).catch(()=>({error:t().loadFail}));
+  if(DOC_LOCK[bodyId]!==path) return; // went back or opened another one while loading
+  const rv=$(bodyId).querySelector('.repview');
+  rv.innerHTML = d.error?`<div class="empty">${esc(d.error)}</div>`:shareBtn(path)+renderMd(d.content);
+  watchFit(rv);
 }
 
 /* ---------- chart ---------- */
@@ -1403,14 +1409,17 @@ async function loadReports(){
   const d=await jget('/api/reports');
   repCache=d.reports.filter(r=>r.category==='daily'||r.category==='weekly');
   renderRepList();
+  preload(repCache);
 }
 async function openReport(p){
   curReport=p;
   const mobile = window.matchMedia('(max-width:640px)').matches;
   repFold=true;
   if(repCache) renderRepList();
-  const d=await getReport(p);
   const rv=$('repview');
+  rv.innerHTML=loadingHtml();
+  const d=await getReport(p).catch(()=>({error:t().loadFail}));
+  if(curReport!==p) return; // another one was tapped while loading
   rv.innerHTML = d.error ? `<div class="empty">${esc(d.error)}</div>` : shareBtn(p)+renderMd(d.content);
   watchFit(rv);
   rv.scrollTop=0;
@@ -1708,6 +1717,7 @@ async function pollRun(){
 function refreshAll(){ REP_CACHE.clear(); JCACHE.clear(); loadDash(); if(curTab==='rep')loadReports(); if(curTab==='sp')loadSpecial(); if(curTab==='news')loadNews(); if(curTab==='lux')loadLux(); if(curTab==='prod')loadProd(); if(curTab==='cal')loadCal(); if(curTab==='amb')loadAmb(); if(curTab==='cd')loadCd(); if(curTab==='guide')renderGuide(); pollRun(); }
 applyChrome(); renderGuide(); loadDash(); pollRun(); openShared();
 setTimeout(()=>['/api/news','/api/reports','/api/luxury'].forEach(u=>jget(u).catch(()=>{})), 1500); // ready before the tab is tapped
+setTimeout(()=>jget('/api/reports').then(d=>preload(d.reports.filter(r=>r.category==='special'))).catch(()=>{}), 2500);
 
 </script>
 <script src="xmas/xmas.js"></script>
