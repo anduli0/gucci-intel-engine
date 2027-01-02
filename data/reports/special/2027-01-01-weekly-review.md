@@ -106,6 +106,44 @@ F1 후원은 노출의 창구에서 논란의 창구가 될 수 있다. 영국 F
 
 보도의 양에서는 구찌가 원하지 않는 1위에 올랐다. 7일 동안의 기사 수는 12월 26일과 1월 1일 집계를 비교하면 유럽에서 198건에서 276건, 동북아에서 147건에서 229건으로 늘었다. 1월 1일에는 네 권역 모두에서 비교 대상 19개 브랜드 가운데 가장 많았다. 점유는 기사 내용의 좋고 나쁨을 가리지 않으므로 이를 인기로 읽으면 안 된다.
 
+```chart
+type: line
+title: 글로벌 GMAI, 최근 30일
+unit: 점
+ref: 50 보통
+2026-12-03 | 24.93
+2026-12-04 | 35.30
+2026-12-05 | 35.87
+2026-12-06 | 30.53
+2026-12-07 | 32.99
+2026-12-08 | 32.94
+2026-12-09 | 32.51
+2026-12-10 | 34.98
+2026-12-11 | 39.26
+2026-12-12 | 39.39
+2026-12-13 | 35.70
+2026-12-14 | 38.80
+2026-12-15 | 31.77
+2026-12-16 | 30.57
+2026-12-17 | 31.82
+2026-12-18 | 36.21
+2026-12-19 | 45.35
+2026-12-20 | 40.37
+2026-12-21 | 41.42
+2026-12-22 | 43.34
+2026-12-23 | 40.79
+2026-12-24 | 43.30
+2026-12-25 | 44.27
+2026-12-26 | 43.20
+2026-12-27 | 40.94
+2026-12-28 | 39.95
+2026-12-29 | 38.65
+2026-12-30 | 33.23
+2026-12-31 | 36.71
+2027-01-01 | 38.43
+note: 자료: 자체 계산한 GMAI
+```
+
 ## 4. 럭셔리 필드 — 구찌를 둘러싼 한 주
 
 업종 전체가 비싼 값에 대한 질문을 받고 있지만, 고객을 모욕했다는 질문을 받는 곳은 케링뿐이다. 2026년 LVMH는 43.0%, 에르메스는 43.8%, 케링은 51% 넘게 내렸고 프랑스 대표 지수 CAC 40은 2.8% 올랐다[8]. BFM은 걸프 고객의 소비 위축과 중국 수요 감소를 배경으로 들었다[50]. 리슈몽은 28일 기준 3% 하락에 그쳤는데[49], 주얼리 비중이 높은 덕분일 수 있다(가설).
@@ -417,6 +455,44 @@ The North American alert on the 30th was probably more about measurement than ma
 Europe's Friday rebound also needs caution. Europe gained 7.51 points, 6.62 of them from sentiment. But its sample shrank from 63 items to 31 with no overlap, and four items on the apology or share price were classed as neutral when similar ones had been negative the day before. There was not one positive item. The deterioration in Northeast Asia is more reliable: 39 of 41 items were negative, and buzz there rose even on a day when more sources were blocked.
 
 In volume of coverage, Gucci reached a first place it did not want. Comparing the seven-day counts of 26 December and 1 January, its articles rose from 198 to 276 in Europe and from 147 to 229 in Northeast Asia. On 1 January it had the most of 19 brands in all four regions. Share of voice does not separate good from bad, so this is not popularity.
+
+```chart
+type: line
+title: Global GMAI, last 30 days
+unit: points
+ref: 50 average
+2026-12-03 | 24.93
+2026-12-04 | 35.30
+2026-12-05 | 35.87
+2026-12-06 | 30.53
+2026-12-07 | 32.99
+2026-12-08 | 32.94
+2026-12-09 | 32.51
+2026-12-10 | 34.98
+2026-12-11 | 39.26
+2026-12-12 | 39.39
+2026-12-13 | 35.70
+2026-12-14 | 38.80
+2026-12-15 | 31.77
+2026-12-16 | 30.57
+2026-12-17 | 31.82
+2026-12-18 | 36.21
+2026-12-19 | 45.35
+2026-12-20 | 40.37
+2026-12-21 | 41.42
+2026-12-22 | 43.34
+2026-12-23 | 40.79
+2026-12-24 | 43.30
+2026-12-25 | 44.27
+2026-12-26 | 43.20
+2026-12-27 | 40.94
+2026-12-28 | 39.95
+2026-12-29 | 38.65
+2026-12-30 | 33.23
+2026-12-31 | 36.71
+2027-01-01 | 38.43
+note: Source: our GMAI calculation
+```
 
 ## 4. The luxury field — the week around Gucci
 

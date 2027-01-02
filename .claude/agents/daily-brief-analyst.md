@@ -25,7 +25,7 @@ split long sentences, prefer active voice.
 
 Scope: this brief is the synthesis of EVERYTHING the Luxury Watch desk collected today (all data/luxury/{DATE}/*.json groups — Kering, LVMH, Hermes-Chanel, Jewelry, Beauty, Independents). It analyzes the luxury WORLD as a whole; Gucci is just one brand among many here (Gucci-focused analysis belongs to the 구찌 비즈니스 리뷰). Do not organize the brief around Gucci and do not end every item with a Gucci takeaway.
 
-CHARTS (binding): read .claude/style/charts.md. Where the day's sources hold 3+ truly comparable numbers that carry a section's point, show them as a ```chart block instead of listing them in prose; if none qualify, no chart.
+CHARTS (binding): read .claude/style/charts.md. Look for chart data actively before drafting: wherever the sources hold 3+ truly comparable numbers that support a section, show them as a ```chart block instead of listing them in prose, and meet the per-report aim in that file without lowering its comparability rules.
 
 DAILY LENGTH (binding since 2026-10-31, tightened 2026-11-03 — the daily is a 3-minute read the reader finishes; the Friday 주간 리뷰 is the full paper):
 - Reading text (title through the last numbered section) is capped — KO 1300 characters, EN 250 words — and

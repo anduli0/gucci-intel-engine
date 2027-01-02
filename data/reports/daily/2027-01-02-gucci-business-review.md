@@ -12,6 +12,21 @@
 
 ![40년 고객의 구매 거부, 서울·상하이 소비자 한 명씩의 인터뷰, 구찌의 답변(1/1)](https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2027010113391003323fda4f5ab7439122247205.jpg "글로벌이코노믹|https://www.g-enews.com/article/World/2027/01/202701011333581962fda4f5ab74_1")
 
+```chart
+type: bar
+title: 구찌가 어떤 주제로 얘기됐나
+unit: 건
+경영진 발언 | 90
+가격과 값어치 | 28
+실적과 주가 | 25
+재고 처분과 환경 | 18
+앰버서더와 행사 | 11
+법과 규제 | 9
+품질 | 6
+디자인과 컬렉션 | 3
+note: 자료: 자체 집계, 이날 자료 206건 중 주제가 뚜렷한 150건 기준. 한 건이 여러 주제에 들어갈 수 있다
+```
+
 ## 2. 근거와 반론
 
 구찌가 먼저 되찾아야 할 것은 신뢰다(가설) — 오랜 고객의 이탈과 함께 가격과 품질에 대한 의심도 보도됐다[3]. 이번 논란은 최상위 고객의 구매 의향부터 흔들 수 있다(가설). 물론 부유층은 계속 살 것이라는 의견도 있고[2], 피노 가문은 데 메오를 지지한다[8].
@@ -105,6 +120,21 @@ Apology did not end it: a 1 January Financial Times headline cites experts sayin
 Criticism dominates all four regions: a roughly 40-year client will not buy Gucci while Luca de Meo leads Kering[2][3]; one Seoul and one Shanghai shopper voiced disappointment or discontent with luxury[2]. North America and Europe criticised unsold-goods disposal[4][5], though the 157,000 items are Kering-wide, unsplit by brand[6].
 
 ![a 40-year client's refusal to buy, interviews with one shopper each in Seoul and Shanghai, and Gucci's response (1/1)](https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2027010113391003323fda4f5ab7439122247205.jpg "Global Economic (g-enews)|https://www.g-enews.com/article/World/2027/01/202701011333581962fda4f5ab74_1")
+
+```chart
+type: bar
+title: What the Gucci items were about
+unit: items
+Executives' remarks | 90
+Price and value | 28
+Results and shares | 25
+Unsold stock, environment | 18
+Ambassadors and events | 11
+Law and regulation | 9
+Quality | 6
+Design and collections | 3
+note: Source: our own count of the day's items with a clear topic (150 of 206); one item can fall under several
+```
 
 ## 2. Counterpoint
 
