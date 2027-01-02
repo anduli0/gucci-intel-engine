@@ -4,8 +4,9 @@
 Format and when-to-use rules: .claude/style/charts.md. Rendered by app/ui/index.html (chartHtml).
 1. A malformed chart, or a Korean/English pair whose numbers differ, is REMOVED, so a bad
    chart never reaches the site and never stops a publish.
-2. The index-interpretation report gets two charts straight from data/index (no LLM):
-   the 30-day global GMAI line and the positive/neutral/negative count per region.
+2. Charts drawn straight from our data (no LLM):
+   index interpretation: 30-day global GMAI line, positive/neutral/negative count per region;
+   business review: what the day's Gucci items were about; weekly review: both lines of that, for the week.
 Idempotent. Usage: python scripts/charts.py [--selftest]
 """
 import csv
@@ -21,7 +22,17 @@ BLOCK = re.compile(r"^```chart\r?\n(.*?)^```[ \t]*\r?\n?", re.M | re.S)
 KEY = re.compile(r"^(type|title|unit|series|ref|note):\s*(.*)$")
 NUM = re.compile(r"^[+-]?\d[\d,]*(\.\d+)?$")
 ROWS = {"bar": (3, 10), "line": (4, 60), "stack": (2, 8)}
-START = "2027-01-02"  # index reports from this date get the automatic charts
+START = "2027-01-01"  # reports from this date get the automatic charts
+OWN = ("자료: 자체 집계", "Source: our own count")  # note of the topic chart; analysts never use it
+# signal_tags are free words, so they are grouped by pattern. An item counts once per topic.
+TOPICS = [("경영진 발언", "Executives' remarks", r"remark|insult|apolog|leak|executive|leadership|^ceo"),
+          ("가격과 값어치", "Price and value", r"(?<!share_)(?<!stock_)pric|value|discount|markup"),
+          ("품질", "Quality", r"quality|craft|durab"),
+          ("실적과 주가", "Results and shares", r"earning|share_price|stock|sales|revenue|downgrade"),
+          ("재고 처분과 환경", "Unsold stock, environment", r"sustainab|unsold|waste|destr|discard|environment"),
+          ("법과 규제", "Law and regulation", r"regulat|legal|lawsuit|antitrust|court|privacy|data_breach"),
+          ("앰버서더와 행사", "Ambassadors and events", r"activation|ambassador|celebrit|sponsor|^f1|partnership|campaign|fandom"),
+          ("디자인과 컬렉션", "Design and collections", r"design|creative|collection|runway|aesthetic|debut")]
 REGIONS = [("NEA", "동북아", "NEA"), ("SEA", "동남아", "SEA"), ("NA", "북미", "North America"), ("EU", "유럽", "Europe")]
 
 
@@ -48,7 +59,7 @@ def problem(block, half):
     if cols > 3 or any(len(r) != cols + 1 or not r[0] or not all(NUM.match(v) for v in r[1:]) for r in rows):
         return "a row is not 'name | number'"
     cited = re.findall(r"\[(\d+)\]", meta.get("note", ""))
-    if "GMAI" not in meta.get("note", "") and (
+    if "GMAI" not in meta.get("note", "") and not meta.get("note", "").startswith(OWN) and (
             not cited or any(not re.search(rf"^\[{n}\] ", half, re.M) for n in cited)):
         return "note has no [n] that resolves in the sources"
     return None
@@ -81,28 +92,56 @@ def clean(text, name=""):
     return MARK.join(out)
 
 
-def index_charts(date, en):
-    day = json.loads((ROOT / "data/index" / f"{date}.json").read_text(encoding="utf-8"))
+def block(*lines):
+    return "\n".join(["```chart", *lines, "```"])
+
+
+def gmai_line(date, en):
     since = (dt.date.fromisoformat(date) - dt.timedelta(days=29)).isoformat()
     with open(ROOT / "data/index/gmai_timeseries.csv", encoding="utf-8") as f:
         trend = [(r["date"], r["GMAI"]) for r in csv.DictReader(f) if r["region"] == "GLOBAL" and since <= r["date"] <= date]
-    line = "\n".join(["```chart", "type: line", "title: " + ("Global GMAI, last 30 days" if en else "글로벌 GMAI, 최근 30일"),
-                      "unit: " + ("points" if en else "점"), "ref: 50 " + ("average" if en else "보통"),
-                      *(f"{d} | {v}" for d, v in trend), "note: " + ("Source: our GMAI calculation" if en else "자료: 자체 계산한 GMAI"), "```"])
+    return block("type: line", "title: " + ("Global GMAI, last 30 days" if en else "글로벌 GMAI, 최근 30일"),
+                 "unit: " + ("points" if en else "점"), "ref: 50 " + ("average" if en else "보통"),
+                 *(f"{d} | {v}" for d, v in trend), "note: " + ("Source: our GMAI calculation" if en else "자료: 자체 계산한 GMAI"))
+
+
+def mood_stack(date, en):
+    day = json.loads((ROOT / "data/index" / f"{date}.json").read_text(encoding="utf-8"))
     rows = [(e if en else k, day["regions"][r]["counts"]) for r, k, e in REGIONS if r in day["regions"]]
-    stack = "\n".join(["```chart", "type: stack", "title: " + ("Mood of the items collected, by region" if en else "권역별로 모은 자료의 긍정·중립·부정"),
-                       "unit: " + ("items" if en else "건"), "series: " + ("Positive | Neutral | Negative" if en else "긍정 | 중립 | 부정"),
-                       *(f"{n} | {c['pos']} | {c['neu']} | {c['neg']}" for n, c in rows), "note: " + ("Source: items collected for the GMAI" if en else "자료: GMAI 계산에 쓴 수집 자료"), "```"])
-    return [line, stack]
+    return block("type: stack", "title: " + ("Mood of the items collected, by region" if en else "권역별로 모은 자료의 긍정·중립·부정"),
+                 "unit: " + ("items" if en else "건"), "series: " + ("Positive | Neutral | Negative" if en else "긍정 | 중립 | 부정"),
+                 *(f"{n} | {c['pos']} | {c['neu']} | {c['neg']}" for n, c in rows), "note: " + ("Source: items collected for the GMAI" if en else "자료: GMAI 계산에 쓴 수집 자료"))
 
 
-def add_index_charts(text, date):
-    if BLOCK.search(text):
-        return text
+def topic_bar(date, en):
+    """What the day's Gucci items were about; None when fewer than 3 topics have 3+ items."""
+    items = [x for f in sorted((ROOT / "data/sentiment" / date).glob("*.json")) for x in json.loads(f.read_text(encoding="utf-8"))]
+    hits = [{ko for ko, _, pat in TOPICS if any(re.search(pat, t) for t in x.get("signal_tags") or [])} for x in items]
+    sorted_out = sum(map(bool, hits))
+    rows = [(n, eng if en else ko) for ko, eng, _ in TOPICS if (n := sum(ko in h for h in hits)) >= 3]
+    if len(rows) < 3:
+        return None
+    rows.sort(key=lambda r: -r[0])
+    return block("type: bar", "title: " + ("What the Gucci items were about" if en else "구찌가 어떤 주제로 얘기됐나"), "unit: " + ("items" if en else "건"),
+                 *(f"{name} | {n}" for n, name in rows),
+                 "note: " + (f"{OWN[1]} of the day's items with a clear topic ({sorted_out} of {len(items)}); one item can fall under several" if en
+                             else f"{OWN[0]}, 이날 자료 {len(items)}건 중 주제가 뚜렷한 {sorted_out}건 기준. 한 건이 여러 주제에 들어갈 수 있다"))
+
+
+# report file suffix -> (section number, chart) pairs; a chart goes to the end of its section
+AUTO = {"-index-interpretation.md": [(1, gmai_line), (2, mood_stack)],
+        "-gucci-business-review.md": [(1, topic_bar)],
+        "-weekly-review.md": [(3, gmai_line)]}
+
+
+def add_auto(text, name):
+    date = name[:10]
     halves = text.split(MARK)
     for i, h in enumerate(halves):
-        for sec, chart in zip((1, 2), index_charts(date, en=i == 1)):  # at the end of sections 1 and 2
-            h = re.sub(rf"(^## {sec}\. .*?\n)(?=^## )", lambda m: m.group(1).rstrip("\n") + "\n\n" + chart + "\n\n", h, count=1, flags=re.M | re.S)
+        for sec, make in next((v for k, v in AUTO.items() if name.endswith(k)), []):
+            chart = make(date, i == 1)
+            if chart and chart.splitlines()[2] not in h:  # the title line: already there
+                h = re.sub(rf"(^## {sec}\. .*?\n)(?=^## )", lambda m: m.group(1).rstrip("\n") + "\n\n" + chart + "\n\n", h, count=1, flags=re.M | re.S)
         halves[i] = h
     return MARK.join(halves)
 
@@ -121,9 +160,9 @@ def selftest():
 def main():
     for p in sorted((ROOT / "data/reports").glob("*/*.md")):
         text = p.read_text(encoding="utf-8")
-        new, date = text, p.name[:10]
-        if p.name.endswith("-index-interpretation.md") and date >= START and (ROOT / "data/index" / f"{date}.json").exists():
-            new = add_index_charts(new, date)
+        new = text
+        if p.name[:10] >= START and (ROOT / "data/index" / f"{p.name[:10]}.json").exists():
+            new = add_auto(new, p.name)
         if "```chart" in new:
             new = clean(new, p.name)
         if new != text:

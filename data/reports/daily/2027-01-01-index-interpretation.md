@@ -18,9 +18,59 @@
 | 북미 | 36.43 | -2.87 | 주의 | 47(42.0) |
 | 유럽 | 43.08 | +7.51 | 주의 | 31(28.6) |
 
+```chart
+type: line
+title: 글로벌 GMAI, 최근 30일
+unit: 점
+ref: 50 보통
+2026-12-03 | 24.93
+2026-12-04 | 35.30
+2026-12-05 | 35.87
+2026-12-06 | 30.53
+2026-12-07 | 32.99
+2026-12-08 | 32.94
+2026-12-09 | 32.51
+2026-12-10 | 34.98
+2026-12-11 | 39.26
+2026-12-12 | 39.39
+2026-12-13 | 35.70
+2026-12-14 | 38.80
+2026-12-15 | 31.77
+2026-12-16 | 30.57
+2026-12-17 | 31.82
+2026-12-18 | 36.21
+2026-12-19 | 45.35
+2026-12-20 | 40.37
+2026-12-21 | 41.42
+2026-12-22 | 43.34
+2026-12-23 | 40.79
+2026-12-24 | 43.30
+2026-12-25 | 44.27
+2026-12-26 | 43.20
+2026-12-27 | 40.94
+2026-12-28 | 39.95
+2026-12-29 | 38.65
+2026-12-30 | 33.23
+2026-12-31 | 36.71
+2027-01-01 | 38.43
+note: 자료: 자체 계산한 GMAI
+```
+
 ## 2. 왜 움직였나, 그리고 주의점
 
 상승분은 주로 감성(0.73점)과 반응(0.63점)에서 나왔다 — 유럽은 감성에서만 6.62점을 얻었다. 논란은 유출된 고객 비하 발언과 마몽 가격에 관한 시인에서 시작됐다[18]. 유럽의 부정은 63건 중 56건에서 31건 중 22건으로 바뀌었고, 나머지 9건은 중립이다. 다만 어제는 사과와 주가 하락 보도를 부정으로, 오늘은 비슷한 자료 4건을 중립으로 보아 판정 기준 차이(가설)가 섞였을 수 있다. 겹치는 자료도 없어 표본 교체의 영향도 배제할 수 없다. 일부 단골이 구찌를 떠난다는 보도가 나왔고[1], 한 최상위 고객은 구매를 멈췄다고 밝혔다[2]. 화제는 네 권역 모두 한계치에 가깝다. 즉, 논란이 널리 퍼졌다는 뜻이지 구찌가 더 매력적이라는 뜻이 아니다. 동남아의 반응 상승은 유효 25.1건에 기댄 값이라 근거가 얇다. 점유 변화도 어제 집계에 빈칸이 있어 비교하기 어렵다. 155건 중 78건은 12월 30일 이전 자료이고, 적어도 19건은 본문을 읽지 못했다.
+
+```chart
+type: stack
+title: 권역별로 모은 자료의 긍정·중립·부정
+unit: 건
+series: 긍정 | 중립 | 부정
+동북아 | 0 | 2 | 39
+동남아 | 0 | 7 | 29
+북미 | 4 | 6 | 37
+유럽 | 0 | 9 | 22
+note: 자료: GMAI 계산에 쓴 수집 자료
+```
 
 ## 3. 내일 볼 것
 
@@ -116,9 +166,59 @@ Today's rise does not prove opinion has turned — global GMAI gained 1.72 to 38
 
 Only NA fell; all are in caution — Northeast Asia (NEA) 36.79 (+0.32), Southeast Asia (SEA) 36.55 (+1.89), NA 36.43 (-2.87), Europe 43.08 (+7.51).
 
+```chart
+type: line
+title: Global GMAI, last 30 days
+unit: points
+ref: 50 average
+2026-12-03 | 24.93
+2026-12-04 | 35.30
+2026-12-05 | 35.87
+2026-12-06 | 30.53
+2026-12-07 | 32.99
+2026-12-08 | 32.94
+2026-12-09 | 32.51
+2026-12-10 | 34.98
+2026-12-11 | 39.26
+2026-12-12 | 39.39
+2026-12-13 | 35.70
+2026-12-14 | 38.80
+2026-12-15 | 31.77
+2026-12-16 | 30.57
+2026-12-17 | 31.82
+2026-12-18 | 36.21
+2026-12-19 | 45.35
+2026-12-20 | 40.37
+2026-12-21 | 41.42
+2026-12-22 | 43.34
+2026-12-23 | 40.79
+2026-12-24 | 43.30
+2026-12-25 | 44.27
+2026-12-26 | 43.20
+2026-12-27 | 40.94
+2026-12-28 | 39.95
+2026-12-29 | 38.65
+2026-12-30 | 33.23
+2026-12-31 | 36.71
+2027-01-01 | 38.43
+note: Source: our GMAI calculation
+```
+
 ## 2. Drivers
 
 Sentiment added 0.73 points and engagement 0.63 — Europe gained 6.62 on sentiment alone. The controversy concerns leaked remarks disparaging clients and a Marmont pricing admission[18]. European negatives went from 56 of 63 to 22 of 31, the rest neutral. Four apology or share-fall items are neutral today; similar ones were negative yesterday: a possible rating difference (hypothesis). Samples also do not overlap. Some loyal customers are reportedly leaving[1]; one top client paused buying[2]. Buzz is near its ceiling: widely discussed, not better liked. SEA's engagement gain is thin evidence (25.1 effective items). Yesterday's share-of-voice gaps limit comparison. Of 155 items, 78 predate 31 December; at least 19 were partly unread.
+
+```chart
+type: stack
+title: Mood of the items collected, by region
+unit: items
+series: Positive | Neutral | Negative
+NEA | 0 | 2 | 39
+SEA | 0 | 7 | 29
+North America | 4 | 6 | 37
+Europe | 0 | 9 | 22
+note: Source: items collected for the GMAI
+```
 
 ## 3. Tomorrow
 

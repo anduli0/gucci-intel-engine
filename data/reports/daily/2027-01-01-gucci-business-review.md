@@ -14,6 +14,19 @@
 
 ![모욕감을 느낀 최상위 고객들(12/31)](https://x0.ifengimg.com/ucms/2026_01/605A07B4C431EAB02B8B041BA88D93344AFAD483_size67_w858_h483.jpg "봉황망 재경(凤凰网财经)|https://original.ifeng.com/c/8zIe9GaaMQs")
 
+```chart
+type: bar
+title: 구찌가 어떤 주제로 얘기됐나
+unit: 건
+경영진 발언 | 45
+가격과 값어치 | 30
+실적과 주가 | 23
+품질 | 8
+앰버서더와 행사 | 7
+법과 규제 | 6
+note: 자료: 자체 집계, 이날 자료 155건 중 주제가 뚜렷한 91건 기준. 한 건이 여러 주제에 들어갈 수 있다
+```
+
 ## 2. 근거와 반론
 
 회복에 가장 필요한 고객이 모욕을 당했다(가설)[5] — 바클레이스는 구찌 매출, 경영진의 연속성, 업계와 고객의 관계를 위험으로 꼽았다[6]. 물론 고객 한 명을 전체의 이탈로 볼 수는 없고, 데 메오는 회사의 관행을 비판한 말이었다고 해명했다[7].
@@ -130,6 +143,19 @@ The risk has moved from anger to purchases: one long-time top client has paused 
 Client loss is now reported but not measured — a Reuters headline says some loyal customers are shunning Gucci[2], though the article was inaccessible. Kering CEO Luca de Meo made the remarks about clients; Gucci CEO Francesca Bellettini made the separate Marmont pricing remarks[3]. Critical coverage still dominated all four regions[3][4][5][6].
 
 ![top clients feel insulted (12/31)](https://x0.ifengimg.com/ucms/2026_01/605A07B4C431EAB02B8B041BA88D93344AFAD483_size67_w858_h483.jpg "ifeng Finance|https://original.ifeng.com/c/8zIe9GaaMQs")
+
+```chart
+type: bar
+title: What the Gucci items were about
+unit: items
+Executives' remarks | 45
+Price and value | 30
+Results and shares | 23
+Quality | 8
+Ambassadors and events | 7
+Law and regulation | 6
+note: Source: our own count of the day's items with a clear topic (91 of 155); one item can fall under several
+```
 
 ## 2. Evidence and counterpoint
 
