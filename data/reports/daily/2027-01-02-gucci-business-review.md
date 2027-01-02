@@ -53,7 +53,7 @@
 
 - 최상위 고객(VIC): 구매액이 가장 큰 고객층이다.
 - 윤리강령 위반 가능성은 전문가 의견이며, 케링이 인정한 사실이 아니다.
-- 확인 범위: 일부 기사는 제목만 읽었다([1][5][7][10][11][15][20][26][27][31][32]).
+- 확인 범위: 일부 기사는 제목만 읽었다: [1], [5], [7], [10], [11], [15], [20], [26], [27], [31], [32].
 
 ## 출처
 
@@ -147,7 +147,7 @@ Expect flat to slightly worse for 1–2 weeks (hypothesis): top clients returnin
 
 - Top clients (VIC): the customers who spend the most.
 - That the remarks may breach the code of ethics is expert opinion, not something Kering has admitted.
-- Limit: some articles were read by headline only ([1][5][7][10][11][15][20][26][27][31][32]).
+- Limit: some articles were read by headline only : [1], [5], [7], [10], [11], [15], [20], [26], [27], [31], [32].
 
 ## Sources
 

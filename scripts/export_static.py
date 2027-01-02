@@ -7,7 +7,9 @@ fully static site into C:\\Users\\andul\\gucci-intel-site — deployable to any
 static host (GitHub Pages). The UI's relative fetches and client-side language
 split make the same index.html work unchanged.
 """
+import html
 import json
+import re
 import shutil
 import sys
 import urllib.parse
@@ -53,6 +55,43 @@ def _trim_white(im):
     except Exception:
         return im
 
+SITE = "https://anduli0.github.io/gucci-intel-site/"
+EN_MARK = "<!-- ===== ENGLISH EDITION ===== -->"
+
+
+def share_page(rel, text, lang):
+    """A tiny page per report: chat apps read its card (GG image, title, first line). On a phone it first
+    asks "open in app / read here"; computers and the installed app go straight to the report.
+    Android hands the link to the installed app, or falls back to the browser. iOS has no official way
+    to open a home-screen app from a link: webapp: is unofficial, so "read here" is always offered."""
+    plain = lambda s: re.sub(r"\s*\[\d+\]", "", s).strip()
+    title = re.search(r"^# (.+)$", text, re.M)
+    lead = re.search(r"^## (?:핵심 요약|Key [Ss]ummary)[^\n]*\n+([^#!\n].*)$", text, re.M)
+    title = html.escape(plain(title.group(1)) if title else "Gucci Intelligence")
+    desc = html.escape(plain(lead.group(1))[:120] if lead else "Gucci Intelligence")
+    target = "../../?r=" + urllib.parse.quote(rel, safe="/") + ("&lang=en" if lang == "en" else "")
+    return f"""<!DOCTYPE html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>{title}</title>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Gucci Intelligence">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
+<meta property="og:image" content="{SITE}share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<style>body{{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;padding:24px;box-sizing:border-box;background:#0f0e0c;color:#ecd9ab;font:17px/1.55 -apple-system,sans-serif;text-align:center;word-break:keep-all;text-wrap:balance}}
+img{{width:100%;max-width:420px;border-radius:14px}}a{{display:block;width:100%;max-width:420px;box-sizing:border-box;padding:15px;border-radius:28px;border:1px solid #c9a24b;color:#ecd9ab;text-decoration:none}}#app{{background:#17543c}}small{{color:#a89b78;font-size:13px}}</style>
+<script>
+const web=new URL({json.dumps(target)},location.href).href, bare=web.replace(/^https?:\\/\\//,''), ua=navigator.userAgent;
+const app=/Android/.test(ua) ? 'intent://'+bare+'#Intent;scheme=https;action=android.intent.action.VIEW;S.browser_fallback_url='+encodeURIComponent(web)+';end' : /iPhone|iPad/.test(ua) ? 'webapp://'+bare : '';
+if(!app || navigator.standalone || matchMedia('(display-mode: standalone)').matches) location.replace(web);
+</script></head>
+<body><img src="{SITE}share-card.jpg" alt="Gucci Intelligence"><div>{title}</div>
+<a id="app">{"Open in app" if lang == "en" else "앱으로 열기"}</a>
+<a href="{html.escape(target)}">{"Read here" if lang == "en" else "여기서 바로 읽기"}</a>
+<small>{"No app on your home screen? Tap Read here." if lang == "en" else "홈 화면에 앱이 없으면 바로 읽기를 눌러 주세요"}</small>
+<script>document.getElementById('app').href=app</script></body></html>
+"""
+
+
 def get(path):
     with urllib.request.urlopen(BASE + path, timeout=30) as r:
         return r.read()
@@ -83,12 +122,18 @@ def main():
         rel = r["path"]
         dest = OUT / "api" / "report" / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_bytes(get("/api/report/" + urllib.parse.quote(rel, safe="/")))
+        data = get("/api/report/" + urllib.parse.quote(rel, safe="/"))
+        dest.write_bytes(data)
+        halves = json.loads(data).get("content", "").split(EN_MARK)
+        for lang, suffix, text in zip(("ko", "en"), ("", "-en"), halves):
+            page = OUT / "s" / (rel.removesuffix(".md") + suffix + ".html")
+            page.parent.mkdir(parents=True, exist_ok=True)
+            page.write_text(share_page(rel, text, lang), encoding="utf-8")
 
     # 4. UI shell + icons + manifest
     ui = ROOT / "app" / "ui"
     shutil.copy2(ui / "index.html", OUT / "index.html")
-    for name in ("icon-180.png", "icon-192.png", "icon-512.png", "manifest.webmanifest"):
+    for name in ("icon-180.png", "icon-192.png", "icon-512.png", "share-card.jpg", "manifest.webmanifest"):
         shutil.copy2(ui / name, OUT / name)
     # Christmas edition bundle (inert when the switch in index.html is off)
     if (ui / "xmas").exists():
