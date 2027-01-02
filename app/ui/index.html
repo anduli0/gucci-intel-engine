@@ -695,7 +695,7 @@ function bgmPlace(){ // header scrolled away: float above the page (body level, 
 }
 function bgmToggle(){
   const a=$('bgm');
-  if(a.paused) a.play().catch(()=>{}); else a.pause();
+  if(a.paused){ a.currentTime=0; a.play().catch(()=>{}); } else a.pause();   // from the top: the piece itself fades in
   localStorage.setItem('gi-bgm', a.paused?'0':'1');
 }
 for(const ev of ['play','pause']) $('bgm').addEventListener(ev,()=>{ bgmOn=!$('bgm').paused; bgmLabel(); });
