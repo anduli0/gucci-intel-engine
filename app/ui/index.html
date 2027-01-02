@@ -214,7 +214,7 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .replist .cat{font-size:10px;color:var(--gold-dim);letter-spacing:.1em}
 .replist .nm{font-size:12.5px;margin-top:2px;word-break:break-all}
 .replist .tm{font-size:10.5px;color:var(--ink-dim);margin-top:2px}
-.repview{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 28px;overflow-y:auto;overflow-x:hidden;max-height:72vh;line-height:1.95;font-size:13.5px;font-weight:380;overflow-wrap:anywhere}
+.repview{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 28px;overflow-y:auto;overflow-x:hidden;max-height:72vh;line-height:1.95;font-size:13.5px;font-weight:380;word-break:keep-all;overflow-wrap:break-word}
 .repview .tblwrap{overflow-x:auto;max-width:100%;touch-action:auto}
 .repview figure.mdfig{margin:18px 0 22px;padding:0;text-align:center;display:flex;flex-direction:column;align-items:center;max-width:100%;box-sizing:border-box}
 .repview figure.mdfig img{width:auto;height:auto;max-width:100%;max-height:520px;object-fit:contain;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto}
@@ -231,6 +231,8 @@ table.gt th{background:var(--panel2);color:var(--gold);font-weight:500}
 .repview .l1{display:block;padding-left:1.2em}
 .repview .l2{display:block;padding-left:2.4em;color:#cfc8b8}
 .repview p{margin:8px 0}
+.repview p,.repview .l0,.repview .l1,.repview .l2{text-wrap:pretty} /* alignment per paragraph: fitText() */
+.repview h1m,.repview h2m,.repview figcaption{text-wrap:balance}
 .sharebtn{float:right;width:40px;height:40px;margin:0 0 8px 12px;display:flex;align-items:center;justify-content:center;background:var(--panel2);border:1px solid var(--gold-dim);border-radius:50%;color:var(--gold);cursor:pointer}
 .sharebtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 /* run tab */
@@ -911,6 +913,7 @@ async function openDoc(path, bodyId, backFn){
   const back=`<button class="ghost" style="margin-bottom:12px" id="docBack">${t().back}</button>`;
   $(bodyId).innerHTML = back + `<div class="repview" style="max-height:none">${d.error?`<div class="empty">${esc(d.error)}</div>`:shareBtn(path)+renderMd(d.content)}</div>`;
   $('docBack').onclick=()=>{ DOC_LOCK[bodyId]=false; backFn(); };
+  watchFit($(bodyId).querySelector('.repview'));
   window.scrollTo(0,0);
 }
 
@@ -1047,6 +1050,7 @@ async function loadXmas(){
   DOC_LOCK['xmasBody']=true;
   const d=await getReport('archive/gucci-christmas-history.md');
   $('xmasBody').innerHTML = `<div class="repview" style="max-height:none">${d.error?`<div class="empty">${esc(d.error)}</div>`:renderMd(d.content)}</div>`;
+  watchFit($('xmasBody').querySelector('.repview'));
   window.scrollTo(0,0);
 }
 async function loadSpecial(){
@@ -1349,6 +1353,7 @@ async function openReport(p){
   const d=await getReport(p);
   const rv=$('repview');
   rv.innerHTML = d.error ? `<div class="empty">${esc(d.error)}</div>` : shareBtn(p)+renderMd(d.content);
+  watchFit(rv);
   rv.scrollTop=0;
   if(mobile){
     const box = rv.closest('.xm-canewrap') || rv;
@@ -1356,6 +1361,53 @@ async function openReport(p){
   }
   loadReports();
 }
+/* ---------- justified text ---------- */
+// Words never split (keep-all), so a line can fall well short of the edge. For
+// each paragraph, at the current screen width, try small letter-spacing changes
+// until it justifies without wide gaps and without a lone word on the last line.
+// A paragraph that still gaps too much (long words, URLs) stays left-aligned.
+const FIT_LS=[.01,0,.02,-.01,.03,-.02,.04,-.03], FIT_GOOD=.45, FIT_MAX=.55; // em; gap added per space
+function fitText(root){
+  const width=root.clientWidth;
+  if(!width) return;
+  root._fitW=width;
+  let todo=[...root.querySelectorAll('p,.l0,.l1,.l2')].map(el=>{
+    const words=[], tw=document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    for(let n; n=tw.nextNode();) for(const m of n.data.matchAll(/\S+/g)){
+      const r=document.createRange(); r.setStart(n,m.index); r.setEnd(n,m.index+m[0].length); words.push(r);
+    }
+    el.style.textAlign='left';
+    return {el, words, em:parseFloat(getComputedStyle(el).fontSize), best:null};
+  });
+  const all=todo;
+  for(const ls of FIT_LS){
+    for(const x of todo) x.el.style.letterSpacing=ls+'em';
+    for(const x of todo){
+      const edge=x.el.getBoundingClientRect().right, lines=[];
+      for(const w of x.words){
+        for(const [i,q] of [...w.getClientRects()].entries()){
+          const l=lines.at(-1);
+          if(l && q.top<l.bottom-2){ l.right=q.right; if(i===0) l.n++; }
+          else lines.push({bottom:q.bottom, right:q.right, n:1});
+        }
+      }
+      const gap=Math.max(0, ...lines.slice(0,-1).map(l=>(edge-l.right)/Math.max(1,l.n-1)/x.em));
+      const lone=lines.length>1 && lines.at(-1).n===1;
+      const cost=gap+(lone?100:0);
+      if(!x.best || cost<x.best.cost) x.best={ls, gap, cost};
+    }
+    todo=todo.filter(x=>x.best.cost>FIT_GOOD);
+    if(!todo.length) break;
+  }
+  for(const {el,best} of all){
+    el.style.letterSpacing=best.ls+'em';
+    el.style.textAlign=best.gap<=FIT_MAX?'justify':'left';
+  }
+}
+// Refit when the column width changes (phone rotation, window resize) or web fonts arrive.
+const fitRO=new ResizeObserver(es=>es.forEach(e=>{ if(e.target.clientWidth!==e.target._fitW) fitText(e.target); }));
+function watchFit(root){ root._fitW=0; fitRO.unobserve(root); fitRO.observe(root); }
+document.fonts.addEventListener('loadingdone', ()=>document.querySelectorAll('.repview').forEach(watchFit));
 /* ---------- share ---------- */
 const ICON_SHARE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M6 11H5v10h14V11h-1"/></svg>';
 const ICON_CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
@@ -1366,7 +1418,7 @@ function shareBtn(path){
 // inside the text because some apps keep only one of the two when both are passed.
 // Browsers without a share sheet copy the same text instead.
 async function shareReport(btn, path){
-  const title=btn.parentElement.querySelector('h1m')?.textContent || document.title;
+  const title=btn.parentElement.querySelector('h1m')?.textContent.replace(/\u2060/g,'') || document.title;
   const text=title+'\n'+location.origin+location.pathname+'?r='+path+(LANG==='en'?'&lang=en':'');
   if(navigator.share){
     try{ await navigator.share({title, text}); return; }
@@ -1423,7 +1475,10 @@ function renderMd(text){
   flushPara(); flushTbl();
   return out.join('');
 }
-function linkify(s){ return s.replace(/(https?:\/\/[^\s<)\]]+)/g,'<a href="$1" target="_blank">$1</a>'); }
+// keep-all still allows a break at punctuation ("했다" / "[11]."). An invisible
+// word joiner (U+2060) holds ordinary-length words together; URLs may break.
+function glue(s){ return s.replace(/\S+/g, w=>w.length>18||w.includes('://') ? w : w.replace(/[()[\]·%~\/–,-]/g,'\u2060$&\u2060')); }
+function linkify(s){ return glue(s).replace(/(https?:\/\/[^\s<)\]]+)/g,'<a href="$1" target="_blank">$1</a>'); }
 
 /* ---------- run ---------- */
 let pendingRun=null, noticeTimer=null;
